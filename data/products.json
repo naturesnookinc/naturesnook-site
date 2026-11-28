@@ -6010,6 +6010,18 @@
   "member_until": "2026-12-29"
  },
  {
+  "name": "Berry Full Shampoo",
+  "variant": "",
+  "form": "16 fl oz",
+  "brand": "NOW Solutions",
+  "dept": "Beauty & Personal Care",
+  "price": "8.99",
+  "shelf_price": "8.99",
+  "upc": "733739082145",
+  "pos": "BERRY VOLUMIZING SHAMPOO ",
+  "source": "hair color, hair care & body wash shelf photos 2026-10-16"
+ },
+ {
   "name": "Berry Medley Fruit Bars",
   "variant": "Made with real fruit, 4 bars",
   "form": "Frozen \u00b7 11.48 fl oz",
@@ -6020,18 +6032,6 @@
   "upc": "42563019129",
   "pos": "BERRY MEDLEY FRUIT BARS MADE WITH REAL FRUIT, 4 BARS",
   "source": "freezer door photos 2026-10-21"
- },
- {
-  "name": "Berry Volumizing Shampoo",
-  "variant": "",
-  "form": "16 fl oz",
-  "brand": "NOW Solutions",
-  "dept": "Beauty & Personal Care",
-  "price": "8.99",
-  "shelf_price": "8.99",
-  "upc": "733739082145",
-  "pos": "BERRY VOLUMIZING SHAMPOO ",
-  "source": "hair color, hair care & body wash shelf photos 2026-10-16"
  },
  {
   "name": "BerryDophilus",
@@ -34816,6 +34816,19 @@
   "msrp": "15.45"
  },
  {
+  "name": "Mediterranean Red Clay Powder",
+  "variant": "Facial cleanser",
+  "form": "6 oz",
+  "brand": "NOW Solutions",
+  "dept": "Beauty & Personal Care",
+  "price": "6.79",
+  "shelf_price": "6.79",
+  "upc": "733739081902",
+  "pos": "MOROCCAN RED CLAY POWDER",
+  "source": "hair, skin & nails and skin care shelf photos 2026-10-16",
+  "msrp": "7.99"
+ },
+ {
   "name": "Medium Lid",
   "variant": "Fits 4 oz bottles",
   "form": "Lid \u00b7 1 each",
@@ -36789,19 +36802,6 @@
   "pos": "MORACCAN MINT TEA BAG",
   "source": "tea aisle photos 2026-10-15",
   "msrp": "8.55"
- },
- {
-  "name": "Moroccan Red Clay Powder",
-  "variant": "Facial cleanser",
-  "form": "6 oz",
-  "brand": "NOW Solutions",
-  "dept": "Beauty & Personal Care",
-  "price": "6.79",
-  "shelf_price": "6.79",
-  "upc": "733739081902",
-  "pos": "MOROCCAN RED CLAY POWDER",
-  "source": "hair, skin & nails and skin care shelf photos 2026-10-16",
-  "msrp": "7.99"
  },
  {
   "name": "Mortar & Pestle",
