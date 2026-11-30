@@ -411,6 +411,10 @@ def build(page):
 for pg in PAGES:
     build(pg)
 
+import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import product_pages
+PROD = product_pages.build_all(ROOT, SITE, P, CSS, FOOT, FDA, SKIP)
+
 urls = [('/', '1.0', 'weekly')] + [(f"/{p['slug']}/", '0.8', 'weekly') for p in PAGES] + \
        [(f'/{s}/', '0.3', 'yearly') for s in ('returns', 'privacy', 'cookies', 'terms', 'accessibility')]
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
@@ -418,5 +422,5 @@ for u, pr, fr in urls:
     sm += f'  <url><loc>{SITE}{u}</loc><lastmod>{TODAY}</lastmod><changefreq>{fr}</changefreq><priority>{pr}</priority></url>\n'
 sm += '</urlset>\n'
 open(ROOT + 'sitemap.xml', 'w').write(sm)
-open(ROOT + 'robots.txt', 'w').write(f'User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n')
-print('pages:', len(PAGES), '| sitemap urls:', len(urls))
+open(ROOT + 'robots.txt', 'w').write(f'User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\nSitemap: {SITE}/sitemap-products.xml\n')
+print('pages:', len(PAGES), '| sitemap urls:', len(urls), '| product pages:', len(PROD))
