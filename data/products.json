@@ -3669,7 +3669,9 @@
   "upc": "733739033178",
   "pos": "APPLE CIDER VINEGAR 450 MG 180",
   "source": "metabolic support shelf photos 2026-10-15",
-  "msrp": "16.99"
+  "msrp": "16.99",
+  "store_off": "2",
+  "store_until": "2026-12-31"
  },
  {
   "name": "Apple Cider Vinegar + Metabolism Gummies",
@@ -4208,7 +4210,9 @@
   "pos": "ASHWAGANDHA ORGANIC 90CAP",
   "source": "endcap photos 2026-10-14",
   "shelf_price": "17.59",
-  "msrp": "21.99"
+  "msrp": "21.99",
+  "store_off": "2",
+  "store_until": "2026-12-31"
  },
  {
   "name": "Ashwagandha",
@@ -6473,7 +6477,9 @@
   "shelf_price": "13.56",
   "upc": "68958013954",
   "pos": "BIGFRIENDS VITAMIN C 90 TAB",
-  "source": "Natural Factors shelf tag photos 2026-11-24"
+  "source": "Natural Factors shelf tag photos 2026-11-24",
+  "store_off": "2",
+  "store_until": "2026-12-31"
  },
  {
   "name": "BigFriends Chewable Vitamin D3",
@@ -6741,7 +6747,9 @@
   "upc": "367703261023",
   "pos": "MAGNESIUM COMPLEX BIOACTIVE",
   "source": "Magnesium aisle photos 2026-10-15",
-  "msrp": "28.95"
+  "msrp": "28.95",
+  "store_off": "2",
+  "store_until": "2026-12-31"
  },
  {
   "name": "BioActive Vitamin B",
@@ -6917,7 +6925,9 @@
   "upc": "68958012636",
   "pos": "BIOTIN EXTRA STRENGTH 10000 MCG",
   "source": "B vitamin aisle photos 2026-10-15",
-  "msrp": "14.95"
+  "msrp": "14.95",
+  "store_off": "2",
+  "store_until": "2026-12-31"
  },
  {
   "name": "Biotin",
@@ -13516,7 +13526,9 @@
   "upc": "658010136051",
   "pos": "CLEAR WHEY PROTEIN UNFLAVORED, 20 G WHEY ISOLATE",
   "source": "protein powder shelf photos 2026-10-20",
-  "msrp": "49.99"
+  "msrp": "49.99",
+  "store_off": "2",
+  "store_until": "2026-12-31"
  },
  {
   "name": "ClearLife Allergy Nasal Spray",
@@ -27515,9 +27527,7 @@
   "upc": "788332173806",
   "pos": "IMMUNO WELLNESS RX 90",
   "source": "mushroom & immune shelf photos 2026-10-16",
-  "msrp": "19.59",
-  "store_off": "2",
-  "store_until": "2026-11-30"
+  "msrp": "19.59"
  },
  {
   "name": "Immuno-Shield",
@@ -38155,7 +38165,9 @@
   "upc": "658010117609",
   "pos": "OG2 GOF VIT MYKND PLNT",
   "source": "Vitamin E/K & calcium aisle photos 2026-10-15",
-  "msrp": "41.99"
+  "msrp": "41.99",
+  "store_off": "2",
+  "store_until": "2026-12-31"
  },
  {
   "name": "mykind Organics Plant Calcium",
@@ -41174,9 +41186,7 @@
   "shelf_price": "19.19",
   "upc": "788332083815",
   "pos": "OREGANO OIL 60 CT",
-  "source": "oregano, olive leaf, colostrum & silver shelf photos 2026-10-16",
-  "store_off": "2",
-  "store_until": "2026-11-30"
+  "source": "oregano, olive leaf, colostrum & silver shelf photos 2026-10-16"
  },
  {
   "name": "Oregano Oil Carvacrol 70",
@@ -63292,9 +63302,7 @@
   "pos": "100 ADVANCED BIOME FLORA",
   "source": "probiotic & cleanse shelf photos 2026-11-05 (new Vital Planet)",
   "member_off": "10.00",
-  "member_until": "2026-12-29",
-  "store_off": "2",
-  "store_until": "2026-11-30"
+  "member_until": "2026-12-29"
  },
  {
   "name": "Vital Flora Ultra Daily Probiotic",
@@ -63308,9 +63316,7 @@
   "pos": "60B 60 ULTRA DAILY PROBIOTIC",
   "source": "probiotic & silver shelf photos 2026-11-09",
   "member_off": "5.00",
-  "member_until": "2026-12-29",
-  "store_off": "2",
-  "store_until": "2026-11-30"
+  "member_until": "2026-12-29"
  },
  {
   "name": "Vital Flora Women 55+ Daily Probiotic",
@@ -63336,9 +63342,7 @@
   "pos": "60B 60 WOMEN'S DAILY PRO",
   "source": "probiotic & cleanse shelf photos 2026-11-05 (new Vital Planet)",
   "member_off": "5.00",
-  "member_until": "2026-12-29",
-  "store_off": "2",
-  "store_until": "2026-11-30"
+  "member_until": "2026-12-29"
  },
  {
   "name": "Vital Gut Renew",
@@ -63374,9 +63378,7 @@
   "shelf_price": "31.49",
   "upc": "850029173137",
   "pos": "VITAL LAX 100 CAP",
-  "source": "probiotic & cleanse shelf photos 2026-11-05 (new Vital Planet)",
-  "store_off": "2",
-  "store_until": "2026-11-30"
+  "source": "probiotic & cleanse shelf photos 2026-11-05 (new Vital Planet)"
  },
  {
   "name": "Vital Lax",
