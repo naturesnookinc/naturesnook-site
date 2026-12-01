@@ -3669,9 +3669,7 @@
   "upc": "733739033178",
   "pos": "APPLE CIDER VINEGAR 450 MG 180",
   "source": "metabolic support shelf photos 2026-10-15",
-  "msrp": "16.99",
-  "store_off": "2",
-  "store_until": "2026-12-31"
+  "msrp": "16.99"
  },
  {
   "name": "Apple Cider Vinegar + Metabolism Gummies",
@@ -4210,9 +4208,7 @@
   "pos": "ASHWAGANDHA ORGANIC 90CAP",
   "source": "endcap photos 2026-10-14",
   "shelf_price": "17.59",
-  "msrp": "21.99",
-  "store_off": "2",
-  "store_until": "2026-12-31"
+  "msrp": "21.99"
  },
  {
   "name": "Ashwagandha",
@@ -6477,9 +6473,7 @@
   "shelf_price": "13.56",
   "upc": "68958013954",
   "pos": "BIGFRIENDS VITAMIN C 90 TAB",
-  "source": "Natural Factors shelf tag photos 2026-11-24",
-  "store_off": "2",
-  "store_until": "2026-12-31"
+  "source": "Natural Factors shelf tag photos 2026-11-24"
  },
  {
   "name": "BigFriends Chewable Vitamin D3",
@@ -6747,9 +6741,7 @@
   "upc": "367703261023",
   "pos": "MAGNESIUM COMPLEX BIOACTIVE",
   "source": "Magnesium aisle photos 2026-10-15",
-  "msrp": "28.95",
-  "store_off": "2",
-  "store_until": "2026-12-31"
+  "msrp": "28.95"
  },
  {
   "name": "BioActive Vitamin B",
@@ -6925,9 +6917,7 @@
   "upc": "68958012636",
   "pos": "BIOTIN EXTRA STRENGTH 10000 MCG",
   "source": "B vitamin aisle photos 2026-10-15",
-  "msrp": "14.95",
-  "store_off": "2",
-  "store_until": "2026-12-31"
+  "msrp": "14.95"
  },
  {
   "name": "Biotin",
@@ -12977,7 +12967,9 @@
   "upc": "788332214400",
   "pos": "CINNAMON 180CAP",
   "source": "metabolic support shelf photos 2026-10-15",
-  "msrp": "23.79"
+  "msrp": "23.79",
+  "store_off": "2",
+  "store_until": "2026-12-31"
  },
  {
   "name": "Cinnamon",
@@ -13526,9 +13518,7 @@
   "upc": "658010136051",
   "pos": "CLEAR WHEY PROTEIN UNFLAVORED, 20 G WHEY ISOLATE",
   "source": "protein powder shelf photos 2026-10-20",
-  "msrp": "49.99",
-  "store_off": "2",
-  "store_until": "2026-12-31"
+  "msrp": "49.99"
  },
  {
   "name": "ClearLife Allergy Nasal Spray",
@@ -16260,7 +16250,9 @@
   "source": "Pain & joint aisle photos 2026-10-15",
   "msrp": "127.95",
   "member_off": "6.00",
-  "member_until": "2026-12-29"
+  "member_until": "2026-12-29",
+  "store_off": "2",
+  "store_until": "2026-12-31"
  },
  {
   "name": "CuraMed Acute Pain Relief",
@@ -16418,7 +16410,9 @@
   "source": "Pain & joint aisle photos 2026-10-15",
   "msrp": "78.95",
   "member_off": "4.00",
-  "member_until": "2026-12-29"
+  "member_until": "2026-12-29",
+  "store_off": "2",
+  "store_until": "2026-12-31"
  },
  {
   "name": "CurcuminRich Double Strength Theracurmin",
@@ -38165,9 +38159,7 @@
   "upc": "658010117609",
   "pos": "OG2 GOF VIT MYKND PLNT",
   "source": "Vitamin E/K & calcium aisle photos 2026-10-15",
-  "msrp": "41.99",
-  "store_off": "2",
-  "store_until": "2026-12-31"
+  "msrp": "41.99"
  },
  {
   "name": "mykind Organics Plant Calcium",
@@ -40308,7 +40300,9 @@
   "pos": "OIL OF OREGANO 180 MG 60",
   "source": "oregano, olive leaf, colostrum & silver shelf photos 2026-10-16",
   "member_off": "3.00",
-  "member_until": "2026-12-29"
+  "member_until": "2026-12-29",
+  "store_off": "2",
+  "store_until": "2026-12-31"
  },
  {
   "name": "Oil of Oregano",
@@ -65792,7 +65786,9 @@
   "pos": "MENS MULTI ONCE A DAY 60 CAP",
   "source": "Men's health aisle photos 2026-10-15",
   "member_off": "3.00",
-  "member_until": "2026-12-29"
+  "member_until": "2026-12-29",
+  "store_off": "2",
+  "store_until": "2026-12-31"
  },
  {
   "name": "Whole Earth & Sea Men's Multivitamin & Mineral",
