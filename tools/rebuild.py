@@ -50,6 +50,9 @@ for u in onsite:
         ph[u]=[_fast(u,k,'w') for k in ks]; ph['_thumbs'][u]=[_fast(u,k,'t') for k in ks]; ph['_strip'][u]=[_fast(u,k,'s') for k in ks]
         if f'{u}-facts.webp' in lib: ph['_facts'][u]=_fast(u,'facts','w'); ph['_thumbs'][u].append(_fast(u,'facts','t')); ph['_strip'][u].append(_fast(u,'facts','s'))
         n+=1
+try:  # data/together.json: {UPC: {"t": heading, "u": [UPCs]}} -> "goes with this" list in the product view
+    _tg=json.load(open(ROOT+'data/together.json')); ph['_together']={u:{'t':v['t'],'u':[x for x in v['u'] if x in onsite]} for u,v in _tg.items() if u in onsite}
+except Exception as e: print('together skipped',e)
 h=h[:m.start(2)]+json.dumps(ph,separators=(',',':'))+h[m.end(2):]
 open(ROOT+'index.html','w').write(h)
 print('photo library attached to',n,'products')

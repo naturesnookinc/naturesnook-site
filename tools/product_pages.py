@@ -20,6 +20,9 @@ def build_all(root, site, P, CSS, FOOT, FDA, SKIP):
     os.makedirs(out_root)
     today = datetime.date.today().isoformat()
     urls = []
+    try: together = json.load(open(root + 'data/together.json'))  # {UPC: {"t": heading, "u": [UPCs]}}
+    except Exception: together = {}
+    byu = {y['upc']: y for y in P}
     for x in P:
         u = x['upc']
         if not os.path.exists(f'{root}photo_lib/w/{u}-front.webp'):
@@ -70,6 +73,19 @@ def build_all(root, site, P, CSS, FOOT, FDA, SKIP):
              **({"gtin12": u} if len(u) == 12 else {}), "url": url}]}
         from urllib.parse import quote
         q = quote(title_core)
+        tg = ''
+        if u in together:
+            li = ''
+            for r in together[u]['u']:
+                y = byu.get(r)
+                if not y: continue
+                nm = ' '.join(t for t in (y['name'], y['variant']) if t) + (' ' + y['form'].strip() if y['form'].strip() else '')
+                ok = os.path.exists(f'{root}photo_lib/w/{r}-front.webp') and y['dept'] != 'Homeopathic' and not SKIP.search(y['name'] + ' ' + y['variant'])
+                href = f'/p/{slug(y)}/' if ok else '/?q=' + quote(' '.join(t for t in (y['brand'], y['name'], y['variant']) if t))
+                pz = y.get('shelf_price') or y.get('price')
+                li += f'<li><a href="{href}">{e(y["brand"])} {e(nm)}</a>{" &middot; $" + e(pz) if pz else ""}</li>'
+            if li:
+                tg = f'<h2>{e(together[u]["t"])}</h2><ul>{li}</ul>'
         page = f"""<!doctype html>
 <html lang="en">
 <head>
@@ -101,6 +117,7 @@ def build_all(root, site, P, CSS, FOOT, FDA, SKIP):
 <p>{e(x['brand'])}{' &middot; ' + e(size) if size else ''}</p>
 {pr}
 <div class="pics">{ph}</div>
+{tg}
 <p>Carried at Nature's Nook, a local health food store in Rexburg, Idaho. Stock changes, so call ahead and the price in store applies.</p>
 <p><a class="btn" href="/?q={q}">See this on our product search</a><a class="btn ghost" href="tel:+12083565284">Call (208) 356-5284</a></p>
 {ft}

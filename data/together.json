@@ -1,0 +1,17 @@
+{
+ "708249002136": {"t": "Empty capsules for this machine", "u": ["733739051714"]},
+ "708249001009": {"t": "Empty capsules for this machine", "u": ["76280098105", "76280098204", "76280098303"]},
+ "708249000019": {"t": "Empty capsules for this machine", "u": ["76280098402", "76280098501", "76280098600", "76280098433", "76280098532"]},
+ "708249004703": {"t": "Empty capsules for this machine", "u": ["76280098709", "76280098808"]},
+ "733739051714": {"t": "Capsule machine for this size", "u": ["708249002136"]},
+ "76280098105": {"t": "Capsule machine for this size", "u": ["708249001009"]},
+ "76280098204": {"t": "Capsule machine for this size", "u": ["708249001009"]},
+ "76280098303": {"t": "Capsule machine for this size", "u": ["708249001009"]},
+ "76280098402": {"t": "Capsule machine for this size", "u": ["708249000019"]},
+ "76280098501": {"t": "Capsule machine for this size", "u": ["708249000019"]},
+ "76280098600": {"t": "Capsule machine for this size", "u": ["708249000019"]},
+ "76280098433": {"t": "Capsule machine for this size", "u": ["708249000019"]},
+ "76280098532": {"t": "Capsule machine for this size", "u": ["708249000019"]},
+ "76280098709": {"t": "Capsule machine for this size", "u": ["708249004703"]},
+ "76280098808": {"t": "Capsule machine for this size", "u": ["708249004703"]}
+}
