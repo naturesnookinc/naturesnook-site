@@ -37,6 +37,8 @@ index.html must keep its first lines (`<!doctype html>`, `<meta charset="utf-8">
 
 The site is light-only: keep `<html lang="en" data-theme="light">` and `<meta name="color-scheme" content="light">`. Removing them lets phones in dark mode turn the text light on the light background (unreadable).
 
+- "Goes with this" lists: `data/together.json` (`{UPC: {t: heading, u: [UPCs]}}`, hand-maintained) shows on the product view (left column under the pictures) and on `/p/` pages. Rebuild and run `seo.py` after changing it.
+
 ## Policies, claims and accessibility (added November 2026)
 - Policy pages live in `returns/`, `privacy/`, `cookies/`, `terms/`, `accessibility/` (plain HTML, linked from the footer). Update the "Last updated" date when one changes.
 - The privacy and cookie pages say the site has **no forms, no analytics, no cookies and no trackers**. Before adding any of those (pickup ordering, sign-up form, analytics, embeds), update those pages first and add consent wording to the form. Pickup ordering is built but dormant: see `tools/pickup/README.md`; `tools/pickup/golive.py <Apps Script URL>` switches it on and updates the privacy, cookie and terms pages together.
