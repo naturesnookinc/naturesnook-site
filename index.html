@@ -1290,7 +1290,8 @@ header.scrolled{box-shadow:0 10px 24px -20px rgba(27,31,28,.5)}
 <aside class="month-bar" id="this-month" aria-label="This month at Nature's Nook" data-until="2027-01-01T00:00:00-07:00">
   <div class="wrap mb-in">
     <span class="mb-tag">This month</span>
-    <p class="mb-text"><strong>December specials.</strong> $2 off seven items through December 31. Bring the coupon in or show us at the register.</p>
+    <p class="mb-text" id="mb-text"><strong>December specials.</strong> $2 off five items through December 31.</p>
+    <a class="mb-pics" id="mb-pics" href="/coupon/" tabindex="-1" aria-hidden="true"></a>
     <a class="mb-link" href="/coupon/">See the coupon →</a>
     <button type="button" class="mb-x" aria-label="Hide this message">×</button>
   </div>
@@ -2242,6 +2243,12 @@ html.pc .cp-shelf .cp-store .cp-ph{height:1.05in}
       '<span class="cp-d-name">'+esc(i[2])+'</span><span class="cp-d-meta">'+esc([i[1],size].filter(Boolean).join(' \u00b7 '))+'</span>'+
       '<span class="cp-d-price"><s>'+money(i[5])+'</s><b>'+money(i[5]-i[11])+'</b></span><span class="cp-go" aria-hidden="true">See this product →</span></a></li>';
   }).join('');
+  (function(){var pics=document.getElementById('mb-pics'),mt=document.getElementById('mb-text');if(!pics||!mt)return;
+    var u0=deals.map(function(i){return i[12]}).filter(Boolean).sort()[0],o=deals.map(function(i){return +i[11]}),m=Math.max.apply(null,o),eq=o.every(function(x){return x===o[0]});
+    if(u0){var d=new Date(u0+'T12:00:00'),W=['zero','one','two','three','four','five','six','seven','eight','nine','ten'],n=deals.length;
+      mt.innerHTML='<strong>'+d.toLocaleDateString('en-US',{month:'long'})+' specials.</strong> '+(eq?'$'+(m%1?m.toFixed(2):m)+' off':'Up to $'+(m%1?m.toFixed(2):m)+' off')+' '+(W[n]||n)+' item'+(n===1?'':'s')+' through '+d.toLocaleDateString('en-US',{month:'long',day:'numeric'})+'. No membership needed.';}
+    pics.innerHTML=deals.slice(0,5).map(function(i){var im=ph[i[6]]&&ph[i[6]][0];if(!im)return '';im=im.replace('/w/','/s/');return '<img src="'+esc(im)+'" alt="" width="22" height="42" loading="lazy" decoding="async">'}).join('');
+  })();
   var offs=deals.map(function(i){return +i[11]}),mx=Math.max.apply(null,offs),same=offs.every(function(o){return o===offs[0]});
   var sub=document.getElementById('cp-sub'),amt='$'+(mx%1?mx.toFixed(2):mx);
   if(sub)sub.innerHTML=(same?amt+' off':'Up to '+amt+' off')+' each item below. <strong>Bring this in</strong> or show us at the register. No membership needed.';
@@ -2285,6 +2292,11 @@ html.pc .cp-shelf .cp-store .cp-ph{height:1.05in}
 .pz-x{top:.8rem;right:.8rem}.pz-prev{left:.6rem;top:50%;transform:translateY(-50%)}.pz-next{right:.6rem;top:50%;transform:translateY(-50%)}
 .pz-x:focus-visible,.pz-prev:focus-visible,.pz-next:focus-visible,.pd-enlarge:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 @media (max-width:720px){.pz-stage{padding:3.4rem .4rem .6rem}.pz-prev{left:.2rem}.pz-next{right:.2rem}}
+/* This-month banner: shows the specials' bottles */
+.mb-pics{flex:none;display:flex;align-items:flex-end;gap:.5rem;height:44px;text-decoration:none}
+.mb-pics img{height:44px;width:auto;display:block;filter:drop-shadow(0 2px 2px rgba(27,31,28,.25))}
+.mb-pics:empty{display:none}
+@media (max-width:760px){.mb-pics{order:5;flex-basis:100%;height:52px;gap:.8rem}.mb-pics img{height:52px}.mb-link{order:4}}
 </style>
 <script>
 (function(){
