@@ -2165,7 +2165,7 @@ header.scrolled{box-shadow:0 10px 24px -20px rgba(27,31,28,.5)}
 (function(){
   var raw=document.getElementById('catalog-data'); if(!raw) return;
   var items; try{items=JSON.parse(raw.textContent)}catch(e){return}
-  var today=new Date().toISOString().slice(0,10);
+  var _n=new Date(),today=_n.getFullYear()+'-'+('0'+(_n.getMonth()+1)).slice(-2)+'-'+('0'+_n.getDate()).slice(-2);
   var deals=items.filter(function(i){return i[8] && (!i[9]||i[9]>=today)});
   var sec=document.getElementById('members');
   if(!deals.length){ var c=document.getElementById('coupon'); if(c) c.style.display='none'; return; }
@@ -2230,7 +2230,7 @@ html.pc .cp-shelf .cp-store .cp-ph{height:1.05in}
 (function(){
   var raw=document.getElementById('catalog-data'),pd=document.getElementById('photo-data'),ul=document.getElementById('cp-store');if(!raw||!ul)return;
   var items,ph={};try{items=JSON.parse(raw.textContent);ph=JSON.parse(pd.textContent)}catch(e){return}
-  var today=new Date().toISOString().slice(0,10);
+  var _n=new Date(),today=_n.getFullYear()+'-'+('0'+(_n.getMonth()+1)).slice(-2)+'-'+('0'+_n.getDate()).slice(-2);
   var deals=items.filter(function(i){return i[11]&&(!i[12]||i[12]>=today)});
   if(!deals.length){var hd=document.getElementById('cp-sp-h');if(hd)hd.hidden=true;ul.hidden=true;return}
   function money(v){return '$'+Number(v).toFixed(2)}
