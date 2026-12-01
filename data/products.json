@@ -512,18 +512,6 @@
  },
  {
   "name": "18-in-1 Hemp Pure-Castile Soap",
-  "variant": "Peppermint",
-  "form": "Liquid soap \u00b7 32 fl oz",
-  "brand": "Dr. Bronner's",
-  "dept": "Beauty & Personal Care",
-  "price": "19.03",
-  "shelf_price": "19.03",
-  "upc": "18787775325",
-  "pos": "18-IN-1 HEMP PURE-CASTILE SOAP PEPPERMINT",
-  "source": "lip care, bug repellent, sun care & castile soap shelf photos 2026-10-16"
- },
- {
-  "name": "18-in-1 Hemp Pure-Castile Soap",
   "variant": "Rose",
   "form": "Liquid soap \u00b7 8 fl oz",
   "brand": "Dr. Bronner's",
@@ -695,6 +683,18 @@
   "price": "11.64",
   "shelf_price": "11.64",
   "upc": "18787765166",
+  "pos": "18-IN-1 HEMP PURE-CASTILE SOAP PEPPERMINT",
+  "source": "lip care, bug repellent, sun care & castile soap shelf photos 2026-10-16"
+ },
+ {
+  "name": "18-in-1 Pure-Castile Magic Soap",
+  "variant": "Peppermint",
+  "form": "Liquid soap \u00b7 32 fl oz",
+  "brand": "Dr. Bronner's",
+  "dept": "Beauty & Personal Care",
+  "price": "19.03",
+  "shelf_price": "19.03",
+  "upc": "18787775325",
   "pos": "18-IN-1 HEMP PURE-CASTILE SOAP PEPPERMINT",
   "source": "lip care, bug repellent, sun care & castile soap shelf photos 2026-10-16"
  },
