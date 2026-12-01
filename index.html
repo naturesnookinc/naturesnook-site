@@ -2247,7 +2247,7 @@ html.pc .cp-shelf .cp-store .cp-ph{height:1.05in}
     var u0=deals.map(function(i){return i[12]}).filter(Boolean).sort()[0],o=deals.map(function(i){return +i[11]}),m=Math.max.apply(null,o),eq=o.every(function(x){return x===o[0]});
     if(u0){var d=new Date(u0+'T12:00:00'),W=['zero','one','two','three','four','five','six','seven','eight','nine','ten'],n=deals.length;
       mt.innerHTML='<strong>'+d.toLocaleDateString('en-US',{month:'long'})+' specials.</strong> '+(eq?'$'+(m%1?m.toFixed(2):m)+' off':'Up to $'+(m%1?m.toFixed(2):m)+' off')+' '+(W[n]||n)+' item'+(n===1?'':'s')+' through '+d.toLocaleDateString('en-US',{month:'long',day:'numeric'})+'. No membership needed.';}
-    pics.innerHTML=deals.slice(0,5).map(function(i){var im=ph[i[6]]&&ph[i[6]][0];if(!im)return '';im=im.replace('/w/','/s/');return '<img src="'+esc(im)+'" alt="" width="22" height="42" loading="lazy" decoding="async">'}).join('');
+    pics.innerHTML=deals.slice(0,5).map(function(i){var im=ph[i[6]]&&ph[i[6]][0];if(!im)return '';var s=im.replace('/w/','/s/');im=im.replace('/w/','/b/').replace(/-front\.webp/,'.webp');return '<img src="'+esc(im)+'" alt="" height="48" loading="lazy" decoding="async" onerror="this.onerror=null;this.src=\''+esc(s)+'\'">'}).join('');
   })();
   var offs=deals.map(function(i){return +i[11]}),mx=Math.max.apply(null,offs),same=offs.every(function(o){return o===offs[0]});
   var sub=document.getElementById('cp-sub'),amt='$'+(mx%1?mx.toFixed(2):mx);
@@ -2293,10 +2293,10 @@ html.pc .cp-shelf .cp-store .cp-ph{height:1.05in}
 .pz-x:focus-visible,.pz-prev:focus-visible,.pz-next:focus-visible,.pd-enlarge:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 @media (max-width:720px){.pz-stage{padding:3.4rem .4rem .6rem}.pz-prev{left:.2rem}.pz-next{right:.2rem}}
 /* This-month banner: shows the specials' bottles */
-.mb-pics{flex:none;display:flex;align-items:flex-end;gap:.5rem;height:44px;text-decoration:none}
-.mb-pics img{height:44px;width:auto;display:block;filter:drop-shadow(0 2px 2px rgba(27,31,28,.25))}
+.mb-pics{flex:none;display:flex;align-items:flex-end;gap:.6rem;height:48px;text-decoration:none}
+.mb-pics img{height:48px;width:auto;display:block;filter:drop-shadow(0 2px 2px rgba(27,31,28,.3))}
 .mb-pics:empty{display:none}
-@media (max-width:760px){.mb-pics{order:5;flex-basis:100%;height:52px;gap:.8rem}.mb-pics img{height:52px}.mb-link{order:4}}
+@media (max-width:760px){.mb-pics{order:5;flex-basis:100%;height:56px;gap:.9rem}.mb-pics img{height:56px}.mb-link{order:4}}
 </style>
 <script>
 (function(){
