@@ -69664,5 +69664,82 @@
   "foot": "",
   "other": "",
   "notes": ""
+ },
+ "15794018407": {
+  "title": "Supplement Facts",
+  "by": "Country Life, LLC (Biochem), Hauppauge, NY",
+  "serving": "1 scoop (23.3 g) (0.82 oz)",
+  "servings": "About 15",
+  "foot": "* Percent Daily Values are based on a 2,000 calorie diet. ** Daily Value not established.",
+  "other": "Natural french vanilla flavor, sunflower lecithin, xanthan gum. Contains milk.",
+  "notes": "Directions: Adults, mix one (1) scoop (23.3 g) (0.82 oz.) with 3/4 cup (6 fl. oz.) (178 mL) of cold water or your favorite beverage to supplement your diet with protein. Stir briskly until dissolved. Caution: If you are pregnant, nursing, or taking medication, have a medical condition or planning surgery, consult a doctor before using this product. Stop using and consult a doctor if any adverse reactions occur. Use this product as a food supplement only. Do not use for weight reduction. Contains no GMOs, added sugars, yeast, wheat, soy, preservatives, artificial colors, artificial flavors, artificial sweeteners or magnesium stearate. Phenylalanine and Tryptophan are not added to this product; they are naturally occurring in the whey.",
+  "rows": [
+   [
+    "Calories",
+    "90",
+    "",
+    0
+   ],
+   [
+    "Total Fat",
+    "0 g",
+    "0%*",
+    0
+   ],
+   [
+    "Cholesterol",
+    "10 mg",
+    "3%*",
+    0
+   ],
+   [
+    "Total Carbohydrate",
+    "Less than 1 g",
+    "<1%*",
+    0
+   ],
+   [
+    "Total Sugars",
+    "0 g",
+    "*",
+    1
+   ],
+   [
+    "Protein",
+    "20 g",
+    "40%*",
+    0
+   ],
+   [
+    "Calcium",
+    "90 mg",
+    "7%",
+    0
+   ],
+   [
+    "Phosphorus",
+    "50 mg",
+    "4%",
+    0
+   ],
+   [
+    "Sodium",
+    "60 mg",
+    "3%",
+    0
+   ],
+   [
+    "Potassium",
+    "100 mg",
+    "2%",
+    0
+   ],
+   [
+    "Protein (from whey protein isolate)",
+    "20 g",
+    "**",
+    0
+   ]
+  ]
  }
 }
