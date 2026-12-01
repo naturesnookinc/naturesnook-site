@@ -1576,6 +1576,7 @@ header.scrolled{box-shadow:0 10px 24px -20px rgba(27,31,28,.5)}
     <div class="pd-media">
       <div class="pd-main" id="pd-main"></div>
       <div class="pd-thumbs" id="pd-thumbs"></div>
+      <div class="pd-together pd-tg-side" id="pd-together-l" hidden></div>
     </div>
     <div class="pd-body">
       <p class="pd-brand" id="pd-brand"></p>
@@ -1977,7 +1978,7 @@ header.scrolled{box-shadow:0 10px 24px -20px rgba(27,31,28,.5)}
     document.getElementById('pd-price').innerHTML=pr;
     var nt=document.getElementById('pd-notice'); if(nt){nt.textContent=i[13]||''; nt.hidden=!i[13];}
     if(window.nnPickupHook) window.nnPickupHook(i);
-    var tg=document.getElementById('pd-together'); if(tg){var T=(P._together||{})[u]; if(T&&T.u.length){tg.innerHTML='<h3>'+esc(T.t)+'</h3><ul>'+T.u.map(function(x){var j=byUpc[x]; if(!j)return ''; var th=((P._thumbs||{})[x]||[])[0]; return '<li><a href="#p'+esc(x)+'">'+(th?'<img src="'+esc(th)+'" alt="" width="48" height="48" loading="lazy">':'')+'<span class="tg-n">'+esc(j[2])+'<small>'+esc([j[3],j[4].split(' · ').pop()].filter(Boolean).join(' · '))+'</small></span><span class="tg-p">'+money(j[5])+'</span></a></li>'}).join('')+'</ul>'; tg.hidden=false}else{tg.hidden=true; tg.innerHTML=''}}
+    ['pd-together','pd-together-l'].forEach(function(id){var tg=document.getElementById(id); if(tg){var T=(P._together||{})[u]; if(T&&T.u.length){tg.innerHTML='<h3>'+esc(T.t)+'</h3><ul>'+T.u.map(function(x){var j=byUpc[x]; if(!j)return ''; var th=((P._thumbs||{})[x]||[])[0]; return '<li><a href="#p'+esc(x)+'">'+(th?'<img src="'+esc(th)+'" alt="" width="48" height="48" loading="lazy">':'')+'<span class="tg-n">'+esc(j[2])+'<small>'+esc([j[3],j[4].split(' · ').pop()].filter(Boolean).join(' · '))+'</small></span><span class="tg-p">'+money(j[5])+'</span></a></li>'}).join('')+'</ul>'; tg.hidden=false}else{tg.hidden=true; tg.innerHTML=''}}});
     document.getElementById('pd-meta').innerHTML='<dt>Type</dt><dd>'+esc(i[4].split(' · ')[0])+'</dd><dt>Department</dt><dd>'+esc(i[0])+'</dd><dt>Barcode</dt><dd>'+esc(/^\d+$/.test(i[6])?i[6]:'Ask in store')+'</dd>';
     var main=document.getElementById('pd-main'), th=document.getElementById('pd-thumbs');
     var views=pics.map(function(src,n){return {src:src,label:n?'Back':'Front'}});
@@ -2311,6 +2312,9 @@ html.pc .cp-shelf .cp-store .cp-ph{height:1.05in}
 .pd-together .tg-n{flex:1;font-weight:600;line-height:1.3}
 .pd-together .tg-n small{display:block;font-weight:400;color:var(--muted);font-size:.85rem}
 .pd-together .tg-p{font-weight:700;font-variant-numeric:tabular-nums}
+.pd-tg-side{margin:1.6rem 1.2rem .6rem;padding-top:1.1rem}
+.pd-together:not(.pd-tg-side){display:none}
+@media (max-width:720px){.pd-tg-side{display:none!important}.pd-together:not(.pd-tg-side){display:block}.pd-together:not(.pd-tg-side)[hidden]{display:none}}
 </style>
 <script>
 (function(){
