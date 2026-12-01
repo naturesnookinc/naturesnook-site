@@ -475,31 +475,6 @@
  },
  {
   "name": "18-in-1 Hemp Pure-Castile Soap",
-  "variant": "Almond",
-  "form": "Liquid soap \u00b7 32 fl oz",
-  "brand": "Dr. Bronner's",
-  "dept": "Beauty & Personal Care",
-  "price": "19.03",
-  "shelf_price": "19.03",
-  "upc": "18787771327",
-  "pos": "18-IN-1 HEMP PURE-CASTILE SOAP ALMOND",
-  "source": "lip care, bug repellent, sun care & castile soap shelf photos 2026-10-16",
-  "msrp": "22.39"
- },
- {
-  "name": "18-in-1 Hemp Pure-Castile Soap",
-  "variant": "Citrus",
-  "form": "Liquid soap \u00b7 16 fl oz",
-  "brand": "Dr. Bronner's",
-  "dept": "Beauty & Personal Care",
-  "price": "11.63",
-  "shelf_price": "11.63",
-  "upc": "18787777169",
-  "pos": "18-IN-1 HEMP PURE-CASTILE SOAP CITRUS",
-  "source": "lip care, bug repellent, sun care & castile soap shelf photos 2026-10-16"
- },
- {
-  "name": "18-in-1 Hemp Pure-Castile Soap",
   "variant": "Eucalyptus",
   "form": "Liquid soap \u00b7 8 fl oz",
   "brand": "Dr. Bronner's",
@@ -534,6 +509,19 @@
   "upc": "18787776087",
   "pos": "18-IN-1 HEMP PURE-CASTILE SOAP TEA TREE",
   "source": "lip care, bug repellent, sun care & castile soap shelf photos 2026-10-16"
+ },
+ {
+  "name": "18-in-1 Pure-Castile Magic Soap",
+  "variant": "Almond",
+  "form": "Liquid soap \u00b7 32 fl oz",
+  "brand": "Dr. Bronner's",
+  "dept": "Beauty & Personal Care",
+  "price": "19.03",
+  "shelf_price": "19.03",
+  "upc": "18787771327",
+  "pos": "18-IN-1 HEMP PURE-CASTILE SOAP ALMOND",
+  "source": "lip care, bug repellent, sun care & castile soap shelf photos 2026-10-16",
+  "msrp": "22.39"
  },
  {
   "name": "18-in-1 Pure-Castile Magic Soap",
@@ -583,6 +571,18 @@
   "price": "7.21",
   "shelf_price": "7.21",
   "upc": "18787777084",
+  "pos": "18-IN-1 HEMP PURE-CASTILE SOAP CITRUS",
+  "source": "lip care, bug repellent, sun care & castile soap shelf photos 2026-10-16"
+ },
+ {
+  "name": "18-in-1 Pure-Castile Magic Soap",
+  "variant": "Citrus",
+  "form": "Liquid soap \u00b7 16 fl oz",
+  "brand": "Dr. Bronner's",
+  "dept": "Beauty & Personal Care",
+  "price": "11.63",
+  "shelf_price": "11.63",
+  "upc": "18787777169",
   "pos": "18-IN-1 HEMP PURE-CASTILE SOAP CITRUS",
   "source": "lip care, bug repellent, sun care & castile soap shelf photos 2026-10-16"
  },

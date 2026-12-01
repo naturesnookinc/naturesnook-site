@@ -68854,5 +68854,624 @@
   "foot": "",
   "other": "",
   "notes": ""
+ },
+ "766298007120": {
+  "title": "Supplement Facts",
+  "serving": "1 heaping scoop (approximately 8.9 grams)",
+  "servings": "approximately 45",
+  "rows": [
+   [
+    "Calories",
+    "25",
+    "",
+    0
+   ],
+   [
+    "Total Carbohydrate",
+    "5 g",
+    "2%^",
+    0
+   ],
+   [
+    "Dietary Fiber",
+    "4 g",
+    "14%^",
+    1
+   ],
+   [
+    "Total Sugars",
+    "<1 g",
+    "†",
+    1
+   ],
+   [
+    "Protein",
+    "1 g",
+    "2%^",
+    0
+   ],
+   [
+    "Psyllium powder (husk)",
+    "4 g",
+    "†",
+    0
+   ],
+   [
+    "Flax (Linum usitatissimum) powder (seed)",
+    "2.25 g",
+    "†",
+    0
+   ],
+   [
+    "L-Glutamine (free-form)",
+    "1 g",
+    "†",
+    0
+   ],
+   [
+    "Deglycyrrhizinated licorice (Glycyrrhiza glabra) extract (root)",
+    "600 mg",
+    "†",
+    0
+   ],
+   [
+    "Marshmallow (Althaea officinalis) extract (root)",
+    "400 mg",
+    "†",
+    0
+   ],
+   [
+    "Aloe vera (Aloe barbadensis) extract (inner fillet) (standardized to contain 10% polysaccharides)",
+    "100 mg",
+    "†",
+    0
+   ],
+   [
+    "Slippery elm (Ulmus fulva) powder (bark)",
+    "200 mg",
+    "†",
+    0
+   ],
+   [
+    "Triphala (a proprietary blend of chebula (Terminalia chebula), belleric myrobalan (Terminalia bellerica), and amla (Emblica officinalis) extracts (fruit))",
+    "90 mg",
+    "†",
+    0
+   ]
+  ],
+  "foot": "† Daily value (DV) not established. ^ Percent daily values are based on a 2,000 calorie diet.",
+  "other": "stevia leaf extract, ascorbyl palmitate",
+  "notes": "",
+  "by": ""
+ },
+ "766298017136": {
+  "title": "Supplement Facts",
+  "serving": "1 capsule",
+  "servings": "120",
+  "rows": [
+   [
+    "Vitamin A (as vitamin A acetate and 73% beta carotene)",
+    "1,125 mcg",
+    "",
+    0
+   ],
+   [
+    "Vitamin C (as ascorbic acid)",
+    "180 mg",
+    "",
+    0
+   ],
+   [
+    "Vitamin D (as cholecalciferol) (D3)",
+    "50 mcg (2,000 IU)",
+    "",
+    0
+   ],
+   [
+    "Vitamin E (as d-alpha tocopherol succinate)",
+    "20 mg",
+    "",
+    0
+   ],
+   [
+    "Niacin (as niacinamide)",
+    "20 mg",
+    "",
+    0
+   ],
+   [
+    "Vitamin B6 (as pyridoxal 5' phosphate, activated B6)",
+    "4 mg",
+    "",
+    0
+   ],
+   [
+    "Folate (as Metafolin® L-5-MTHF)",
+    "667 mcg DFE (400 mcg L-5-MTHF)",
+    "",
+    0
+   ],
+   [
+    "Vitamin B12 (as methylcobalamin)",
+    "500 mcg",
+    "",
+    0
+   ],
+   [
+    "Biotin",
+    "300 mcg",
+    "",
+    0
+   ],
+   [
+    "Pantothenic acid (as calcium pantothenate) (B5)",
+    "18 mg",
+    "",
+    0
+   ],
+   [
+    "Choline (as choline bitartrate)",
+    "50 mg",
+    "",
+    0
+   ],
+   [
+    "Iodine (as potassium iodide)",
+    "150 mcg",
+    "",
+    0
+   ],
+   [
+    "Zinc (as zinc citrate)",
+    "25 mg",
+    "",
+    0
+   ],
+   [
+    "Selenium (as selenomethionine)",
+    "70 mcg",
+    "",
+    0
+   ],
+   [
+    "Manganese (as manganese citrate)",
+    "2 mg",
+    "",
+    0
+   ],
+   [
+    "Chromium (as chromium polynicotinate)",
+    "200 mcg",
+    "",
+    0
+   ],
+   [
+    "Molybdenum (as TRAACS® molybdenum glycinate chelate)",
+    "75 mcg",
+    "",
+    0
+   ],
+   [
+    "Boron (as boron glycinate)",
+    "1 mg",
+    "",
+    0
+   ],
+   [
+    "Inositol",
+    "25 mg",
+    "",
+    0
+   ],
+   [
+    "CoenzymeQ10 (as CoQ10 and as ≈18% from sustained-release MicroActive® Q10-cyclodextrin complex)",
+    "50 mg",
+    "",
+    0
+   ],
+   [
+    "Alpha lipoic acid",
+    "50 mg",
+    "",
+    0
+   ],
+   [
+    "FloraGLO® lutein",
+    "3 mg",
+    "",
+    0
+   ],
+   [
+    "Zeaxanthin",
+    "500 mcg",
+    "",
+    0
+   ],
+   [
+    "Lycopene",
+    "500 mcg",
+    "",
+    0
+   ]
+  ],
+  "foot": "",
+  "other": "vegetarian capsule (cellulose, water), hypoallergenic plant fiber (cellulose), ascorbyl palmitate, and silica.",
+  "notes": "Thiamin, riboflavin, vitamin K and the % Daily Values are printed on the label photos. ChromMate® brand niacin-bound chromium. ChromMate® & logo are trademarks of Lonza or its affiliates. MicroActive® is a registered trademark of BioActives, LLC. FloraGLO® is a registered trademark of Kemin Industries, Inc.",
+  "by": ""
+ },
+ "766298026114": {
+  "title": "Supplement Facts",
+  "serving": "1.5 tsp (5 g)",
+  "servings": "about 60",
+  "rows": [
+   [
+    "Creatine monohydrate",
+    "5 g",
+    "*",
+    0
+   ]
+  ],
+  "foot": "* Daily value (DV) not established",
+  "other": "",
+  "notes": "",
+  "by": ""
+ },
+ "766298010427": {
+  "title": "Supplement Facts",
+  "serving": "2 capsules",
+  "servings": "30",
+  "rows": [
+   [
+    "Calcium (as calcium citrate)",
+    "50 mg",
+    "4%",
+    0
+   ],
+   [
+    "Magnesium (as magnesium citrate and 33% magnesium glycinate)",
+    "150 mg",
+    "36%",
+    0
+   ],
+   [
+    "Potassium (as potassium citrate)",
+    "50 mg",
+    "1%",
+    0
+   ],
+   [
+    "Passion flower (Passiflora incarnata) aerial parts",
+    "100 mg",
+    "*",
+    0
+   ],
+   [
+    "Lemon balm (Melissa officinalis) extract (leaf)",
+    "50 mg",
+    "*",
+    0
+   ],
+   [
+    "Chamomile (Matricaria recutita) extract (flower)",
+    "50 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "* Daily value (DV) not established",
+  "other": "vegetarian capsule (cellulose, water), ascorbyl palmitate",
+  "notes": "",
+  "by": ""
+ },
+ "766298010410": {
+  "title": "Supplement Facts",
+  "serving": "2 capsules",
+  "servings": "90",
+  "rows": [
+   [
+    "Calcium (as calcium citrate)",
+    "150 mg",
+    "10%",
+    0
+   ],
+   [
+    "Magnesium (as magnesium citrate and 33% as magnesium glycinate)",
+    "150 mg",
+    "36%",
+    0
+   ],
+   [
+    "Potassium (as potassium citrate)",
+    "50 mg",
+    "1%",
+    0
+   ],
+   [
+    "Passionflower (Passiflora incarnata) extract (aerial parts)",
+    "100 mg",
+    "*",
+    0
+   ],
+   [
+    "Lemon balm (Melissa officinalis) extract (leaf)",
+    "50 mg",
+    "*",
+    0
+   ],
+   [
+    "Chamomile (Matricaria recutita) extract (flower)",
+    "50 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "* Daily value (DV) not established",
+  "other": "vegetarian capsule (cellulose, water), ascorbyl palmitate",
+  "notes": "",
+  "by": ""
+ },
+ "766298001746": {
+  "title": "Supplement Facts",
+  "serving": "1 capsule",
+  "servings": "90",
+  "rows": [
+   [
+    "Magnesium (as magnesium glycinate)",
+    "120 mg",
+    "29%",
+    0
+   ]
+  ],
+  "foot": "",
+  "other": "vegetarian capsule (cellulose, water), ascorbyl palmitate",
+  "notes": "",
+  "by": ""
+ },
+ "766298001753": {
+  "title": "Supplement Facts",
+  "serving": "1 capsule",
+  "servings": "180",
+  "rows": [
+   [
+    "Magnesium (as magnesium glycinate)",
+    "120 mg",
+    "29%",
+    0
+   ]
+  ],
+  "foot": "",
+  "other": "vegetarian capsule (cellulose, water), ascorbyl palmitate",
+  "notes": "",
+  "by": ""
+ },
+ "766298011295": {
+  "title": "Supplement Facts",
+  "serving": "1 scoop (approximately 4.2 g)",
+  "servings": "approximately 60",
+  "rows": [
+   [
+    "Inositol (as myo-inositol)",
+    "4 g",
+    "*",
+    0
+   ]
+  ],
+  "foot": "* Daily value (DV) not established",
+  "other": "",
+  "notes": "",
+  "by": ""
+ },
+ "766298003917": {
+  "title": "Supplement Facts",
+  "serving": "2 capsules",
+  "servings": "45",
+  "rows": [
+   [
+    "Colostrum (from bovine) (standardized to contain 40% IgG)",
+    "900 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "* Daily value (DV) not established",
+  "other": "vegetarian capsule (cellulose, water), sunflower lecithin",
+  "notes": "Contains milk.",
+  "by": ""
+ },
+ "766298017341": {
+  "title": "Supplement Facts",
+  "serving": "",
+  "servings": "30",
+  "rows": [
+   [
+    "Vitamin B12 (as adenosylcobalamin and hydroxocobalamin)",
+    "1,000 mcg",
+    "",
+    0
+   ]
+  ],
+  "foot": "",
+  "other": "",
+  "notes": "Serving size and % Daily Value are printed on the label photos.",
+  "by": ""
+ },
+ "766298004495": {
+  "title": "Supplement Facts",
+  "serving": "1 capsule",
+  "servings": "120",
+  "rows": [
+   [
+    "Thiamin (as thiamin HCl) (B1)",
+    "100 mg",
+    "",
+    0
+   ],
+   [
+    "Riboflavin (B2)",
+    "12.7 mg",
+    "",
+    0
+   ],
+   [
+    "Niacin",
+    "108 mg",
+    "",
+    0
+   ],
+   [
+    "Vitamin B6",
+    "16.7 mg",
+    "",
+    0
+   ],
+   [
+    "Folate (as Metafolin® L-5-MTHF)",
+    "667 mcg DFE (400 mcg L-5-MTHF)",
+    "167%",
+    0
+   ],
+   [
+    "Vitamin B12 (as methylcobalamin)",
+    "400 mcg",
+    "",
+    0
+   ],
+   [
+    "Biotin",
+    "100 mcg",
+    "",
+    0
+   ],
+   [
+    "Pantothenic acid",
+    "100 mg",
+    "",
+    0
+   ]
+  ],
+  "foot": "",
+  "other": "vegetarian capsule (cellulose, water), ascorbyl palmitate.",
+  "notes": "Ingredient forms and % Daily Values are printed on the label photos.",
+  "by": ""
+ },
+ "766298014760": {
+  "title": "Label Details",
+  "by": "",
+  "serving": "",
+  "servings": "",
+  "rows": [
+   [
+    "The full Supplement Facts panel is printed on the label photos",
+    "",
+    "",
+    0
+   ]
+  ],
+  "foot": "",
+  "other": "",
+  "notes": ""
+ },
+ "766298008820": {
+  "title": "Label Details",
+  "by": "",
+  "serving": "",
+  "servings": "",
+  "rows": [
+   [
+    "The full Supplement Facts panel is printed on the label photos",
+    "",
+    "",
+    0
+   ]
+  ],
+  "foot": "",
+  "other": "",
+  "notes": ""
+ },
+ "766298013589": {
+  "title": "Label Details",
+  "by": "",
+  "serving": "",
+  "servings": "",
+  "rows": [
+   [
+    "The full Supplement Facts panel is printed on the label photos",
+    "",
+    "",
+    0
+   ]
+  ],
+  "foot": "",
+  "other": "",
+  "notes": ""
+ },
+ "18787761168": {
+  "title": "Label Details",
+  "by": "",
+  "serving": "",
+  "servings": "",
+  "rows": [
+   [
+    "Ingredients: Water, Organic Coconut Oil, Organic Palm Kernel Oil, Potassium Hydroxide, Organic Olive Oil, Organic Hemp Seed Oil, Organic Jojoba Oil, Natural Almond Fragrance, Citric Acid, Tocopherol",
+    "",
+    "",
+    0
+   ],
+   [
+    "Certified organic and certified fair trade ingredient marks are shown on the label photos",
+    "",
+    "",
+    0
+   ]
+  ],
+  "foot": "",
+  "other": "",
+  "notes": ""
+ },
+ "18787771327": {
+  "title": "Label Details",
+  "by": "",
+  "serving": "",
+  "servings": "",
+  "rows": [
+   [
+    "Ingredients: Water, Organic Coconut Oil, Potassium Hydroxide, Organic Palm Kernel Oil, Organic Olive Oil, Organic Hemp Seed Oil, Organic Jojoba Wax, Natural Almond Fragrance, Citric Acid, Tocopherol",
+    "",
+    "",
+    0
+   ],
+   [
+    "Certified organic and certified fair trade ingredient marks are shown on the label photos",
+    "",
+    "",
+    0
+   ]
+  ],
+  "foot": "",
+  "other": "",
+  "notes": ""
+ },
+ "18787777169": {
+  "title": "Label Details",
+  "by": "",
+  "serving": "",
+  "servings": "",
+  "rows": [
+   [
+    "Ingredients: Water, Organic Coconut Oil, Potassium Hydroxide, Organic Palm Kernel Oil, Organic Olive Oil, Limonene, Organic Orange Oil, Organic Hemp Seed Oil, Organic Jojoba Wax, Organic Lemon Oil, Organic Lime Oil, Citric Acid, Tocopherol, Citral, Linalool",
+    "",
+    "",
+    0
+   ],
+   [
+    "Certified organic and certified fair trade ingredient marks are shown on the label photos",
+    "",
+    "",
+    0
+   ]
+  ],
+  "foot": "",
+  "other": "",
+  "notes": ""
  }
 }
