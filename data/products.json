@@ -6071,18 +6071,6 @@
  },
  {
   "name": "Best Bites",
-  "variant": "Super Hot, no added nitrites, gluten free",
-  "form": "4.4 oz",
-  "brand": "Country Prime Meats",
-  "dept": "Grocery",
-  "price": "6.45",
-  "shelf_price": "6.45",
-  "upc": "698189002221",
-  "pos": "BEST BITES SUPER HOT, NO ADDED NITRITES, GLUTEN FREE",
-  "source": "ginger candy, meat snacks, seeds & nuts shelf photos 2026-10-20"
- },
- {
-  "name": "Best Bites",
   "variant": "Teriyaki Style, no added nitrites, gluten free",
   "form": "4.4 oz",
   "brand": "Country Prime Meats",
@@ -8038,30 +8026,6 @@
   "source": "Vitamin E/K & calcium aisle photos 2026-10-15"
  },
  {
-  "name": "Booty Salve",
-  "variant": "Organic",
-  "form": "Salve \u00b7 1 oz",
-  "brand": "Herb Lore",
-  "dept": "Beauty & Personal Care",
-  "price": "13.48",
-  "shelf_price": "13.48",
-  "upc": "810127580336",
-  "pos": "BOOTY SALVE",
-  "source": "topicals aisle photos 2026-10-14"
- },
- {
-  "name": "Booty Salve",
-  "variant": "Organic",
-  "form": "Salve \u00b7 1 oz",
-  "brand": "Herb Lore",
-  "dept": "Beauty & Personal Care",
-  "price": "18.00",
-  "shelf_price": "18.00",
-  "upc": "810127580343",
-  "pos": "BOOTY SALVE",
-  "source": "topicals aisle photos 2026-10-14"
- },
- {
   "name": "Borage Oil",
   "variant": "1000 mg, concentrated GLA",
   "form": "Dietary supplement \u00b7 60 softgels",
@@ -9852,19 +9816,6 @@
   "pos": "CALCIUM LACTATE 10 GR 250 TABS",
   "source": "Vitamin E/K & calcium aisle photos 2026-10-15",
   "msrp": "21.99"
- },
- {
-  "name": "Calcium Magnesium",
-  "variant": "Liquid herbal & mineral supplement, with vitamin D",
-  "form": "Dietary supplement \u00b7 17 fl oz (500 ml)",
-  "brand": "Floradix",
-  "dept": "Vitamins & Supplements",
-  "price": "42.49",
-  "shelf_price": "42.49",
-  "upc": "850026260038",
-  "pos": "CALCIUM AND MAGNESIUM LIQUID",
-  "source": "Vitamin E/K & calcium aisle photos 2026-10-15",
-  "msrp": "49.99"
  },
  {
   "name": "Calcium Magnesium",
@@ -12882,18 +12833,6 @@
   "shelf_price": "33.98",
   "upc": "89836009456",
   "pos": "CILANTRO LEAF 16 OZ",
-  "source": "bulk herbs C shelf photos 2026-10-16"
- },
- {
-  "name": "Cilantro Leaf",
-  "variant": "Organic, cut & sifted",
-  "form": "Bulk \u00b7 4 oz",
-  "brand": "Starwest Botanicals",
-  "dept": "Grocery",
-  "price": "10.80",
-  "shelf_price": "10.80",
-  "upc": "767963125149",
-  "pos": "CILANTRO LEAF 4 OZ",
   "source": "bulk herbs C shelf photos 2026-10-16"
  },
  {
@@ -16012,19 +15951,6 @@
   "source": "chips & juice shelf photos 2026-10-21"
  },
  {
-  "name": "Crushed Garlic",
-  "variant": "Frozen cubes, gluten free, vegan",
-  "form": "Frozen \u00b7 2.8 oz",
-  "brand": "Dorot Gardens",
-  "dept": "Grocery",
-  "price": "3.61",
-  "shelf_price": "3.61",
-  "upc": "794376100036",
-  "pos": "CRUSHED GARLIC FROZEN CUBES, GLUTEN FREE, VEGAN",
-  "source": "freezer door photos 2026-10-21",
-  "msrp": "4.25"
- },
- {
   "name": "Crushed Ginger",
   "variant": "16 frozen cubes, gluten free, vegan",
   "form": "Frozen \u00b7 2.5 oz",
@@ -16636,19 +16562,6 @@
   "upc": "788332205811",
   "pos": "KIDS D3 400IU GRAPE 1OZ",
   "source": "Kids' health aisle photos 2026-10-15"
- },
- {
-  "name": "Daily Blues",
-  "variant": "Mind & mood superfood powder",
-  "form": "Superfood powder \u00b7 4.23 oz",
-  "brand": "Zhou",
-  "dept": "Vitamins & Supplements",
-  "price": "22.18",
-  "shelf_price": "22.18",
-  "upc": "669191672771",
-  "pos": "DAILY BLUES",
-  "source": "Greens aisle photos 2026-10-15",
-  "msrp": "26.09"
  },
  {
   "name": "Daily Gentle Cleanse",
@@ -21234,18 +21147,6 @@
  },
  {
   "name": "Fenugreek Seed",
-  "variant": "Organic, caffeine free",
-  "form": "Tea \u00b7 24 tea bags",
-  "brand": "Celebration Herbals",
-  "dept": "Teas",
-  "price": "7.74",
-  "shelf_price": "7.74",
-  "upc": "628240201379",
-  "pos": "FENUGREEK SEED TEA BAGS ORG",
-  "source": "tea aisle photos 2026-10-15"
- },
- {
-  "name": "Fenugreek Seed",
   "variant": "Organic, whole",
   "form": "Bulk \u00b7 16 oz",
   "brand": "Frontier Co-op",
@@ -24712,19 +24613,6 @@
   "pos": "CHOCOLATE SILK GREENS",
   "source": "Greens aisle photos 2026-10-15",
   "msrp": "42.99"
- },
- {
-  "name": "Greens Pak",
-  "variant": "Phytonutrient powder",
-  "form": "Superfood powder \u00b7 7.9 oz",
-  "brand": "Trace Minerals",
-  "dept": "Vitamins & Supplements",
-  "price": "44.20",
-  "shelf_price": "44.20",
-  "upc": "878941009396",
-  "pos": "",
-  "source": "Greens aisle photos 2026-10-15",
-  "msrp": "52.00"
  },
  {
   "name": "Grilled Chicken & Cheddar Burrito",
@@ -29305,19 +29193,6 @@
   "pos": "KIDS IMMUNE GUMMY",
   "source": "Kids' health aisle photos 2026-10-15",
   "msrp": "28.99"
- },
- {
-  "name": "Kids Multi",
-  "variant": "Orange, gummy",
-  "form": "Dietary supplement \u00b7 90 gummies",
-  "brand": "Garden of Life",
-  "dept": "Vitamins & Supplements",
-  "price": "21.25",
-  "shelf_price": "21.25",
-  "upc": "658010133326",
-  "pos": "KIDS MULTI ORNG GMMY",
-  "source": "Kids' health aisle photos 2026-10-15",
-  "msrp": "24.99"
  },
  {
   "name": "Kids Multi Gummies",
@@ -37916,21 +37791,6 @@
  },
  {
   "name": "Mycrobiome Complete Probiotic",
-  "variant": "Active, 50 billion CFU",
-  "form": "30 vegcaps \u00b7 keep refrigerated",
-  "brand": "Solaray",
-  "dept": "Vitamins & Supplements",
-  "price": "33.99",
-  "shelf_price": "33.99",
-  "upc": "76280489453",
-  "pos": "MYCROBIOME COMPLETE PROBIOTIC ACTIVE, 50 BILLION CFU",
-  "source": "refrigerated case photos 2026-10-21",
-  "msrp": "39.99",
-  "member_off": "2.00",
-  "member_until": "2026-12-29"
- },
- {
-  "name": "Mycrobiome Complete Probiotic",
   "variant": "Adult 50+",
   "form": "30 vegcaps \u00b7 keep refrigerated",
   "brand": "Solaray",
@@ -37941,36 +37801,6 @@
   "pos": "MYCROBIOME COMPLETE PROBIOTIC ADULT 50+",
   "source": "refrigerated case photos 2026-10-21",
   "msrp": "44.99",
-  "member_off": "2.00",
-  "member_until": "2026-12-29"
- },
- {
-  "name": "Mycrobiome Complete Probiotic",
-  "variant": "Men's, 50 billion CFU",
-  "form": "30 vegcaps \u00b7 keep refrigerated",
-  "brand": "Solaray",
-  "dept": "Vitamins & Supplements",
-  "price": "38.24",
-  "shelf_price": "38.24",
-  "upc": "76280497960",
-  "pos": "MYCROBIOME COMPLETE PROBIOTIC MEN'S, 50 BILLION CFU",
-  "source": "refrigerated case photos 2026-10-21",
-  "msrp": "44.99",
-  "member_off": "2.00",
-  "member_until": "2026-12-29"
- },
- {
-  "name": "Mycrobiome Complete Probiotic",
-  "variant": "Mood, 50 billion CFU",
-  "form": "30 vegcaps \u00b7 keep refrigerated",
-  "brand": "Solaray",
-  "dept": "Vitamins & Supplements",
-  "price": "33.99",
-  "shelf_price": "33.99",
-  "upc": "76280561548",
-  "pos": "MYCROBIOME COMPLETE PROBIOTIC MOOD, 50 BILLION CFU",
-  "source": "refrigerated case photos 2026-10-21",
-  "msrp": "39.99",
   "member_off": "2.00",
   "member_until": "2026-12-29"
  },
@@ -39989,19 +39819,6 @@
   "shelf_price": "9.64",
   "upc": "850047220004",
   "pos": "NUT GRANOLA CINNAMON PECAN, KETO, NO SUGAR ADDED",
-  "source": "salt, cookies, granola & hot cereal shelf photos 2026-10-20",
-  "msrp": "11.35"
- },
- {
-  "name": "Nut Granola",
-  "variant": "Honey Nut, keto",
-  "form": "8 oz",
-  "brand": "Nutrail",
-  "dept": "Grocery",
-  "price": "9.64",
-  "shelf_price": "9.64",
-  "upc": "850047220059",
-  "pos": "NUT GRANOLA HONEY NUT, KETO",
   "source": "salt, cookies, granola & hot cereal shelf photos 2026-10-20",
   "msrp": "11.35"
  },
@@ -43377,18 +43194,6 @@
   "msrp": "29.97"
  },
  {
-  "name": "Organic Matcha Green Tea Powder",
-  "variant": "Give a Tea",
-  "form": "Tea powder \u00b7 3 oz (85 g)",
-  "brand": "NOW Real Food",
-  "dept": "Vitamins & Supplements",
-  "price": "16.89",
-  "shelf_price": "16.89",
-  "upc": "733739042538",
-  "pos": "ORGANIC MATCHA GREEN TEA POWDE",
-  "source": "Greens aisle photos 2026-10-15"
- },
- {
   "name": "Organic Matcha Powder",
   "variant": "Fine milled whole leaf green tea",
   "form": "Tea powder \u00b7 4 oz (113 g)",
@@ -45119,19 +44924,6 @@
   "shelf_price": "2.42",
   "upc": "12000207846",
   "pos": "ORGANIC YERBA MATE BERRY BLUE",
-  "source": "drink cooler photos 2026-10-21",
-  "msrp": "2.85"
- },
- {
-  "name": "Organic Yerba Mate",
-  "variant": "Passionfruit",
-  "form": "Refrigerated \u00b7 15.5 fl oz can",
-  "brand": "Yachak",
-  "dept": "Grocery",
-  "price": "2.42",
-  "shelf_price": "2.42",
-  "upc": "12000207884",
-  "pos": "ORGANIC YERBA MATE PASSIONFRUIT",
   "source": "drink cooler photos 2026-10-21",
   "msrp": "2.85"
  },
@@ -46941,18 +46733,6 @@
  {
   "name": "Phytocillin",
   "variant": "Supports respiratory & digestive health",
-  "form": "30 softgels",
-  "brand": "Herbs Etc.",
-  "dept": "Vitamins & Supplements",
-  "price": "16.39",
-  "shelf_price": "16.39",
-  "upc": "765704525630",
-  "pos": "PHYTOCILLIN 30",
-  "source": "allergy, cold & respiratory shelf photos 2026-10-16"
- },
- {
-  "name": "Phytocillin",
-  "variant": "Supports respiratory & digestive health",
   "form": "60 softgels",
   "brand": "Herbs Etc.",
   "dept": "Vitamins & Supplements",
@@ -47645,19 +47425,6 @@
   "upc": "P01518-C16",
   "pos": "POKE ROOT 16 OZ",
   "source": "bulk herbs M-R shelf photos 2026-10-16"
- },
- {
-  "name": "Polen de Pino (Pine Pollen)",
-  "variant": "Pinus massoniana",
-  "form": "90 vegetarian capsules",
-  "brand": "Bio Nutrition",
-  "dept": "Vitamins & Supplements",
-  "price": "19.51",
-  "shelf_price": "19.51",
-  "upc": "854936003815",
-  "pos": "POLEN DE PINO (PINE POLLEN)",
-  "source": "single herbs K-S shelf photos 2026-10-16",
-  "msrp": "22.95"
  },
  {
   "name": "Pomegranate Oil",
@@ -48733,19 +48500,6 @@
   "source": "refrigerated case photos 2026-10-21"
  },
  {
-  "name": "Primadophilus Kids",
-  "variant": "Cherry chewables, ages 2+",
-  "form": "60 chewable tablets \u00b7 keep refrigerated",
-  "brand": "Nature's Way",
-  "dept": "Vitamins & Supplements",
-  "price": "17.42",
-  "shelf_price": "17.42",
-  "upc": "33674110355",
-  "pos": "PRIMADOPHILUS KIDS CHERRY CHEWABLES, AGES 2+",
-  "source": "refrigerated case photos 2026-10-21",
-  "msrp": "20.49"
- },
- {
   "name": "Primadophilus Probiotic",
   "variant": "For healthy digestive flora",
   "form": "90 capsules \u00b7 keep refrigerated",
@@ -48935,18 +48689,6 @@
   "shelf_price": "10.27",
   "upc": "850007391287",
   "pos": "PROBIOTIC COCONUT YOGURT HARVEST STRAWBERRY",
-  "source": "refrigerated case photos 2026-10-21"
- },
- {
-  "name": "Probiotic Coconut Yogurt",
-  "variant": "Original",
-  "form": "Refrigerated \u00b7 8 oz",
-  "brand": "Coconut Cult",
-  "dept": "Grocery",
-  "price": "10.27",
-  "shelf_price": "10.27",
-  "upc": "850007391003",
-  "pos": "PROBIOTIC COCONUT YOGURT ORIGINAL",
   "source": "refrigerated case photos 2026-10-21"
  },
  {
@@ -51605,18 +51347,6 @@
   "msrp": "32.49"
  },
  {
-  "name": "Red Bulgur",
-  "variant": "Whole grain, non-GMO",
-  "form": "28 oz",
-  "brand": "Bob's Red Mill",
-  "dept": "Grocery",
-  "price": "4.15",
-  "shelf_price": "4.15",
-  "upc": "39978111241",
-  "pos": "RED BULGUR WHOLE GRAIN, NON-GMO",
-  "source": "flour, grains, beans & rice shelf photos 2026-10-20"
- },
- {
   "name": "Red Clover",
   "variant": "",
   "form": "Herbal supplement \u00b7 1 fl oz (30 ml)",
@@ -53894,21 +53624,6 @@
   "member_until": "2026-12-29"
  },
  {
-  "name": "Sambucus Kids Elderberry Syrup",
-  "variant": "Organic, traditional",
-  "form": "Dietary supplement \u00b7 4 fl oz (120 ml)",
-  "brand": "Nature's Way",
-  "dept": "Vitamins & Supplements",
-  "price": "18.27",
-  "shelf_price": "18.27",
-  "upc": "33674157978",
-  "pos": "SAMBUCUS FOR KIDS 4OZ",
-  "source": "Kids' health aisle photos 2026-10-15",
-  "msrp": "21.49",
-  "member_off": "3.00",
-  "member_until": "2026-12-29"
- },
- {
   "name": "Sambucus Kids Immune Syrup",
   "variant": "With propolis & echinacea",
   "form": "Dietary supplement \u00b7 4 fl oz (120 ml)",
@@ -53920,21 +53635,6 @@
   "pos": "SAMBUCUS IMMUNE SYRUP 4OZ",
   "source": "Kids' health aisle photos 2026-10-15",
   "msrp": "16.79"
- },
- {
-  "name": "Sambucus Kids Immune Syrup",
-  "variant": "Elderberry with propolis & echinacea, ages 2+",
-  "form": "4 fl oz",
-  "brand": "Nature's Way",
-  "dept": "Vitamins & Supplements",
-  "price": "15.29",
-  "shelf_price": "15.29",
-  "upc": "33674069738",
-  "pos": "KIDS SAMBUCUS IMMUNE SYRUP",
-  "source": "quercetin, elderberry, manuka & throat shelf photos 2026-10-16",
-  "msrp": "17.99",
-  "member_off": "3.00",
-  "member_until": "2026-12-29"
  },
  {
   "name": "Sambucus Kids Immune Syrup",
@@ -54464,18 +54164,6 @@
   "shelf_price": "24.65",
   "upc": "89836027023",
   "pos": "SENNA LEAF 16 OZ",
-  "source": "bulk herbs R-Y shelf photos 2026-10-16"
- },
- {
-  "name": "Senna Leaf Powder",
-  "variant": "Organic",
-  "form": "Bulk \u00b7 16 oz",
-  "brand": "Starwest Botanicals",
-  "dept": "Herbs & Tinctures",
-  "price": "19.55",
-  "shelf_price": "19.55",
-  "upc": "767963068835",
-  "pos": "SENNA LEAF POWDER 16 OZ",
   "source": "bulk herbs R-Y shelf photos 2026-10-16"
  },
  {
@@ -55300,18 +54988,6 @@
   "upc": "728177010454",
   "pos": "SKIN OINTMENT",
   "source": "topicals aisle photos 2026-10-14"
- },
- {
-  "name": "Skin Smooth",
-  "variant": "Sustained release, for cellulite & skin nourishment",
-  "form": "30 capsules",
-  "brand": "Garden of Life",
-  "dept": "Vitamins & Supplements",
-  "price": "42.49",
-  "shelf_price": "42.49",
-  "upc": "658010133173",
-  "pos": "SKIN SMOOTH",
-  "source": "hair, skin & nails and skin care shelf photos 2026-10-16"
  },
  {
   "name": "Skinny Mini Diet",
@@ -56230,19 +55906,6 @@
   "pos": "SOUTHERN STRAWBERRY LEMONADE ORGANIC",
   "source": "drink cooler photos 2026-10-21",
   "msrp": "3.49"
- },
- {
-  "name": "Southwest Taco Simmer Sauce",
-  "variant": "Organic, for beef",
-  "form": "Sauce \u00b7 8 oz (227 g)",
-  "brand": "Simply Organic",
-  "dept": "Grocery",
-  "price": "3.57",
-  "shelf_price": "3.57",
-  "upc": "89836196316",
-  "pos": "SOUTHWEST TACO",
-  "source": "Spice aisle photos 2026-10-15",
-  "msrp": "4.19"
  },
  {
   "name": "Sovereign Copper",
@@ -57938,18 +57601,6 @@
   "source": "Vitamin E/K & calcium aisle photos 2026-10-15"
  },
  {
-  "name": "Sun-E Liquid",
-  "variant": "",
-  "form": "Skin oil \u00b7 4 fl oz",
-  "brand": "NOW Solutions",
-  "dept": "Beauty & Personal Care",
-  "price": "19.19",
-  "shelf_price": "19.19",
-  "upc": "733739009340",
-  "pos": "SUN-E LIQUID 4 FL OZ",
-  "source": "oils & body care shelf photos 2026-10-14"
- },
- {
   "name": "Sunflower Lecithin",
   "variant": "1,200 mg, nervous system support",
   "form": "100 softgels",
@@ -58572,18 +58223,6 @@
   "source": "hair, skin & nails and skin care shelf photos 2026-10-16"
  },
  {
-  "name": "Super Simple Seeds",
-  "variant": "Sunflower & pumpkin, zero salt",
-  "form": "14 oz",
-  "brand": "Go Raw",
-  "dept": "Grocery",
-  "price": "15.89",
-  "shelf_price": "15.89",
-  "upc": "859888000417",
-  "pos": "SUPER SIMPLE SEEDS SUNFLOWER & PUMPKIN, ZERO SALT",
-  "source": "ginger candy, meat snacks, seeds & nuts shelf photos 2026-10-20"
- },
- {
   "name": "Super Slim",
   "variant": "Herbal tea, caffeine free",
   "form": "Tea \u00b7 20 tea bags",
@@ -59083,19 +58722,6 @@
   "upc": "306960717133",
   "pos": "SYMPHYTUM OFFICINALE 30C",
   "source": "homeopathic aisle photos 2026-10-14"
- },
- {
-  "name": "Synergy Kombucha",
-  "variant": "Gingerade",
-  "form": "Refrigerated \u00b7 16 fl oz",
-  "brand": "GT's",
-  "dept": "Grocery",
-  "price": "3.99",
-  "shelf_price": "3.99",
-  "upc": "722430200163",
-  "pos": "SYNERGY KOMBUCHA GINGERADE",
-  "source": "drink cooler photos 2026-10-21",
-  "msrp": "4.59"
  },
  {
   "name": "T-Male",
@@ -60454,19 +60080,6 @@
   "upc": "51299111663",
   "pos": "TOASTED COCONUT HARD TOFFEE WITH SEA SALT, VEGAN",
   "source": "chocolate & candy shelf photos 2026-10-20"
- },
- {
-  "name": "Toasted Snack Crackers",
-  "variant": "Coconut, gluten free, vegan",
-  "form": "4 oz",
-  "brand": "Craize",
-  "dept": "Grocery",
-  "price": "4.84",
-  "shelf_price": "4.84",
-  "upc": "860493002277",
-  "pos": "TOASTED SNACK CRACKERS COCONUT, GLUTEN FREE, VEGAN",
-  "source": "crackers, spreads, jams, smoothies & soda shelf photos 2026-10-21",
-  "msrp": "5.69"
  },
  {
   "name": "Toasted Snack Crackers",
