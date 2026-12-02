@@ -26138,6 +26138,18 @@
  },
  {
   "name": "Herbal Eye Formula",
+  "variant": "Original formula",
+  "form": "100 vegetarian capsules",
+  "brand": "Dr. Christopher's",
+  "dept": "Vitamins & Supplements",
+  "price": "35.49",
+  "shelf_price": "35.49",
+  "upc": "84783891208",
+  "pos": "NOURISH HERBAL EYEBRIGHT",
+  "source": "Eye, antioxidant & CoQ10 aisle photos 2026-10-15"
+ },
+ {
+  "name": "Herbal Eye Formula",
   "variant": "Original formula, liquid",
   "form": "1 fl oz",
   "brand": "Dr. Christopher's",
@@ -26147,18 +26159,6 @@
   "upc": "810217290329",
   "pos": "HERBAL EYE FORMULA",
   "source": "single herbs & Dr. Christopher shelf photos 2026-10-16"
- },
- {
-  "name": "Herbal Eyebright Formula",
-  "variant": "",
-  "form": "Herbal supplement \u00b7 100 veggie caps",
-  "brand": "Dr. Christopher's",
-  "dept": "Vitamins & Supplements",
-  "price": "35.49",
-  "shelf_price": "35.49",
-  "upc": "84783891208",
-  "pos": "NOURISH HERBAL EYEBRIGHT",
-  "source": "Eye, antioxidant & CoQ10 aisle photos 2026-10-15"
  },
  {
   "name": "Herbal Laxative Tabs",
@@ -28268,6 +28268,19 @@
   "upc": "733739032935",
   "pos": "JOINT SUPPORT CREAM 4 OZ",
   "source": "topicals aisle photos 2026-10-14"
+ },
+ {
+  "name": "Joint Formula",
+  "variant": "Original formula",
+  "form": "100 vegetarian capsules",
+  "brand": "Dr. Christopher's",
+  "dept": "Vitamins & Supplements",
+  "price": "25.29",
+  "shelf_price": "25.29",
+  "upc": "84783891307",
+  "pos": "JOINT FORMULA",
+  "source": "single herbs & Dr. Christopher shelf photos 2026-12-02",
+  "msrp": "29.75"
  },
  {
   "name": "Jojoba Oil",
@@ -35553,6 +35566,19 @@
   "msrp": "33.32",
   "member_off": "4.00",
   "member_until": "2026-12-29"
+ },
+ {
+  "name": "Metaburn Herbal Weight Formula",
+  "variant": "Original formula",
+  "form": "100 vegetarian capsules",
+  "brand": "Dr. Christopher's",
+  "dept": "Vitamins & Supplements",
+  "price": "25.07",
+  "shelf_price": "25.07",
+  "upc": "84783891734",
+  "pos": "METABURN HERBAL WEIGHT",
+  "source": "single herbs & Dr. Christopher shelf photos 2026-12-02",
+  "msrp": "29.50"
  },
  {
   "name": "Metal Clenz",
