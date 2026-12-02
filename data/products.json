@@ -2818,8 +2818,8 @@
   "form": "Deodorant \u00b7 2.65 oz",
   "brand": "Schmidt's",
   "dept": "Beauty & Personal Care",
-  "price": "13.59",
-  "shelf_price": "13.59",
+  "price": "16.53",
+  "shelf_price": "16.53",
   "upc": "859139006083",
   "pos": "ALUMINUM-FREE DEODORANT ROSE & VANILLA",
   "source": "deodorant, bar soap, hand soap & bath shelf photos 2026-10-16"
@@ -12366,8 +12366,8 @@
   "form": "Bulk \u00b7 16 oz",
   "brand": "Frontier Co-op",
   "dept": "Herbs & Tinctures",
-  "price": "15.46",
-  "shelf_price": "15.46",
+  "price": "26.89",
+  "shelf_price": "26.89",
   "upc": "89836005359",
   "pos": "CHICKWEED 16 OZ",
   "source": "bulk herbs C shelf photos 2026-10-16"
@@ -25606,12 +25606,11 @@
   "form": "Coffee alternative \u00b7 11 oz",
   "brand": "Teeccino",
   "dept": "Teas",
-  "price": "13.17",
-  "shelf_price": "13.17",
+  "price": "13.89",
+  "shelf_price": "13.89",
   "upc": "795239800605",
   "pos": "COFFEE ALT HZLNUT ORG",
-  "source": "tea aisle photos 2026-10-15",
-  "msrp": "15.49"
+  "source": "tea aisle photos 2026-10-15"
  },
  {
   "name": "Hazelnut Milk Chocolate Style Bar",
@@ -33120,8 +33119,8 @@
   "form": "3 oz",
   "brand": "Dr. Bronner's",
   "dept": "Grocery",
-  "price": "5.55",
-  "shelf_price": "5.55",
+  "price": "6.24",
+  "shelf_price": "6.24",
   "upc": "18787505786",
   "pos": "MAGIC ALL-ONE CHOCOLATE BAR ROASTED WHOLE HAZELNUT",
   "source": "chocolate & candy shelf photos 2026-10-20"
@@ -44610,12 +44609,12 @@
   "form": "7.8 oz",
   "brand": "Late July",
   "dept": "Grocery",
-  "price": "4.97",
-  "shelf_price": "4.97",
+  "price": "6.24",
+  "shelf_price": "6.24",
   "upc": "815099022594",
   "pos": "ORGANIC TORTILLA CHIPS NACHO CHEESE",
   "source": "chips & juice shelf photos 2026-10-21",
-  "msrp": "5.85"
+  "msrp": "7.35"
  },
  {
   "name": "Organic Tortilla Chips",
@@ -44623,11 +44622,12 @@
   "form": "11 oz",
   "brand": "Late July",
   "dept": "Grocery",
-  "price": "4.97",
-  "shelf_price": "4.97",
+  "price": "6.24",
+  "shelf_price": "6.24",
   "upc": "815099021634",
   "pos": "ORGANIC TORTILLA CHIPS SEA SALT",
-  "source": "chips & juice shelf photos 2026-10-21"
+  "source": "chips & juice shelf photos 2026-10-21",
+  "msrp": "7.35"
  },
  {
   "name": "Organic Tortilla Chips",
@@ -66195,12 +66195,12 @@
   "form": "4.25 oz",
   "brand": "Wild Planet",
   "dept": "Grocery",
-  "price": "3.65",
-  "shelf_price": "3.65",
+  "price": "4.97",
+  "shelf_price": "4.97",
   "upc": "829696001708",
   "pos": "WILD SKINLESS & BONELESS SARDINES IN EXTRA VIRGIN OLIVE OIL",
   "source": "Wild Planet, Fillos, ready meals shelf photos 2026-10-21",
-  "msrp": "4.29"
+  "msrp": "5.85"
  },
  {
   "name": "Wild Sockeye Salmon",
