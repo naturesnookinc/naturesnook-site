@@ -2,17 +2,23 @@
 import json, html, os
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PICKS = ['792850907638','858699001255','858699001828','792850110991','792850023130','810074692496',
-         '367703135003','22224203050','858699001873','733739080776','18787771082','818972022391']
+         '367703135003','22224203050','858699001873','733739080776','18787771082','818972022391',
+         # PUR gum bags: shown without a picture until front photos are added (photo_lib.py UPC front file)
+         '830028001501','830028000863','830028000771','830028000856','830028000832','830028000887']
 P = {x['upc']: x for x in json.load(open(f'{R}/data/products.json'))}
 e = html.escape
 items = []
 for u in PICKS:
     x = P.get(u)
-    if not x or not os.path.exists(f'{R}/photo_lib/w/{u}-front.webp'): continue
+    if not x: continue
     items.append(x)
 items.sort(key=lambda x: float(x['price']))
+def pic(x):
+    if os.path.exists(f'{R}/photo_lib/w/{x["upc"]}-front.webp'):
+        return f'<img src="/photo_lib/w/{x["upc"]}-front.webp" alt="" loading="lazy">'
+    return f'<span class="ph">{e(x["brand"])}</span>'
 cards = ''.join(
-    f'<li><a href="/#p{x["upc"]}"><span class="pic"><img src="/photo_lib/w/{x["upc"]}-front.webp" alt="" loading="lazy"></span>'
+    f'<li><a href="/#p{x["upc"]}"><span class="pic">{pic(x)}</span>'
     f'<span class="nm">{e(x["name"])}{(": "+e(x["variant"].split(",")[0])) if x.get("variant") and len(x["variant"].split(",")[0])<=22 else ""}</span><span class="mt">{e(x["brand"])}</span>'
     f'<span class="pr"><b>${float(x["price"]):.2f}</b></span></a></li>\n' for x in items)
 src = open(f'{R}/coupon/index.html').read()
@@ -21,6 +27,7 @@ css = src[src.index('<style>'):src.index('</style>')]
 extra = """
 h1{font-size:clamp(2.1rem,6.5vw,3.6rem)}
 .lead{text-align:center;font-size:1.05rem;margin:.7rem auto 1.4rem;max-width:40rem}
+.ph{font:800 2.4rem Archivo,sans-serif;color:#1d7542;letter-spacing:.02em}
 .gift{display:flex;gap:18px;align-items:center;background:#fff;border:2px solid var(--pine);padding:16px;margin:0 0 22px}
 .gift img{width:min(260px,42%);height:auto;flex:none}
 .gift h2{font:800 1.6rem Archivo,sans-serif;margin:0 0 .3rem}.gift p{margin:.2rem 0;line-height:1.45}
