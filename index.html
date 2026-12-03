@@ -1290,9 +1290,9 @@ header.scrolled{box-shadow:0 10px 24px -20px rgba(27,31,28,.5)}
 <aside class="month-bar" id="this-month" aria-label="This month at Nature's Nook" data-until="2027-01-01T00:00:00-07:00">
   <div class="wrap mb-in">
     <span class="mb-tag">This month</span>
-    <p class="mb-text" id="mb-text"><strong>December specials.</strong> $2 off five items through December 31.</p>
-    <a class="mb-pics" id="mb-pics" href="/coupon/" tabindex="-1" aria-hidden="true"></a>
-    <a class="mb-link" href="/coupon/">See the coupon →</a>
+    <p class="mb-text" id="mb-text"><strong>Gift cards and stocking stuffers.</strong> Give a Nature's Nook gift card this holiday season.</p>
+    <a class="mb-pics" id="mb-pics" href="#visit" tabindex="-1" aria-hidden="true"><img src="img/gift-card.webp" alt="" width="75" height="48" decoding="async"></a>
+    <a class="mb-link" href="/coupon/">See the December coupon →</a>
     <button type="button" class="mb-x" aria-label="Hide this message">×</button>
   </div>
 </aside>
@@ -2274,12 +2274,7 @@ html.pc .cp-shelf .cp-store .cp-ph{height:1.05in}
       '<span class="cp-d-name">'+esc(i[2])+'</span><span class="cp-d-meta">'+esc([i[1],size].filter(Boolean).join(' \u00b7 '))+'</span>'+
       '<span class="cp-d-price"><s>'+money(i[5])+'</s><b>'+money(i[5]-i[11])+'</b></span><span class="cp-go" aria-hidden="true">See this product →</span></a></li>';
   }).join('');
-  (function(){var pics=document.getElementById('mb-pics'),mt=document.getElementById('mb-text');if(!pics||!mt)return;
-    var u0=deals.map(function(i){return i[12]}).filter(Boolean).sort()[0],o=deals.map(function(i){return +i[11]}),m=Math.max.apply(null,o),eq=o.every(function(x){return x===o[0]});
-    if(u0){var d=new Date(u0+'T12:00:00'),W=['zero','one','two','three','four','five','six','seven','eight','nine','ten'],n=deals.length;
-      mt.innerHTML='<strong>'+d.toLocaleDateString('en-US',{month:'long'})+' specials.</strong> '+(eq?'$'+(m%1?m.toFixed(2):m)+' off':'Up to $'+(m%1?m.toFixed(2):m)+' off')+' '+(W[n]||n)+' item'+(n===1?'':'s')+' through '+d.toLocaleDateString('en-US',{month:'long',day:'numeric'})+'. No membership needed.';}
-    pics.innerHTML=deals.slice(0,5).map(function(i){var im=ph[i[6]]&&ph[i[6]][0];if(!im)return '';var s=im.replace('/w/','/s/');im=im.replace('/w/','/b/').replace(/-front\.webp/,'.webp');return '<img src="'+esc(im)+'" alt="" height="48" loading="lazy" decoding="async" onerror="this.onerror=null;this.src=\''+esc(s)+'\'">'}).join('');
-  })();
+  
   var offs=deals.map(function(i){return +i[11]}),mx=Math.max.apply(null,offs),same=offs.every(function(o){return o===offs[0]});
   var sub=document.getElementById('cp-sub'),amt='$'+(mx%1?mx.toFixed(2):mx);
   if(sub)sub.innerHTML=(same?amt+' off':'Up to '+amt+' off')+' each item below. <strong>Bring this in</strong> or show us at the register. No membership needed.';
