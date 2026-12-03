@@ -75695,5 +75695,167 @@
   "foot": "*Daily Value (DV) not established.",
   "other": "Vegetable Cellulose Capsule, Arabic Gum, Magnesium Stearate, Maltodextrin, Silica, and Cellulose. Aquamin® is a registered trademark of Marigot Ltd. of Cork Ireland.",
   "notes": ""
+ },
+ "76280001105": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "2 VegCaps",
+  "servings": "50",
+  "rows": [
+   [
+    "Alfalfa (<i>Medicago sativa</i>) (leaf)",
+    "860 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule.",
+  "notes": ""
+ },
+ "76280001303": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Astragalus (<i>Astragalus membranaceus</i>) (root)",
+    "400 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule and Organic Rice Extract Blend.",
+  "notes": "Warning (from the label): Do not use if you are pregnant."
+ },
+ "76280001600": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Beet (<i>Beta vulgaris</i>) (root)",
+    "605 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Magnesium Stearate, Cellulose.",
+  "notes": ""
+ },
+ "76280001709": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Black Cohosh (<i>Actaea racemosa</i>) (root)",
+    "540 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule.",
+  "notes": "Warning (from the label): Do not use if you are pregnant or nursing."
+ },
+ "76280001808": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Black Walnut (<i>Juglans nigra</i>) (hull)",
+    "500 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule and Rice Bran Extract. Contains: Walnut.",
+  "notes": "Warning (from the label): Not recommended for excessive or long-term use."
+ },
+ "859493010078": {
+  "title": "Label Details",
+  "by": "Pranarôm",
+  "serving": "",
+  "servings": "",
+  "rows": [
+   [
+    "100% CHAMOMILE, ROMAN (<i>Anthemis nobilis</i>)",
+    "",
+    "",
+    0
+   ],
+   [
+    "Botanical part: Flowers",
+    "",
+    "",
+    0
+   ],
+   [
+    "Extraction: Steam distilled",
+    "",
+    "",
+    0
+   ],
+   [
+    "Aromatic profile: Strong, sweet, floral",
+    "",
+    "",
+    0
+   ],
+   [
+    "Aromatic family: Monoterpene, Ester",
+    "",
+    "",
+    0
+   ],
+   [
+    "Aromatic constituents: alpha-Pinene, Angelates",
+    "",
+    "",
+    0
+   ],
+   [
+    "Direct inhalation: Yes",
+    "",
+    "",
+    0
+   ],
+   [
+    "Diffusion: Yes, 3-15 drops",
+    "",
+    "",
+    0
+   ],
+   [
+    "Topical: Yes, dilute with plant oils",
+    "",
+    "",
+    0
+   ],
+   [
+    "Size: 2 ml (.068 fl oz)",
+    "",
+    "",
+    0
+   ],
+   [
+    "Certified organic",
+    "",
+    "",
+    0
+   ]
+  ],
+  "foot": "",
+  "other": "",
+  "notes": "Precautions (from the box): From 7 years old. Keep out of reach of children. For external use only. Avoid contact with eyes and mucous membranes. Do not use while pregnant or breastfeeding. If irritation occurs, discontinue use. To remove essential oil, use plant oil."
  }
 }
