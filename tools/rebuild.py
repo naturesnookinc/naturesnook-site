@@ -43,7 +43,7 @@ try: _ver=json.load(open(ROOT+'data/photo_ver.json'))
 except Exception: _ver={}
 def _fast(u,k,d): return f'photo_lib/{d}/{u}-{k}.webp'+(f'?v={_ver[u]}' if u in _ver else '')  # data/photo_ver.json {UPC: n}: bump n after REPLACING a picture so browsers fetch the new one
 onsite={x['upc'] for x in p}; n=0
-ph['_thumbs']={}; ph['_strip']={}
+ph['_thumbs']={}; ph['_strip']={}; ph['_facts']={}  # rebuilt from the library each time so removed pictures don't linger
 for u in onsite:
     if f'{u}-front.webp' in lib:
         ks=[k for k in ('front','back','alt2','alt3','alt4','alt5') if f'{u}-{k}.webp' in lib]
