@@ -74408,5 +74408,28 @@
   "foot": "** Daily Value (DV) not established.",
   "other": "Hypromellose (capsule), silica, rice bran and ascorbyl palmitate. Contains soy.",
   "notes": ""
+ },
+ "850061160942": {
+  "title": "Supplement Facts",
+  "by": "Bio Nutrition",
+  "serving": "Two (2) softgels",
+  "servings": "45",
+  "rows": [
+   [
+    "Black Cumin Seed Oil (<i>Nigella sativa</i> L.)",
+    "500 mg",
+    "†",
+    0
+   ],
+   [
+    "Oregano Leaf (<i>Origanum minutiflorum</i>) 30:1 Extract",
+    "500 mg",
+    "†",
+    0
+   ]
+  ],
+  "foot": "† Daily value not established.",
+  "other": "Gelatin, vegetable glycerin, de-ionized water, sunflower oil.",
+  "notes": ""
  }
 }

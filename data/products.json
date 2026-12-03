@@ -7330,6 +7330,19 @@
   "msrp": "3.79"
  },
  {
+  "name": "Black Seed and Oil of Oregano",
+  "variant": "",
+  "form": "Dietary supplement \u00b7 90 softgels",
+  "brand": "Bio Nutrition",
+  "dept": "Vitamins & Supplements",
+  "price": "21.24",
+  "shelf_price": "21.24",
+  "upc": "850061160942",
+  "pos": "BLACK SEED OIL OREGANO",
+  "source": "Bio Nutrition shelf tag 2026-12-02",
+  "msrp": "24.95"
+ },
+ {
   "name": "Black Seed Oil",
   "variant": "Cold-pressed",
   "form": "Dietary supplement \u00b7 8 fl oz (240 ml)",
@@ -33497,7 +33510,8 @@
   "upc": "68958016795",
   "pos": "MAGNESIUM GLYCINATE BUFFERED CHELATED 240 VCAP",
   "source": "Natural Factors, Koope & Peak Refuel shelf photos 2026-11-20",
-  "msrp": "35.95"
+  "msrp": "35.95",
+  "fav": "Rick"
  },
  {
   "name": "Magnesium Glycinate",
