@@ -47279,63 +47279,15 @@
  },
  {
   "name": "Plastic Jug",
-  "variant": "Black",
+  "variant": "Pink, blue, purple, light blue or black",
   "form": "Bottle \u00b7 1 gallon",
   "brand": "Nature's Nook",
   "dept": "Bottles & Supplies",
   "price": "10.99",
   "shelf_price": "10.99",
-  "upc": "50045-BLACK",
-  "pos": "1 GALLON COLORED PLASTIC DISPENS (register item 50045)",
-  "source": "owner photo + register 2026-12-02"
- },
- {
-  "name": "Plastic Jug",
-  "variant": "Blue",
-  "form": "Bottle \u00b7 1 gallon",
-  "brand": "Nature's Nook",
-  "dept": "Bottles & Supplies",
-  "price": "10.99",
-  "shelf_price": "10.99",
-  "upc": "50045-BLUE",
-  "pos": "1 GALLON COLORED PLASTIC DISPENS (register item 50045)",
-  "source": "owner photo + register 2026-12-02"
- },
- {
-  "name": "Plastic Jug",
-  "variant": "Light blue, white cap",
-  "form": "Bottle \u00b7 1 gallon",
-  "brand": "Nature's Nook",
-  "dept": "Bottles & Supplies",
-  "price": "10.99",
-  "shelf_price": "10.99",
-  "upc": "50045-LTBLUE",
-  "pos": "1 GALLON COLORED PLASTIC DISPENS (register item 50045)",
-  "source": "owner photo + register 2026-12-02"
- },
- {
-  "name": "Plastic Jug",
-  "variant": "Pink",
-  "form": "Bottle \u00b7 1 gallon",
-  "brand": "Nature's Nook",
-  "dept": "Bottles & Supplies",
-  "price": "10.99",
-  "shelf_price": "10.99",
-  "upc": "50045-PINK",
-  "pos": "1 GALLON COLORED PLASTIC DISPENS (register item 50045)",
-  "source": "owner photo + register 2026-12-02"
- },
- {
-  "name": "Plastic Jug",
-  "variant": "Purple",
-  "form": "Bottle \u00b7 1 gallon",
-  "brand": "Nature's Nook",
-  "dept": "Bottles & Supplies",
-  "price": "10.99",
-  "shelf_price": "10.99",
-  "upc": "50045-PURPLE",
-  "pos": "1 GALLON COLORED PLASTIC DISPENS (register item 50045)",
-  "source": "owner photo + register 2026-12-02"
+  "upc": "50045",
+  "pos": "1 GALLON COLORED PLASTIC DISPENS",
+  "source": "owner photos + register 2026-12-02"
  },
  {
   "name": "Plastic Spray Bottle",

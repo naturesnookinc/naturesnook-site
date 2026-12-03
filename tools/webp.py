@@ -33,7 +33,7 @@ def build():
     for d in ('w', 't', 's'): os.makedirs(L + d, exist_ok=True)
     made = 0
     for f in sorted(os.listdir(L + 'w')):
-        if not f.endswith(('-front.webp', '-facts.webp', '-back.webp')): continue
+        if not f.endswith(('-front.webp', '-facts.webp', '-back.webp', '-alt2.webp','-alt3.webp','-alt4.webp','-alt5.webp')): continue
         src = L + 'w/' + f; stem = f[:-5]
         if all(os.path.exists(f'{L}{d}/{f}') and os.path.getmtime(f'{L}{d}/{f}') >= os.path.getmtime(src) for d in 'ts'): continue
         small(src, stem); made += 1

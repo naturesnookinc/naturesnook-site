@@ -15,5 +15,5 @@ def recenter(p, tol=0.04):
     out.save(p,'WEBP',quality=78,method=6); return True
 if __name__=='__main__':
     L=ROOT+'photo_lib/w/'
-    files=sys.argv[1:] or [L+f for f in sorted(os.listdir(L)) if f.endswith(('-front.webp','-facts.webp','-back.webp'))]
+    files=sys.argv[1:] or [L+f for f in sorted(os.listdir(L)) if f.endswith(('-front.webp','-facts.webp','-back.webp','-alt2.webp','-alt3.webp','-alt4.webp','-alt5.webp'))]
     print('recentered',sum(recenter(f) for f in files))

@@ -33,7 +33,7 @@ def build_all(root, site, P, CSS, FOOT, FDA, SKIP):
         s = slug(x)
         url = f'{site}/p/{s}/'
         v = f'?v={ver[u]}' if u in ver else ''
-        imgs = [k for k in ('front', 'facts', 'back') if os.path.exists(f'{root}photo_lib/w/{u}-{k}.webp')]
+        imgs = [k for k in ('front', 'facts', 'back', 'alt2', 'alt3', 'alt4', 'alt5') if os.path.exists(f'{root}photo_lib/w/{u}-{k}.webp')]
         size = x['form'].strip()
         title_core = ' '.join(t for t in (x['brand'], x['name'], x['variant']) if t)
         title = f"{title_core}{' ' + size if size else ''} in Rexburg, Idaho | Nature's Nook"
@@ -41,7 +41,7 @@ def build_all(root, site, P, CSS, FOOT, FDA, SKIP):
         desc = f"{title_core}{', ' + size if size else ''}. Carried at Nature's Nook, 160 E Valley River Rd #2, Rexburg, Idaho."
         if price:
             desc += f" Shelf price ${price}."
-        ph = ''.join(f'<img src="/photo_lib/w/{u}-{k}.webp{v}" alt="{e(title_core)} {"front" if k=="front" else "label"} picture" loading="{"eager" if k=="front" else "lazy"}">' for k in imgs[:3])
+        ph = ''.join(f'<img src="/photo_lib/w/{u}-{k}.webp{v}" alt="{e(title_core)} {"front" if k=="front" else ("label" if k in ("facts","back") and u!="50045" else "color view")} picture" loading="{"eager" if k=="front" else "lazy"}">' for k in imgs[:6])
         f = facts.get(u)
         ft = ''
         if f:

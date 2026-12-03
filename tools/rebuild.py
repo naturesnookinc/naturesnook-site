@@ -34,7 +34,7 @@ lib=set(os.listdir(ROOT+'photo_lib/w')) if os.path.isdir(ROOT+'photo_lib/w') els
 try:
     import sys as _s; _s.path.insert(0,ROOT+'tools'); import recenter as _rc
     for _f in lib:
-        if _f.endswith(('-front.webp','-facts.webp','-back.webp')): _rc.recenter(ROOT+'photo_lib/w/'+_f)
+        if _f.endswith(('-front.webp','-facts.webp','-back.webp','-alt2.webp','-alt3.webp','-alt4.webp','-alt5.webp')): _rc.recenter(ROOT+'photo_lib/w/'+_f)
 except Exception as e: print('recenter skipped',e)
 try:
     import webp as _wp; print('small photo copies made', _wp.build())
@@ -46,7 +46,7 @@ onsite={x['upc'] for x in p}; n=0
 ph['_thumbs']={}; ph['_strip']={}
 for u in onsite:
     if f'{u}-front.webp' in lib:
-        ks=[k for k in ('front','back') if f'{u}-{k}.webp' in lib]
+        ks=[k for k in ('front','back','alt2','alt3','alt4','alt5') if f'{u}-{k}.webp' in lib]
         ph[u]=[_fast(u,k,'w') for k in ks]; ph['_thumbs'][u]=[_fast(u,k,'t') for k in ks]; ph['_strip'][u]=[_fast(u,k,'s') for k in ks]
         if f'{u}-facts.webp' in lib: ph['_facts'][u]=_fast(u,'facts','w'); ph['_thumbs'][u].append(_fast(u,'facts','t')); ph['_strip'][u].append(_fast(u,'facts','s'))
         n+=1
