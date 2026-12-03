@@ -75977,5 +75977,28 @@
   "foot": "*Daily Value (DV) not established.",
   "other": "Vegetable Cellulose Capsule, Silica and Magnesium Stearate.",
   "notes": "Warning (from the label): This product is not to be used by anyone under 20 years of age. Citrinin-Free indicates no more than 0.1 ppm was detectable."
+ },
+ "76280008418": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "120",
+  "rows": [
+   [
+    "Vitamin C (as Ascorbic Acid)",
+    "30 mg",
+    "33%",
+    0
+   ],
+   [
+    "Cranberry (<i>Vaccinium macrocarpon</i>) (berry extract) (as CranActin® Cranberry AF™ Extract)",
+    "400 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value not established.",
+  "other": "Vegetable Cellulose Capsule, Maltodextrin (from Non-GMO Corn), Tricalcium Phosphate, Magnesium Hydroxide, Rice Bran Extract, Cellulose, Magnesium Oxide, Vegetable Juice Concentrate and Silica.",
+  "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed health care practitioner informed when using this product."
  }
 }
