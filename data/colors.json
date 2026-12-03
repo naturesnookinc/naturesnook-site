@@ -1,36 +1,82 @@
 {
- "852519008004": [
-  [
-   "Black",
-   "#2b2d33",
-   "c-black"
-  ],
-  [
-   "Blue",
-   "#3a63c0",
-   "c-blue"
-  ],
-  [
-   "Red",
-   "#d2402f",
-   "c-red"
+ "852519008004": {
+  "cup": "cup",
+  "colors": [
+   [
+    "Black",
+    "#2b2d33",
+    "l-black"
+   ],
+   [
+    "Blue",
+    "#3a63c0",
+    "l-blue"
+   ],
+   [
+    "Red",
+    "#d2402f",
+    "l-red"
+   ],
+   [
+    "Purple",
+    "#5b3fb0",
+    "l-purple"
+   ],
+   [
+    "Orange",
+    "#f26b1d",
+    "l-orange"
+   ],
+   [
+    "Teal",
+    "#7fc4c6",
+    "l-teal"
+   ],
+   [
+    "White",
+    "#eef0f2",
+    "l-white"
+   ]
   ]
- ],
- "852519008356": [
-  [
-   "Black",
-   "#2b2d33",
-   "c-black"
-  ],
-  [
-   "Blue",
-   "#3a63c0",
-   "c-blue"
-  ],
-  [
-   "Purple",
-   "#5b3fb0",
-   "c-purple"
+ },
+ "852519008356": {
+  "cup": "cup",
+  "colors": [
+   [
+    "Black",
+    "#2b2d33",
+    "l-black"
+   ],
+   [
+    "Blue",
+    "#3a63c0",
+    "l-blue"
+   ],
+   [
+    "Red",
+    "#d2402f",
+    "l-red"
+   ],
+   [
+    "Purple",
+    "#5b3fb0",
+    "l-purple"
+   ],
+   [
+    "Orange",
+    "#f26b1d",
+    "l-orange"
+   ],
+   [
+    "Teal",
+    "#7fc4c6",
+    "l-teal"
+   ],
+   [
+    "White",
+    "#eef0f2",
+    "l-white"
+   ]
   ]
- ]
+ }
 }
