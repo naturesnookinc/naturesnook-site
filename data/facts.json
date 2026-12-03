@@ -76259,5 +76259,73 @@
   "foot": "*Daily Value (DV) not established.",
   "other": "Vegetable Cellulose Capsule and Organic Rice Extract Blend.",
   "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed health care practitioner informed when using this product. Should be used with caution by individuals with inflammation of the kidneys. Do not use if you are pregnant."
+ },
+ "76280011609": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Chamomile (<i>Matricaria recutita</i>) (flowering tops)",
+    "350 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule and Organic Rice Extract Blend.",
+  "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed health care practitioner informed when using this product."
+ },
+ "76280011807": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Chickweed (<i>Stellaria media</i>) (aerial)",
+    "385 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule.",
+  "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed health care practitioner informed when using this product."
+ },
+ "76280012101": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "2 VegCaps",
+  "servings": "50",
+  "rows": [
+   [
+    "Dandelion (<i>Taraxacum officinale</i>) (root)",
+    "1,040 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Magnesium Stearate, and Rice Extract Blend.",
+  "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed health care practitioner informed when using this product."
+ },
+ "76280012118": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "2 VegCaps",
+  "servings": "90",
+  "rows": [
+   [
+    "Dandelion (<i>Taraxacum officinale</i>) (root)",
+    "1,040 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Magnesium Stearate and Rice Extract Blend.",
+  "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed health care practitioner informed when using this product."
  }
 }
