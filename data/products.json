@@ -36854,18 +36854,6 @@
   "msrp": "32.99"
  },
  {
-  "name": "MSM",
-  "variant": "750 mg",
-  "form": "Dietary supplement \u00b7 90 veggie caps",
-  "brand": "Solaray",
-  "dept": "Vitamins & Supplements",
-  "price": "12.49",
-  "shelf_price": "12.49",
-  "upc": "76280008623",
-  "pos": "MSM 750 MG",
-  "source": "Pain & joint aisle photos 2026-10-15"
- },
- {
   "name": "MSM & Glucosamine",
   "variant": "Joint comfort formula",
   "form": "Dietary supplement \u00b7 180 veggie caps",
@@ -36955,6 +36943,18 @@
   "pos": "M.S.M PURE POWDER 8 OZ",
   "source": "Pain & joint aisle photos 2026-10-15",
   "msrp": "13.99"
+ },
+ {
+  "name": "MSM with Turmeric, Boswellia & Devil's Claw",
+  "variant": "750 mg",
+  "form": "Dietary supplement \u00b7 90 veggie caps",
+  "brand": "Solaray",
+  "dept": "Vitamins & Supplements",
+  "price": "12.49",
+  "shelf_price": "12.49",
+  "upc": "76280008623",
+  "pos": "MSM 750 MG",
+  "source": "Pain & joint aisle photos 2026-10-15"
  },
  {
   "name": "MSM with Turmeric, Boswellia & Devil's Claw",

@@ -76000,5 +76000,122 @@
   "foot": "*Daily Value not established.",
   "other": "Vegetable Cellulose Capsule, Maltodextrin (from Non-GMO Corn), Tricalcium Phosphate, Magnesium Hydroxide, Rice Bran Extract, Cellulose, Magnesium Oxide, Vegetable Juice Concentrate and Silica.",
   "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed health care practitioner informed when using this product."
+ },
+ "76280008623": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "MSM (Methylsulfonylmethane)",
+    "750 mg",
+    "*",
+    0
+   ],
+   [
+    "Boswellia (<i>Boswellia serrata</i>) (gum extract) (Supplying 19.5 mg [65%] Boswellic Acid)",
+    "30 mg",
+    "*",
+    0
+   ],
+   [
+    "Devil's Claw (<i>Harpagophytum procumbens</i> and <i>zeyher</i>) (root extract) (Supplying 375 mcg [1.5%] Harpagosides)",
+    "25 mg",
+    "*",
+    0
+   ],
+   [
+    "Turmeric (<i>Curcuma longa</i>) (root extract) (Supplying 19 mg [95%] Curcumin)",
+    "20 mg",
+    "*",
+    0
+   ],
+   [
+    "Cat's Claw (<i>Uncaria tomentosa</i>) (bark)",
+    "10 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Silica and Magnesium Stearate.",
+  "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed health care practitioner informed when using this product. Do not use if you are pregnant or lactating."
+ },
+ "76280008661": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "MSM (Methylsulfonylmethane)",
+    "750 mg",
+    "*",
+    0
+   ],
+   [
+    "Boswellia (<i>Boswellia serrata</i>) (gum extract) (Supplying 19.5 mg [65%] Boswellic Acid)",
+    "30 mg",
+    "*",
+    0
+   ],
+   [
+    "Devil's Claw (<i>Harpagophytum procumbens</i> and <i>zeyher</i>) (root extract) (Supplying 375 mcg [1.5%] Harpagosides)",
+    "25 mg",
+    "*",
+    0
+   ],
+   [
+    "Turmeric (<i>Curcuma longa</i>) (root extract) (Supplying 19 mg [95%] Curcumin)",
+    "20 mg",
+    "*",
+    0
+   ],
+   [
+    "Cat's Claw (<i>Uncaria tomentosa</i>) (bark)",
+    "10 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Silica and Magnesium Stearate.",
+  "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed health care practitioner informed when using this product. Do not use if you are pregnant or lactating."
+ },
+ "76280008562": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "2 VegCaps",
+  "servings": "90",
+  "rows": [
+   [
+    "Total Carbohydrate",
+    "<1 g",
+    "<1%†",
+    0
+   ],
+   [
+    "Vitamin C (as Ascorbic Acid)",
+    "50 mg",
+    "56%",
+    0
+   ],
+   [
+    "MSM (Methylsulfonylmethane)",
+    "1,000 mg",
+    "*",
+    0
+   ],
+   [
+    "Glucosamine Sulfate (as Glucosamine Sulfate KCl) (shellfish)",
+    "500 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "†Percent Daily Value (DV) based on a 2,000 calorie diet. *Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Silica, Magnesium Stearate and Cellulose",
+  "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed health care practitioner informed when using this product."
  }
 }
