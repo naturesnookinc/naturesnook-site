@@ -74279,5 +74279,134 @@
   "foot": "",
   "other": "",
   "notes": "Full label wording is printed on the label photo."
+ },
+ "810034441430": {
+  "title": "Supplement Facts",
+  "by": "LifeSeasons",
+  "serving": "1 Capsule",
+  "servings": "60",
+  "rows": [
+   [
+    "L-Theanine",
+    "100 mg",
+    "**",
+    0
+   ],
+   [
+    "L-Tyrosine",
+    "100 mg",
+    "**",
+    0
+   ],
+   [
+    "Beta-Alanine",
+    "50 mg",
+    "**",
+    0
+   ],
+   [
+    "Caffeine (from Coffee (<i>Coffea arabica</i>) Bean Extract)",
+    "50 mg",
+    "**",
+    0
+   ]
+  ],
+  "foot": "** Daily Value (DV) not established.",
+  "other": "Rice bran and hypromellose (capsule).",
+  "notes": ""
+ },
+ "810034441386": {
+  "title": "Supplement Facts",
+  "by": "LifeSeasons",
+  "serving": "2 Capsules",
+  "servings": "30",
+  "rows": [
+   [
+    "Gotu Kola (<i>Centella asiatica</i>) Aerial Extract (4:1)",
+    "250 mg",
+    "**",
+    0
+   ],
+   [
+    "Turmeric (<i>Curcuma longa</i>) Rhizome Extract (95% [237 mg] curcuminoids)",
+    "250 mg",
+    "**",
+    0
+   ],
+   [
+    "Ginkgo (<i>Ginkgo biloba</i>) Leaf Extract (24% [28 mg] flavone glycosides, 6% [7 mg] terpene lactones)",
+    "120 mg",
+    "**",
+    0
+   ],
+   [
+    "Phosphatidylserine",
+    "100 mg",
+    "**",
+    0
+   ],
+   [
+    "Coffee (<i>Coffea arabica</i>) Bean Extract (less than 3 mg caffeine)",
+    "100 mg",
+    "**",
+    0
+   ],
+   [
+    "Huperzine A (from <i>Huperzia serrata</i> whole herb extract)",
+    "200 mcg",
+    "**",
+    0
+   ]
+  ],
+  "foot": "** Daily Value (DV) not established.",
+  "other": "Hypromellose (capsule), silica, rice bran and ascorbyl palmitate. Contains soy.",
+  "notes": ""
+ },
+ "853760002834": {
+  "title": "Supplement Facts",
+  "by": "LifeSeasons",
+  "serving": "2 Capsules",
+  "servings": "30",
+  "rows": [
+   [
+    "Gotu Kola (<i>Centella asiatica</i>) Aerial Extract (4:1)",
+    "250 mg",
+    "**",
+    0
+   ],
+   [
+    "Turmeric (<i>Curcuma longa</i>) Rhizome Extract (95% [237 mg] curcuminoids)",
+    "250 mg",
+    "**",
+    0
+   ],
+   [
+    "Ginkgo (<i>Ginkgo biloba</i>) Leaf Extract (24% [28 mg] flavone glycosides, 6% [7 mg] terpene lactones)",
+    "120 mg",
+    "**",
+    0
+   ],
+   [
+    "Phosphatidylserine",
+    "100 mg",
+    "**",
+    0
+   ],
+   [
+    "Coffee (<i>Coffea arabica</i>) Bean Extract (less than 3 mg caffeine)",
+    "100 mg",
+    "**",
+    0
+   ],
+   [
+    "Propolis Extract",
+    "75 mg",
+    "**",
+    0
+   ]
+  ],
+  "foot": "** Daily Value (DV) not established.",
+  "other": "Hypromellose (capsule), silica, rice bran and ascorbyl palmitate. Contains soy.",
+  "notes": ""
  }
 }
