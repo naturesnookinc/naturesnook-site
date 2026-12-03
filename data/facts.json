@@ -76454,5 +76454,62 @@
   "foot": "*Daily Value (DV) not established.",
   "other": "Vegetable Cellulose Capsule.",
   "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed health care practitioner informed when using this product. Do not use if you are pregnant."
+ },
+ "76280012750": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Feverfew <i>(Tanacetum parthenium)</i> (aerial)",
+    "380 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule.",
+  "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed health care practitioner informed when using this product. Do not use if you are pregnant."
+ },
+ "76280012903": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Garlic <i>(Allium sativum)</i> (bulb)",
+    "265 mg",
+    "*",
+    0
+   ],
+   [
+    "Parsley <i>(Petroselinum crispum)</i> (aerial)",
+    "265 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule.",
+  "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed health care practitioner informed when using this product."
+ },
+ "76280013016": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "2 VegCaps",
+  "servings": "90",
+  "rows": [
+   [
+    "Ginger <i>(Zingiber officinale)</i> (root)",
+    "1,100 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule.",
+  "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed health care practitioner informed when using this product."
  }
 }
