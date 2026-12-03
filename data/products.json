@@ -8294,18 +8294,6 @@
   "source": "brain & memory shelf photo 2026-10-15"
  },
  {
-  "name": "BrainJuice Decaf Classic",
-  "variant": "Focus now",
-  "form": "2.5 fl oz shot",
-  "brand": "BrainJuice",
-  "dept": "Vitamins & Supplements",
-  "price": "4.67",
-  "shelf_price": "4.67",
-  "upc": "852854007632",
-  "pos": "BRAINJUICE DECAF CLASSIC",
-  "source": "energy & bee products shelf photos 2026-10-16"
- },
- {
   "name": "Branched-Chain Amino Acid Powder",
   "variant": "Pure aminos",
   "form": "12 oz",
@@ -21442,19 +21430,6 @@
   "member_until": "2026-12-29"
  },
  {
-  "name": "Flax Oil",
-  "variant": "Vegan, 1000 mg",
-  "form": "Dietary supplement \u00b7 120 veggie softgels",
-  "brand": "NOW Foods",
-  "dept": "Vitamins & Supplements",
-  "price": "15.99",
-  "shelf_price": "15.99",
-  "upc": "733739017734",
-  "pos": "",
-  "source": "Omega & oils aisle photos 2026-10-15",
-  "msrp": "19.99"
- },
- {
   "name": "Flaxseed Oil",
   "variant": "Made with organic flax, cold-pressed, 530 mg ALA, 1000 mg",
   "form": "Dietary supplement \u00b7 90 softgels",
@@ -24332,21 +24307,6 @@
   "pos": "GRASS FED COLLAGEN BEAUTY STRAWBERRY LEMONADE",
   "source": "collagen & bone broth shelf photos 2026-10-20",
   "msrp": "36.99",
-  "member_off": "3.00",
-  "member_until": "2026-12-29"
- },
- {
-  "name": "Grass Fed Collagen Greens Beauty",
-  "variant": "Apple",
-  "form": "9.38 oz",
-  "brand": "Garden of Life",
-  "dept": "Vitamins & Supplements",
-  "price": "35.69",
-  "shelf_price": "35.69",
-  "upc": "658010127110",
-  "pos": "GRASS FED COLLAGEN GREENS BEAUTY APPLE",
-  "source": "collagen & bone broth shelf photos 2026-10-20",
-  "msrp": "41.99",
   "member_off": "3.00",
   "member_until": "2026-12-29"
  },
@@ -35084,18 +35044,6 @@
   "upc": "367703126667",
   "pos": "MELATONIN EP 120 5MG",
   "source": "melatonin & 5-HTP shelf photo 2026-10-15"
- },
- {
-  "name": "Melatonin EP120",
-  "variant": "Sustained release, 10 mg",
-  "form": "Dietary supplement \u00b7 60 tablets",
-  "brand": "Terry Naturally",
-  "dept": "Vitamins & Supplements",
-  "price": "15.26",
-  "shelf_price": "15.26",
-  "upc": "367703119461",
-  "pos": "MELATONIN EP120",
-  "source": "Terry Naturally endcap photos 2026-10-15"
  },
  {
   "name": "Melatonin Gummy",
@@ -55444,19 +55392,6 @@
   "shelf_price": "10.39"
  },
  {
-  "name": "Smooth Move",
-  "variant": "Original with senna, organic",
-  "form": "Tea \u00b7 16 tea bags",
-  "brand": "Traditional Medicinals",
-  "dept": "Teas",
-  "price": "6.96",
-  "shelf_price": "6.96",
-  "upc": "32917000095",
-  "pos": "TEA SMOOTH MOVE LAXATIVE",
-  "source": "tea aisle photos 2026-10-15",
-  "msrp": "8.19"
- },
- {
   "name": "Smudge Stick",
   "variant": "White sage",
   "form": "Smudge stick \u00b7 1 ct",
@@ -67055,18 +66990,6 @@
   "price": "15.98",
   "shelf_price": "15.98",
   "upc": "90800000515",
-  "pos": "YELLOW DOCK",
-  "source": "single herbs & Dr. Christopher shelf photos 2026-10-16"
- },
- {
-  "name": "Yellow Dock",
-  "variant": "True Herbs, 500 mg",
-  "form": "100 veg capsules",
-  "brand": "Solaray",
-  "dept": "Vitamins & Supplements",
-  "price": "11.39",
-  "shelf_price": "11.39",
-  "upc": "76280017007",
   "pos": "YELLOW DOCK",
   "source": "single herbs & Dr. Christopher shelf photos 2026-10-16"
  },
