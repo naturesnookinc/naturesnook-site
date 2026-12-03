@@ -1859,6 +1859,11 @@ header.scrolled{box-shadow:0 10px 24px -20px rgba(27,31,28,.5)}
     // Pinned results: show a specific product first for certain searches
     var CWP=/^clear( (drinks?|beverages?|protein( drinks?)?|whey( protein)?( drinks?)?|powders?))?$/; var PWP=/^(protein( powders?)?|whey( protein)?( powders?)?|protein powder)$/; var PINS=[[/\basap\b|silver ?10\b|silver ?sol\b|silversol/,'831060001856'],[CWP,'658010136051'],[CWP,'658010136044'],[CWP,'658010136068'],[PWP,'840359405879'],[PWP,'840359405831'],[PWP,'840359405817']];
     PINS.forEach(function(pn){ if(pn[0].test(raw)){ var k=-1; current.forEach(function(x,j){if(x[6]===pn[1])k=j}); if(k<0){var it=items.find(function(x){return x[6]===pn[1]}); if(it) current.unshift(it)} else if(k>0) current.unshift(current.splice(k,1)[0]); } });
+    // Empty bottle / jar / jug searches: every empty container we carry (not just the empty capsules)
+    if(state.dept==='All'&&/^(empty )?(glass |plastic |amber |spray |dropper )?(bottles?|jars?|jugs?|vials?|containers?)$/.test(raw)){
+      var isCont=function(x){return x[0]==='Bottles & Supplies'&&/bottle|jar\b|jug|vial|tube/i.test(x[2])};
+      current=items.filter(isCont).concat(current.filter(function(x){return !isCont(x)}));
+    }
     // Electrolyte / hydration searches: always lead with Superieur, then every Re-Lyte product
     if(state.dept==='All'&&/\belectrolytes?\b|\bhydrat/.test(raw)){
       var isSup=function(x){return x[1]==='Superieur'}, isRe=function(x){return /^re-lyte/i.test(x[2])};
