@@ -6981,6 +6981,18 @@
   "source": "B vitamin aisle photos 2026-10-15"
  },
  {
+  "name": "Biotin & Collagen Restoring Hair Mask",
+  "variant": "Infused with hyaluronic acid, for healthy-looking hair",
+  "form": "10 fl oz",
+  "brand": "Giovanni",
+  "dept": "Beauty & Personal Care",
+  "price": "13.19",
+  "shelf_price": "13.19",
+  "upc": "716237189172",
+  "pos": "BIOTIN & COLLAGEN RESTORING HAIR",
+  "source": "shelf tags 2026-12-03"
+ },
+ {
   "name": "Biotin Quick Melts",
   "variant": "5,000 mcg",
   "form": "Dietary supplement \u00b7 100 quick melts",
@@ -21953,6 +21965,18 @@
   "msrp": "11.55"
  },
  {
+  "name": "Frizz Be Gone Hair Mask",
+  "variant": "Intense anti-frizz conditioning, all hair types",
+  "form": "10 fl oz",
+  "brand": "Giovanni",
+  "dept": "Beauty & Personal Care",
+  "price": "12.89",
+  "shelf_price": "12.89",
+  "upc": "716237189561",
+  "pos": "HAIR MASK FRIZZ BE GONE",
+  "source": "shelf tags 2026-12-03"
+ },
+ {
   "name": "Fruit + Veggie Wash",
   "variant": "Spray, great for soaking",
   "form": "22 fl oz",
@@ -26477,6 +26501,18 @@
   "upc": "306962804244",
   "pos": "MY HOME KIT",
   "source": "homeopathic aisle photos 2026-10-14"
+ },
+ {
+  "name": "Honey 3 Pack Gift Set",
+  "variant": "Three 3 oz jars: Snake River Valley, Yellowstone and Whipped",
+  "form": "3 pack",
+  "brand": "Bee Box Honey",
+  "dept": "Grocery",
+  "price": "18.99",
+  "shelf_price": "18.99",
+  "upc": "55004",
+  "pos": "3 PACK GIFT SET HONEY",
+  "source": "shelf tags 2026-12-03"
  },
  {
   "name": "Honey Lemon Throat Comfort",
@@ -55404,6 +55440,42 @@
   "shelf_price": "10.39"
  },
  {
+  "name": "Smooth As Silk Xtreme Deep Conditioning Hair Mask",
+  "variant": "For dry, damaged hair",
+  "form": "10 fl oz",
+  "brand": "Giovanni",
+  "dept": "Beauty & Personal Care",
+  "price": "11.89",
+  "shelf_price": "11.89",
+  "upc": "716237189554",
+  "pos": "HAIR MASK SMOOTH AS SILK",
+  "source": "shelf tags 2026-12-03"
+ },
+ {
+  "name": "Smoothing Castor Oil Leave-In Conditioner",
+  "variant": "For all hair types",
+  "form": "11.5 fl oz",
+  "brand": "Giovanni",
+  "dept": "Beauty & Personal Care",
+  "price": "13.29",
+  "shelf_price": "13.29",
+  "upc": "716237187871",
+  "pos": "CONDITIONER LEAVE-IN SMOOTHING",
+  "source": "shelf tags 2026-12-03"
+ },
+ {
+  "name": "Smoothing Castor Oil Strengthening Hair Mask",
+  "variant": "Deep conditioning for dry, damaged hair",
+  "form": "10 fl oz",
+  "brand": "Giovanni",
+  "dept": "Beauty & Personal Care",
+  "price": "12.99",
+  "shelf_price": "12.99",
+  "upc": "716237189578",
+  "pos": "HAIR MASK SMOOTHING STRENGTH",
+  "source": "shelf tags 2026-12-03"
+ },
+ {
   "name": "Smudge Stick",
   "variant": "White sage",
   "form": "Smudge stick \u00b7 1 ct",
@@ -55510,6 +55582,18 @@
   "upc": "698189001415",
   "pos": "SNACK STICK TERIYAKI STYLE, NO ADDED NITRITES, GLUTEN FREE",
   "source": "ginger candy, meat snacks, seeds & nuts shelf photos 2026-10-20"
+ },
+ {
+  "name": "Snake River Valley Raw Honey",
+  "variant": "Local, Rexburg, ID",
+  "form": "12 oz (340 g)",
+  "brand": "Bee Box Honey",
+  "dept": "Grocery",
+  "price": "17.99",
+  "shelf_price": "17.99",
+  "upc": "55002",
+  "pos": "SNAKE RIVER VALLEY RAW HONEY",
+  "source": "shelf tags 2026-12-03"
  },
  {
   "name": "Sodium Ascorbate",
@@ -65163,6 +65247,18 @@
   "msrp": "69.99"
  },
  {
+  "name": "Whipped Honey",
+  "variant": "Local, Rexburg, ID",
+  "form": "12 oz",
+  "brand": "Bee Box Honey",
+  "dept": "Grocery",
+  "price": "17.99",
+  "shelf_price": "17.99",
+  "upc": "55003",
+  "pos": "WHIPPED HONEY",
+  "source": "shelf tags 2026-12-03"
+ },
+ {
   "name": "White Chicken Chili",
   "variant": "Freeze-dried meal, 41g protein, just add water",
   "form": "4.94 oz pouch",
@@ -66956,6 +67052,18 @@
   "upc": "89836006899",
   "pos": "YELLOW DOCK ROOT 16 OZ",
   "source": "bulk herbs R-Y shelf photos 2026-10-16"
+ },
+ {
+  "name": "Yellowstone Raw Honey",
+  "variant": "Local, Rexburg, ID",
+  "form": "12 oz (340 g)",
+  "brand": "Bee Box Honey",
+  "dept": "Grocery",
+  "price": "17.99",
+  "shelf_price": "17.99",
+  "upc": "55001",
+  "pos": "YELLOWSTONE RAW HONEY",
+  "source": "shelf tags 2026-12-03"
  },
  {
   "name": "Yerba Mat\u00e9",
