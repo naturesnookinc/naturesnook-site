@@ -29,6 +29,9 @@ Live at **naturesnook.co** via GitHub Pages (this repo's `main` branch, root fol
 - Never add manufacturer/brand coupons. Yellow staff-pick tags go in `fav`.
 - The register (Catapult) inventory export is private and is **not** stored in this public repo.
 
+## Open items
+`PENDING.md` lists products waiting for shelf-tag prices, open questions and the backlog. Read it at the start of a session and update it with every push.
+
 ## Update workflow
 Edit `data/*.json` or add photos, run `python3 tools/rebuild.py`, commit, push. Pages redeploys in ~1 minute.
 
