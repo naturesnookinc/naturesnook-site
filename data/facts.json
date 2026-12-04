@@ -75353,7 +75353,7 @@
   ],
   "foot": "*Daily Value (DV) not established.",
   "other": "Maltodextrin, Rice Flour, Vegetable Cellulose Capsule, Magnesium Stearate, Silica and Enteric Coating.",
-  "notes": "Take 1 in the morning and 1 in the afternoon with a meal or glass of water. Do not use if you are pregnant."
+  "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed healthcare practitioner informed when using this product. Do not use if you are pregnant. Directions (from the label): Use only as directed. Take 1 VegCap in the morning and 1 in the afternoon with a meal or glass of water. Store in a cool, dry place."
  },
  "76280014303": {
   "title": "Supplement Facts",
@@ -79626,5 +79626,138 @@
   "foot": "*Daily Value (DV) not established.",
   "other": "Vegetable Cellulose Capsule, Cellulose, Magnesium Stearate and Silica.",
   "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed healthcare practitioner informed when using this product. Directions (from the label): Use only as directed. Take 2 VegCaps daily with a meal or glass of water. Store in a cool, dry place."
+ },
+ "76280033755": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Dong Quai <i>(Angelica sinensis)</i> (root extract) (Guaranteed to contain 2.5 mg [1%] Ligustilide)",
+    "250 mg",
+    "*",
+    0
+   ],
+   [
+    "Dong Quai <i>(Angelica sinensis)</i> (root)",
+    "150 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Maltodextrin (from Non-GMO Corn) and Organic Rice Extract Blend.",
+  "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed healthcare practitioner informed when using this product. Especially if you are taking blood-thinning (anticoagulant) medication. Directions (from the label): Use only as directed. Take 1 VegCap daily with a meal or glass of water. Store in a cool, dry place."
+ },
+ "76280034004": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Echinacea <i>(Echinacea angustifolia)</i> (root extract) (Guaranteed to contain 5 mg [4%] Echinacosides)",
+    "125 mg",
+    "*",
+    0
+   ],
+   [
+    "Echinacea <i>(Echinacea angustifolia)</i> (root)",
+    "43 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Cellulose, Vegetable Cellulose Capsule and Maltodextrin (from Non-GMO Corn).",
+  "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed healthcare practitioner informed when using this product. Directions (from the label): Use only as directed. Take 1 VegCap twice daily with a meal or glass of water. For optimal results, take continually for 14 days. Not recommended to exceed 8 weeks of continual usage without a rest period. Store in a cool, dry place."
+ },
+ "76280034073": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "2 Lozenges",
+  "servings": "30",
+  "rows": [
+   [
+    "Calories",
+    "10",
+    "",
+    1
+   ],
+   [
+    "Total Carbohydrate",
+    "2 g",
+    "<1%†",
+    1
+   ],
+   [
+    "Vitamin C (as Ascorbic Acid)",
+    "190 mg",
+    "211%",
+    0
+   ],
+   [
+    "Black Elderberry <i>(Sambucus nigra)</i> (berry extract) (Supplying 8 mg [2%] polyphenols)",
+    "400 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "†Percent Daily Value based on a 2,000 calorie diet. *Daily Value (DV) not established.",
+  "other": "Sorbitol, Xylitol, Maltodextrin, Natural Mixed Berry Flavor with other Natural Flavors, Stearic Acid, Silica and Citric Acid.",
+  "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed healthcare practitioner informed when using this product. Directions (from the label): Use only as directed. Take 2 lozenges daily. For children under the age of 6, reduce dosage to 1 lozenge. Store in a cool, dry place."
+ },
+ "76280034165": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "2 VegCaps",
+  "servings": "45",
+  "rows": [
+   [
+    "Dietary Fiber",
+    "<1 g",
+    "<1%†",
+    0
+   ],
+   [
+    "Fenugreek <i>(Trigonella foenum-graecum)</i> (seed extract) (Guaranteed 455 mg [65%] Galactomannan)",
+    "700 mg",
+    "*",
+    0
+   ],
+   [
+    "Fenugreek <i>(Trigonella foenum-graecum)</i> (seed)",
+    "400 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "†Percent Daily Value based on a 2,000 calorie diet. *Daily Value (DV) not established.",
+  "other": "Cellulose, Vegetable Cellulose Capsule and Rice Extract Blend and Silica.",
+  "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed healthcare practitioner informed when using this product. Do not use if you are pregnant. Directions (from the label): Use only as directed. Take 2 VegCaps daily with a meal or glass of water. Store in a cool, dry place."
+ },
+ "76280034202": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Feverfew <i>(Tanacetum parthenium)</i> (aerial extract) (Guaranteed to contain 2.8 mg [0.7%] Parthenolide)",
+    "400 mg",
+    "*",
+    0
+   ],
+   [
+    "Feverfew <i>(Tanacetum parthenium)</i> (aerial)",
+    "88 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Maltodextrin (from Non-GMO Corn) and Organic Rice Extract Blend.",
+  "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed healthcare practitioner informed when using this product. Do not use if you are pregnant. Directions (from the label): Use only as directed. Take 1 VegCap daily with a meal or glass of water. Store in a cool, dry place."
  }
 }
