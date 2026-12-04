@@ -75444,8 +75444,8 @@
    ]
   ],
   "foot": "*Daily Value (DV) not established.",
-  "other": "Whole Rice Concentrate, Vegetable Cellulose Capsule, Organic Rice Extract Blend, Dextrin, and Silica.",
-  "notes": ""
+  "other": "Whole Rice Concentrate, Vegetable Cellulose Capsule, Dextrin, Organic Rice Extract Blend and Silica.",
+  "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed health care practitioner informed when using this product. Directions (from the label): Use only as directed. Take 1 VegCap two times daily with a meal or glass of water. Store in a cool, dry place. California Prop 65 warning (from the label): Can expose you to lead, a reproductive toxicant. See www.P65Warnings.ca.gov"
  },
  "76280011319": {
   "title": "Supplement Facts",
@@ -80092,5 +80092,167 @@
   "foot": "†Percent Daily Value based on a 2,000 calorie diet. *Daily Value (DV) not established.",
   "other": "Maltodextrin, Vegetable Cellulose Capsule, Silica, Magnesium Stearate and Cellulose.",
   "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed health care practitioner informed when using this product. Directions (from the label): Use only as directed. Take 2 VegCaps each morning one hour before breakfast. Store in a cool, dry place."
+ },
+ "76280037005": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Milk Thistle <i>(Silybum marianum)</i> (seed extract) (Guaranteed to contain 140 mg [80%] Silymarin)",
+    "175 mg",
+    "*",
+    0
+   ],
+   [
+    "Milk Thistle <i>(Silybum marianum)</i> (seed)",
+    "175 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Rice Concentrate, Vegetable Cellulose Capsule, Organic Rice Extract Blend, and Silica.",
+  "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed health care practitioner informed when using this product. Directions (from the label): Use only as directed. Take 1 VegCap daily with a meal or glass of water. Store in a cool, dry place."
+ },
+ "76280037012": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Milk Thistle <i>(Silybum marianum)</i> (seed extract) (Guaranteed to contain 140 mg [80%] Silymarin)",
+    "175 mg",
+    "*",
+    0
+   ],
+   [
+    "Milk Thistle <i>(Silybum marianum)</i> (seed)",
+    "175 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Rice Concentrate, Vegetable Cellulose Capsule, Organic Rice Extract Blend and Silica.",
+  "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed health care practitioner informed when using this product. Directions (from the label): Use only as directed. Take 1 VegCap daily with a meal or glass of water. Store in a cool, dry place."
+ },
+ "76280037036": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Milk Thistle <i>(Silybum marianum)</i> (seed extract) (Guaranteed to contain 280 mg [80%] Silymarin)",
+    "350 mg",
+    "*",
+    0
+   ],
+   [
+    "Milk Thistle <i>(Silybum marianum)</i> (seed)",
+    "110 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Organic Rice Extract Blend, Whole Rice Concentrate and Silica.",
+  "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed health care practitioner informed when using this product. Directions (from the label): Use only as directed. Take 1 VegCap daily with a meal or glass of water. Store in a cool, dry place."
+ },
+ "76280037203": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Milk Thistle Phytosome<br>&nbsp;&nbsp;Phosphatidyl Choline (soy) bound to Milk Thistle (seed extract) Supplying 30 mg [15%] Silybin",
+    "200 mg",
+    "*",
+    0
+   ],
+   [
+    "Artichoke <i>(Cynara scolymus)</i> (leaf)",
+    "50 mg",
+    "*",
+    0
+   ],
+   [
+    "Dandelion <i>(Taraxacum officinale)</i> (root)",
+    "50 mg",
+    "*",
+    0
+   ],
+   [
+    "Ginger <i>(Zingiber officinale)</i> (root)",
+    "5 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value not established.",
+  "other": "Vegetable Cellulose Capsule, Whole Rice Concentrate and Silica.",
+  "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed health care practitioner informed when using this product. Directions (from the label): Use only as directed. Take 1 VegCap daily with a meal or glass of water. Store in a cool, dry place."
+ },
+ "76280037210": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Milk Thistle Phytosome<br>&nbsp;&nbsp;Phosphatidyl Choline (soy) bound to Milk Thistle (seed extract) Supplying 30 mg [15%] Silybin",
+    "200 mg",
+    "*",
+    0
+   ],
+   [
+    "Artichoke <i>(Cynara scolymus)</i> (leaf)",
+    "50 mg",
+    "*",
+    0
+   ],
+   [
+    "Dandelion <i>(Taraxacum officinale)</i> (root)",
+    "50 mg",
+    "*",
+    0
+   ],
+   [
+    "Ginger <i>(Zingiber officinale)</i> (root)",
+    "5 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value not established.",
+  "other": "Vegetable Cellulose Capsule, Whole Rice Concentrate and Silica.",
+  "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed health care practitioner informed when using this product. Directions (from the label): Use only as directed. Take 1 VegCap daily with a meal or glass of water. Store in a cool, dry place."
+ },
+ "76280037524": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Nettle <i>(Urtica dioica)</i> (root extract) (Guaranteed to contain 15 mg [5%] total Amino Acids and 2.4 mg [0.8%] Beta-Sitosterol)",
+    "300 mg",
+    "*",
+    0
+   ],
+   [
+    "Nettle <i>(Urtica dioica)</i> (root)",
+    "150 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Maltodextrin, Organic Agave Inulin, Silica, Magnesium Stearate and Rice Extract Blend.",
+  "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed health care practitioner informed when using this product. Directions (from the label): Use only as directed. Take 1 VegCap daily with a meal or glass of water. Store in a cool, dry place. California Prop 65 warning (from the label): Can expose you to lead, a reproductive toxicant. See www.P65Warnings.ca.gov"
  }
 }
