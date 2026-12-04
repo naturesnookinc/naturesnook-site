@@ -74663,7 +74663,7 @@
   ],
   "foot": "*Daily Value (DV) not established.",
   "other": "Cellulose, Vegetable Cellulose Capsule, Organic Rice Bran Extract Blend and Silica.",
-  "notes": ""
+  "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed healthcare practitioner informed when using this product. Directions (from the label): Use only as directed. Take 1 VegCap daily with a meal or glass of water. Store in a cool, dry place."
  },
  "76280084337": {
   "title": "Supplement Facts",
@@ -79379,5 +79379,108 @@
   "foot": "*Daily Value (DV) not established.",
   "other": "Vegetable Cellulose Capsule, Cellulose, Acacia Gum, Silica, Tricalcium Phosphate, Magnesium Stearate and Maltodextrin.",
   "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed healthcare practitioner informed when using this product. Directions (from the label): Use only as directed. Take 2 VegCaps twice daily with a meal or glass of water. Store in a cool, dry place. California Proposition 65 warning is printed on the label."
+ },
+ "76280031003": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Bilberry <i>(Vaccinium myrtillus)</i> (berry extract) (Guaranteed to contain 15 mg [36%] Anthocyanosides)",
+    "42 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Cellulose, Vegetable Cellulose Capsule and Organic Rice Bran Extract Blend.",
+  "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed healthcare practitioner informed when using this product. Directions (from the label): Use only as directed. Take 1 VegCap twice daily with a meal or glass of water. Store in a cool, dry place."
+ },
+ "76280031010": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Bilberry <i>(Vaccinium myrtillus)</i> (berry extract) (Guaranteed to contain 15 mg [36%] Anthocyanosides)",
+    "42 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Cellulose, Vegetable Cellulose Capsule and Organic Rice Bran Extract Blend.",
+  "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed healthcare practitioner informed when using this product. Directions (from the label): Use only as directed. Take 1 VegCap twice daily with a meal or glass of water. Store in a cool, dry place."
+ },
+ "76280031102": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Bilberry <i>(Vaccinium myrtillus)</i> (berry extract) (Guaranteed to contain 21 mg [36%] Anthocyanosides)",
+    "60 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Cellulose, Vegetable Cellulose Capsule, Organic Rice Bran Extract Blend and Silica.",
+  "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed healthcare practitioner informed when using this product. Directions (from the label): Use only as directed. Take 1 VegCap daily with a meal or glass of water. Store in a cool, dry place."
+ },
+ "76280031126": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Bilberry <i>(Vaccinium myrtillus)</i> (berry extract) (Guaranteed to contain 57.6 mg [36%] Anthocyanosides)",
+    "160 mg",
+    "*",
+    0
+   ],
+   [
+    "Blueberry <i>(Vaccinium corymbosum)</i> (berry extract)",
+    "195 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Magnesium Stearate, and Rice Extract Blend.",
+  "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed healthcare practitioner informed when using this product. Directions (from the label): Use only as directed. Take 1 VegCap daily with a meal or glass of water. Store in a cool, dry place."
+ },
+ "76280031157": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Bilberry <i>(Vaccinium myrtillus)</i> (fruit extract) (Guaranteed to contain 57.6 mg [36%] Anthocyanosides)",
+    "160 mg",
+    "*",
+    0
+   ],
+   [
+    "Blueberry <i>(Vaccinium spp.)</i> (fruit extract)",
+    "75 mg",
+    "*",
+    0
+   ],
+   [
+    "Lutein (as Marigold [<i>Tagetes spp.</i>]) (flower extract) (Supplying 264 mcg Zeaxanthin)",
+    "6 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Cellulose, Vegetable Cellulose Capsule, Gum Arabic, Magnesium Stearate, Water and Silica.",
+  "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed healthcare practitioner informed when using this product. Directions (from the label): Use only as directed. Take 1 VegCap daily with a meal or glass of water. Store in a cool, dry place."
  }
 }
