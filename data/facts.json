@@ -79200,5 +79200,184 @@
   "foot": "*Daily Value (DV) not established.",
   "other": "Vegetable Cellulose Capsule, Chicory Root Inulin, Cellulose, Organic Rice Extract Blend and Silica.",
   "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed health care practitioner informed when using this product. Do not use if you are pregnant. Directions (from the label): Use only as directed. Take 2 VegCaps daily with a meal or glass of water. Store in a cool, dry place."
+ },
+ "76280030204": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Arabinogalactan (<i>Larix spp.</i>) (larch tree extract) (Guaranteed to contain 255 mg [85%] Arabinogalactan)",
+    "300 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Cassava Flour, Organic Rice Extract Blend and Silica.",
+  "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed healthcare practitioner informed when using this product. Directions (from the label): Use only as directed. Take 1 VegCap daily with a meal or glass of water. Store in a cool, dry place."
+ },
+ "76280030501": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "3 VegCaps",
+  "servings": "30",
+  "rows": [
+   [
+    "Devil's Claw (<i>Harpagophytum procumbens and zeyheri</i>) (root extract) (Guaranteed 3 mg [1.5%] Harpagoside)",
+    "200 mg",
+    "*",
+    0
+   ],
+   [
+    "Pain Support Blend",
+    "1,000 mg",
+    "*",
+    0
+   ],
+   [
+    "<b>Turmeric</b> (<i>Curcuma longa</i>) (root extract) (Guaranteed 285 mg [95%] Curcumin), <b>Hawthorn</b> (<i>Crataegus oxyacantha</i>) (berry), <b>Burdock</b> (<i>Arctium lappa</i>) (root), <b>Sarsaparilla</b> (<i>Smilax spp.</i>) (root), <b>Yucca</b> (<i>Yucca schidigera</i>) (stem), <b>Ginger</b> (<i>Zingiber officinale</i>) (root), <b>Hawthorn</b> (<i>Crataegus oxyacantha</i>) (flower &amp; stem extract) (Guaranteed 1.35 mg [1.8%] Vitexin-2-Rhamnoside), <b>Bilberry</b> (<i>Vaccinium myrtillus</i>) (berry extract) (Guaranteed 15 mg [36%] Anthocyanosides)",
+    "",
+    "",
+    1
+   ],
+   [
+    "Bromelain (from Pineapple stem 1800 MCU/g)",
+    "150 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Organic Rice Extract Blend and Silica.",
+  "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed healthcare practitioner informed when using this product. Consult your health care practitioner if you have gastric ulcers. Directions (from the label): Use only as directed. Take 3 VegCaps daily, half an hour before a meal. Store in a cool, dry place. California Proposition 65 warning is printed on the label."
+ },
+ "76280030693": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Asparagus (<i>Asparagus officinalis</i>) (rhizome [root] extract) (Guaranteed 7 mg [4%] Asparagosides)",
+    "175 mg",
+    "*",
+    0
+   ],
+   [
+    "Asparagus (<i>Asparagus officinalis</i>) (whole)",
+    "200 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Cassava Flour, Organic Rice Extract Blend and Maltodextrin (from Non-GMO Tapioca).",
+  "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed healthcare practitioner informed when using this product. Directions (from the label): Use only as directed. Take 1 VegCap daily with a meal or glass of water. Store in a cool, dry place."
+ },
+ "76280030709": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Astragalus (<i>Astragalus membranaceus</i>) (root extract) (Guaranteed 70% [140 mg] Polysaccharides)",
+    "200 mg",
+    "*",
+    0
+   ],
+   [
+    "Astragalus (<i>Astragalus membranaceus</i>) (root)",
+    "60 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Chicory Root Inulin and Rice Bran Extract.",
+  "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed healthcare practitioner informed when using this product, especially if you are taking a prescription medication. Directions (from the label): Use only as directed. Take 1 VegCap daily with a meal or glass of water. Store in a cool, dry place."
+ },
+ "76280030754": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "2 VegCaps",
+  "servings": "30",
+  "rows": [
+   [
+    "Bamboo (<i>Bambusa vulgaris</i>) (stem extract) (Guaranteed to contain 420 mg [70%] Silica)",
+    "600 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Cellulose, Magnesium Stearate and Rice Extract Blend.",
+  "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed healthcare practitioner informed when using this product. Directions (from the label): Use only as directed. Take 2 VegCaps daily with a meal or glass of water. Store in a cool, dry place. California Proposition 65 warning is printed on the label."
+ },
+ "76280030808": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "2 VegCaps",
+  "servings": "30",
+  "rows": [
+   [
+    "Artichoke (<i>Cynara scolymus</i>) (leaf extract) (Guaranteed to contain [5%] Caffeoyl Acid and derivatives)",
+    "600 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Maltodextrin (from Non-GMO Corn), Cellulose, Vegetable Cellulose Capsule, Rice Bran Extract, and Silica.",
+  "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed healthcare practitioner informed when using this product. Directions (from the label): Use only as directed. Take 2 VegCaps daily with a meal or glass of water. Store in a cool, dry place. California Proposition 65 warning is printed on the label."
+ },
+ "76280030846": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "2 VegCaps",
+  "servings": "45",
+  "rows": [
+   [
+    "Artichoke (<i>Cynara scolymus</i>) (leaf extract) (Guaranteed 55 mg [13%] Caffeoylquinic Acid)",
+    "450 mg",
+    "*",
+    0
+   ],
+   [
+    "Peppermint (<i>Mentha x piperita</i>) (aerial)",
+    "300 mg",
+    "*",
+    0
+   ],
+   [
+    "Turmeric (<i>Curcuma longa</i>) (root extract) (Guaranteed 190 mg [95%] Curcumin)",
+    "200 mg",
+    "*",
+    0
+   ],
+   [
+    "Milk Thistle (<i>Silybum marianum</i>) (seed)",
+    "150 mg",
+    "*",
+    0
+   ],
+   [
+    "Ginger (<i>Zingiber officinale</i>) (root extract)",
+    "150 mg",
+    "*",
+    0
+   ],
+   [
+    "Couchgrass (<i>Elymus repens</i>) (aerial)",
+    "150 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Cellulose, Acacia Gum, Silica, Tricalcium Phosphate, Magnesium Stearate and Maltodextrin.",
+  "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed healthcare practitioner informed when using this product. Directions (from the label): Use only as directed. Take 2 VegCaps twice daily with a meal or glass of water. Store in a cool, dry place. California Proposition 65 warning is printed on the label."
  }
 }
