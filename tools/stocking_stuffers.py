@@ -2,8 +2,8 @@
 import json, html, os
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PICKS = ['792850907638','858699001255','858699001828','792850110991','792850023130','810074692496',
-         '367703135003','22224203050','858699001873','733739080776','18787771082','818972022391',
-         # PUR gum bags: shown without a picture until front photos are added (photo_lib.py UPC front file)
+         '367703135003','22224203050','858699001873','18787781050','18787771082','818972022391',
+         # items without a front photo show a text placeholder until one is added (photo_lib.py UPC front file)
          '830028001501','830028000863','830028000771','830028000856','830028000832','830028000887']
 P = {x['upc']: x for x in json.load(open(f'{R}/data/products.json'))}
 e = html.escape
@@ -27,7 +27,7 @@ css = src[src.index('<style>'):src.index('</style>')]
 extra = """
 h1{font-size:clamp(2.1rem,6.5vw,3.6rem)}
 .lead{text-align:center;font-size:1.05rem;margin:.7rem auto 1.4rem;max-width:40rem}
-.ph{font:800 2.4rem Archivo,sans-serif;color:#1d7542;letter-spacing:.02em}
+.ph{font:800 1.7rem Archivo,sans-serif;color:#1d7542;letter-spacing:.02em}
 .gift{display:flex;gap:18px;align-items:center;background:#fff;border:2px solid var(--pine);padding:16px;margin:0 0 22px}
 .gift img{width:min(260px,42%);height:auto;flex:none}
 .gift h2{font:800 1.6rem Archivo,sans-serif;margin:0 0 .3rem}.gift p{margin:.2rem 0;line-height:1.45}
