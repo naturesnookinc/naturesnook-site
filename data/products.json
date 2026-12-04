@@ -21687,6 +21687,18 @@
   "form": "Dietary supplement \u00b7 100 softgels",
   "brand": "Solaray",
   "dept": "Vitamins & Supplements",
+  "price": "13.43",
+  "shelf_price": "12.74",
+  "upc": "76280041101",
+  "pos": "FOOD CAROTENE VITAMIN A AS BET",
+  "source": "B vitamin aisle photos 2026-10-15"
+ },
+ {
+  "name": "Food Carotene",
+  "variant": "With beta carotene, 500 mcg",
+  "form": "Dietary supplement \u00b7 100 softgels",
+  "brand": "Solaray",
+  "dept": "Vitamins & Supplements",
   "price": "27.62",
   "shelf_price": "27.62",
   "upc": "76280041200",
@@ -21702,18 +21714,6 @@
   "price": "22.86",
   "shelf_price": "22.86",
   "upc": "76280041118",
-  "pos": "FOOD CAROTENE VITAMIN A AS BET",
-  "source": "B vitamin aisle photos 2026-10-15"
- },
- {
-  "name": "Food Carotene",
-  "variant": "Mixed carotenoids, 7500 mcg",
-  "form": "Dietary supplement \u00b7 100 softgels",
-  "brand": "Solaray",
-  "dept": "Vitamins & Supplements",
-  "price": "13.43",
-  "shelf_price": "12.74",
-  "upc": "76280041101",
   "pos": "FOOD CAROTENE VITAMIN A AS BET",
   "source": "B vitamin aisle photos 2026-10-15"
  },
