@@ -1279,6 +1279,7 @@ header.scrolled{box-shadow:0 10px 24px -20px rgba(27,31,28,.5)}
     <nav aria-label="Main" id="main-nav">
       <ul>
         <li><a href="#members" class="nav-specials">Specials</a></li>
+        <li><a href="/stocking-stuffers/">Stocking stuffers</a></li>
         <li><a href="#our-line">Our Line</a></li>
         <li><a href="#find">Search products</a></li>
         <li><a href="#story">Our Story</a></li>
@@ -2190,6 +2191,7 @@ header.scrolled{box-shadow:0 10px 24px -20px rgba(27,31,28,.5)}
 (function(){var bar=document.getElementById('this-month');if(!bar)return;
   var until=Date.parse(bar.dataset.until||'');if(until&&Date.now()>=until){bar.hidden=true;return;}
   var key='nn-month-hidden-'+(bar.dataset.until||'')+(bar.querySelector('.mb-text')||{}).textContent.length;
+  try{if(/[?&]banner=on/.test(location.search)){localStorage.removeItem(key);}}catch(e){}
   try{if(localStorage.getItem(key)){bar.hidden=true;return;}}catch(e){}
   bar.querySelector('.mb-x').addEventListener('click',function(){bar.hidden=true;try{localStorage.setItem(key,'1')}catch(e){}});
 })();
