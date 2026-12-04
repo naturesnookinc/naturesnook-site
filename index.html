@@ -673,14 +673,16 @@ picture{display:contents}
 .wc-list h3{font-size:1.3rem;margin:0 0 .3rem}
 .wc-list p{margin:0;color:var(--muted);max-width:52ch}
 .wc-list .wc-meta{display:block;color:var(--muted)}
-.wc-copy .wc-h-sc{font-family:"Fraunces",serif;font-style:italic;font-weight:500;color:#9a2433;margin:0;line-height:1}
+.wc-copy .wc-h-sc,.wc-title .wc-h-sc{font-family:"Fraunces",serif;font-style:italic;font-weight:500;color:#9a2433;margin:0;line-height:1}
 .wc-mark{display:block}
 .wc{position:relative;overflow:hidden}
 .wc>.wrap{position:relative;z-index:1}
 .wc::after{content:"";position:absolute;right:-10px;top:50%;width:430px;height:356px;transform:translateY(-50%);opacity:.14;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 84 68'%3E%3Cg fill='none' stroke='%239a2433' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M38 62C10 46 4 26 18 17c8-5 17-1 20 8 3-9 12-13 20-8 14 9 8 29-20 45z'/%3E%3C/g%3E%3Cg fill='%232f7a3e'%3E%3Cpath d='M52 14c6-9 18-11 26-6-3 9-14 14-26 6z'/%3E%3Cpath d='M58 28c8-3 17 1 21 8-8 5-18 3-21-8z'/%3E%3C/g%3E%3C/svg%3E") no-repeat center/contain;pointer-events:none}
 .wc-pic{margin:0}
-@media (min-width:761px){.wc-in{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:clamp(2rem,5vw,4rem);row-gap:1.6rem}
-.wc-copy{grid-column:1;grid-row:1}.wc-list{grid-column:1;grid-row:2}.wc-pic{grid-column:2;grid-row:1/3;align-self:center}}
+@media (min-width:761px){.wc-in{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:clamp(2rem,5vw,4rem);row-gap:1rem;align-items:center}
+.wc-pic{grid-column:1;grid-row:1/3}.wc-title{grid-column:1;grid-row:1/3;align-self:start;z-index:2;padding:1.1rem 1.4rem 0}
+.wc-title h2{font-size:clamp(1.7rem,2.6vw,2.2rem);line-height:1.05}.wc-title .wc-h-sc{font-size:1.3rem!important}
+.wc-title .wc-rule{margin-bottom:0}.wc-copy{grid-column:2;grid-row:1;align-self:end}.wc-list{grid-column:2;grid-row:2;align-self:start}}
 .wc-pic img{display:block;width:100%;height:auto}
 .wc-rule{display:block;width:56px;height:3px;background:#9a2433;margin:.7rem 0 .9rem}
 .wc-list .wc-meta{color:#9a2433;font-weight:600}
@@ -1508,10 +1510,12 @@ header.scrolled{box-shadow:0 10px 24px -20px rgba(27,31,28,.5)}
 
 <section id="wellness" class="wc" aria-label="Mary's Health and Wellness Center">
     <div class="wrap wc-in">
-      <div class="wc-copy">
+      <div class="wc-title">
         <p class="wc-h-sc" style="font-size:1.6rem;margin-bottom:.2rem">Mary's</p>
         <h2 id="wc-h">Health &amp; Wellness Center</h2>
         <span class="wc-rule"></span>
+      </div>
+      <div class="wc-copy">
         <p>Foot baths and red light therapy, right here in the store. Call to ask about a time.</p>
         <a class="wc-call" href="tel:+12083565284">Call (208) 356-5284</a>
       </div>
@@ -1520,7 +1524,7 @@ header.scrolled{box-shadow:0 10px 24px -20px rgba(27,31,28,.5)}
         <li><h3>Red light therapy</h3><span class="wc-meta">40 minutes, $25</span></li>
         <li><h3>Both at the same time</h3><span class="wc-meta">40 minutes, $35 (foot bath $25 plus red light therapy $10)</span></li>
       </ul>
-      <figure class="wc-pic"><img src="img/wellness-640.webp" srcset="img/wellness-640.webp 640w, img/wellness.webp 1200w" sizes="(max-width:760px) 92vw, 640px" width="1200" height="675" loading="lazy" decoding="async" alt="The sitting area at Mary's Health and Wellness Center: two red upholstered chairs with leaf-pattern pillows on either side of a cream console table with a salt lamp, plant and wellness equipment"></figure>
+      <figure class="wc-pic"><img src="img/wellness-640.webp" srcset="img/wellness-640.webp 640w, img/wellness.webp 1200w" sizes="(max-width:760px) 92vw, 640px" width="1200" height="900" loading="lazy" decoding="async" alt="The sitting area at Mary's Health and Wellness Center: two red upholstered chairs with leaf-pattern pillows on either side of a cream console table with a salt lamp, plant and wellness equipment"></figure>
     </div>
   </section>
 
