@@ -1,4 +1,4 @@
-# Pending work (updated 2026-12-04)
+# Pending work (updated 2026-12-04, Solaray pictures batch)
 
 Start a new session with: "read PENDING.md and continue". Update this file every time you push.
 
@@ -18,6 +18,12 @@ Solaray, UPC (name):
 - Pictures only (no label/SFP yet): 76280033755 Dong Quai, 76280034004 Echinacea Angustifolia, 76280034073 Black Elderberry Lozenges, 76280034165 Fenugreek, 76280034202 Feverfew, 76280023008 Memory Blend SP-30 (also needs SFP image), 76280023305 Histamine Blend SP-33, 76280030181 Andrographis, 76280030204 Arabinogalactan, 76280030501 Devil's Claw with Bromelain, 76280030693 Asparagus, 76280030709 Astragalus, 76280030754 Bamboo, 76280030808 Artichoke, 76280030846 Gallbladder Support, 76280031003 Bilberry 42 mg 60, 76280031126 Bilberry 160 mg + Blueberry, 76280031577 Glucoreg, 76280031706 Black Cohosh 545 mg, 76280031737 Black Cohosh 80 mg, 76280033625 Cordyceps
 - 2 gallon and 3 gallon blue plastic bottles with spout (smaller = 2 gal, larger = 3 gal): need price and ideally a store code; pictures not saved yet (Bottles & Supplies)
 - photo_lib/w also holds pictures for hundreds of 733739... (NOW) UPCs that are not on the site; leave them unless asked
+
+## Solaray picture batch (Dec 4 2026, from Downloads/Solaray-selected-assets)
+Added front pictures for 172 Solaray products already on the site, plus typed facts tables for 139 of them (the other 28 kept their existing tables).
+Still without a facts table (no readable panel in the folder): 76280048438 Bromelain 1000 mg (front only), 76280048742 Multidophilus 3 strain 180 (the PDF in the folder is the 100 ct label), 76280499674 SharpMind Focus (only front/carton shots), 76280098105 / 76280098402 Empty Capsules (no facts needed).
+Size/strength corrected from the manufacturer label for the same UPC (tell Tylan, check shelf tag if unsure): 76280458954 Chromium Picolinate is 500 mcg, 60 tablets (was 200 mcg 60 veggie caps); 76280458916 is 200 tablets (was veggie caps); 76280116632 Cinnamon 1000 mg is 60 veggie caps (was 100); 76280709711 Magnesium Glycinate Powder is 9.8 oz (279 g) (was 6 oz); 76280213799 Mycrobiome Ultimate Potency is 60 vegcaps (was 30).
+131 Solaray products on the site still have no picture. For about 118 of them the folder has the files, but they are ~400-byte "403 Forbidden" error pages, not pictures (1,208 broken files in the folder, same inside Solaray-selected-assets.zip): the download from Solaray failed for those. Ask Tylan to download them again (e.g. Vitamin B-Complex 100, 250 ct). The folder also has pictures for hundreds of Solaray UPCs not on the site yet (no shelf tag); leave them unless asked. Staging script/selection used: front = the "_4" bottle render, facts = the "SFP" panel.
 
 ## Prices still needed for products without a table/picture
 Solaray Yellow Dock 500 mg (76280017007), Avena Sativa 350 mg (76280014181), Red Root 420 mg (76280015003), Sarsaparilla 450 mg (76280015409), Garlic 500 mg 100 ct, American Ginseng, Eleuthero, Glucomannan, Green Tea, Mushroom Immune Complex, Muira Puama, Chlorella, Damiana, Echinacea Purpurea, Fennel, Fenugreek & Thyme, Catuaba, Flaxseed Oil, DHA, Black Currant Seed Oil, Borage, Evening Primrose, CranActin, Crandophilus, Peppermint Oil w/ Rosemary & Thyme, Beta Glucan x2, Hormone Blend SP-1

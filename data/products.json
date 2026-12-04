@@ -12740,18 +12740,6 @@
  {
   "name": "Chromium Picolinate",
   "variant": "200 mcg",
-  "form": "Dietary supplement \u00b7 60 veggie caps",
-  "brand": "Solaray",
-  "dept": "Vitamins & Supplements",
-  "price": "12.57",
-  "shelf_price": "12.57",
-  "upc": "76280458954",
-  "pos": "CHROMIUM PICOLINATE",
-  "source": "Mineral & iron aisle photos 2026-10-15"
- },
- {
-  "name": "Chromium Picolinate",
-  "variant": "200 mcg",
   "form": "Dietary supplement \u00b7 100 tablets",
   "brand": "Solaray",
   "dept": "Vitamins & Supplements",
@@ -12764,12 +12752,24 @@
  {
   "name": "Chromium Picolinate",
   "variant": "200 mcg",
-  "form": "Dietary supplement \u00b7 200 veggie caps",
+  "form": "Dietary supplement \u00b7 200 tablets",
   "brand": "Solaray",
   "dept": "Vitamins & Supplements",
   "price": "17.08",
   "shelf_price": "17.08",
   "upc": "76280458916",
+  "pos": "CHROMIUM PICOLINATE",
+  "source": "Mineral & iron aisle photos 2026-10-15"
+ },
+ {
+  "name": "Chromium Picolinate",
+  "variant": "500 mcg",
+  "form": "Dietary supplement \u00b7 60 tablets",
+  "brand": "Solaray",
+  "dept": "Vitamins & Supplements",
+  "price": "12.57",
+  "shelf_price": "12.57",
+  "upc": "76280458954",
   "pos": "CHROMIUM PICOLINATE",
   "source": "Mineral & iron aisle photos 2026-10-15"
  },
@@ -12926,7 +12926,7 @@
  {
   "name": "Cinnamon",
   "variant": "True Herbs, 1000 mg",
-  "form": "Dietary supplement \u00b7 100 veggie caps",
+  "form": "Dietary supplement \u00b7 60 veggie caps",
   "brand": "Solaray",
   "dept": "Vitamins & Supplements",
   "price": "10.96",
@@ -33580,7 +33580,7 @@
  {
   "name": "Magnesium Glycinate Powder",
   "variant": "350 mg",
-  "form": "Dietary supplement \u00b7 6 oz (170 g)",
+  "form": "Dietary supplement \u00b7 9.8 oz (279 g)",
   "brand": "Solaray",
   "dept": "Vitamins & Supplements",
   "price": "25.49",
@@ -37822,7 +37822,7 @@
  {
   "name": "Mycrobiome Complete Probiotic",
   "variant": "Ultimate Potency, 100 billion CFU",
-  "form": "30 vegcaps \u00b7 keep refrigerated",
+  "form": "60 vegcaps \u00b7 keep refrigerated",
   "brand": "Solaray",
   "dept": "Vitamins & Supplements",
   "price": "46.74",

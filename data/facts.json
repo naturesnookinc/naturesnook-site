@@ -81143,5 +81143,6142 @@
   "foot": "*Daily Value (DV) not established.",
   "other": "Whole Rice Concentrate, Gelatin Capsule, Magnesium Stearate and Silica.",
   "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed health care practitioner informed when using this product. Directions (from the label): Use only as directed. Take 6 capsules daily with meals or a glass of water. Store in a cool, dry place."
+ },
+ "76280043587": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Inositol",
+    "500 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Whole Rice Concentrate, Organic Rice Bran Extract and Silica.",
+  "notes": ""
+ },
+ "76280043594": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Niacin",
+    "100 mg",
+    "625%",
+    0
+   ]
+  ],
+  "foot": "DV=Daily Value",
+  "other": "Whole Rice Concentrate (Including Bran, Polishings, and Germ), Vegetable Cellulose Capsule, and Aloe Vera Gel.",
+  "notes": "Niacin may cause a temporary flush, itching, or tingling sensation in some people. This reaction is common, and if you experience prolonged discomfort, discontinue use and consult your physician."
+ },
+ "76280043631": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Niacin",
+    "500 mg",
+    "3,125%",
+    0
+   ]
+  ],
+  "foot": "DV=Daily Value",
+  "other": "Vegetable Cellulose Capsule, Whole Rice Concentrate and Aloe Vera Gel.",
+  "notes": "Niacin may cause a temporary flush, itching, or tingling sensation in some people. This reaction is common, and if you experience prolonged discomfort, discontinue use and consult your physician. Take no more than 1 VegCap daily."
+ },
+ "76280043648": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Niacin (from Inositol Hexaniacinate) (B-3)",
+    "500 mg",
+    "3,125%",
+    0
+   ],
+   [
+    "Inositol (from Inositol Hexaniacinate)",
+    "120 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Cellulose, Magnesium Stearate, Silica and Whole Food Base (Whole Rice Concentrate including Kernel, Polishings, Hull and Aloe Vera Gel).",
+  "notes": ""
+ },
+ "76280043808": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Pantothenic Acid (from Calcium d-Pantothenate)",
+    "500 mg",
+    "10,000%",
+    0
+   ],
+   [
+    "Calcium (from Calcium d-Pantothenate)",
+    "45 mg",
+    "3%",
+    0
+   ]
+  ],
+  "foot": "%DV=Daily Value",
+  "other": "Vegetable Cellulose Capsule, Magnesium Stearate, Rice Extract Blend, Rice Flour, Aloe Vera Gel.",
+  "notes": ""
+ },
+ "76280044669": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "2 VegCaps",
+  "servings": "30",
+  "rows": [
+   [
+    "Vitamin C (as Ascorbic Acid)",
+    "1,235 mg",
+    "1,372%",
+    0
+   ],
+   [
+    "Quercetin",
+    "465 mg",
+    "*",
+    0
+   ],
+   [
+    "Bromelain (Supplying 90 MCU)",
+    "50 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Magnesium Stearate and Non-GMO Maltodextrin.",
+  "notes": ""
+ },
+ "76280044676": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "2 VegCaps",
+  "servings": "60",
+  "rows": [
+   [
+    "Vitamin C (as Ascorbic Acid)",
+    "1,235 mg",
+    "1,372%",
+    0
+   ],
+   [
+    "Quercetin",
+    "465 mg",
+    "*",
+    0
+   ],
+   [
+    "Bromelain (Supplying 90 MCU)",
+    "50 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Magnesium Stearate and Non-GMO Maltodextrin.",
+  "notes": ""
+ },
+ "76280045116": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "4 Capsules",
+  "servings": "50",
+  "rows": [
+   [
+    "Calcium (from Calcium Amino Acid Chelate Complex)",
+    "1,000 mg",
+    "77%",
+    0
+   ],
+   [
+    "Iron (from Iron Amino Acid Chelate Complex)",
+    "18 mg",
+    "100%",
+    0
+   ],
+   [
+    "Phosphorus (from Potassium Phosphate)",
+    "22 mg",
+    "2%",
+    0
+   ],
+   [
+    "Iodine (from Potassium Iodide, Kelp)",
+    "225 mcg",
+    "150%",
+    0
+   ],
+   [
+    "Magnesium (from Magnesium Amino Acid Chelate Complex)",
+    "500 mg",
+    "119%",
+    0
+   ],
+   [
+    "Zinc (from Zinc Amino Acid Chelate Complex)",
+    "15 mg",
+    "136%",
+    0
+   ],
+   [
+    "Selenium (as L-Selenomethionine)",
+    "50 mcg",
+    "91%",
+    0
+   ],
+   [
+    "Copper (from Copper Amino Acid Chelate Complex)",
+    "0.5 mg",
+    "56%",
+    0
+   ],
+   [
+    "Manganese (from Manganese Amino Acid Chelate Complex)",
+    "5 mg",
+    "217%",
+    0
+   ],
+   [
+    "Chromium (from Chromium Polynicotinate [ChromeMate®])",
+    "50 mcg",
+    "143%",
+    0
+   ],
+   [
+    "Molybdenum",
+    "50 mcg",
+    "111%",
+    0
+   ],
+   [
+    "Potassium (from Potassium Chloride, Potassium Phosphate)",
+    "59 mg",
+    "1%",
+    0
+   ],
+   [
+    "Boron (as Boric Acid)",
+    "1 mg",
+    "*",
+    0
+   ],
+   [
+    "Vanadium (from Vanadium Amino Acid Chelate Complex)",
+    "25 mcg",
+    "*",
+    0
+   ],
+   [
+    "Glutamic Acid HCl",
+    "50 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value not established.",
+  "other": "Gelatin Capsule, Cellulose, Magnesium Stearate, Parsley, Alfalfa Leaf, Horsetail, Watercress, Dandelion Root, Yellow Dock Root and Chamomile.",
+  "notes": "Accidental overdose of iron-containing products is a leading cause of fatal poisoning in children under six. In case of accidental overdose, call a doctor or poison control center immediately."
+ },
+ "76280045130": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "4 Capsules",
+  "servings": "25",
+  "rows": [
+   [
+    "Calcium (Calcium Carbonate)",
+    "1,000 mg",
+    "77%",
+    0
+   ],
+   [
+    "Phosphorus (Potassium Phosphate)",
+    "22 mg",
+    "2%",
+    0
+   ],
+   [
+    "Iodine (Potassium Iodide, Kelp)",
+    "225 mcg",
+    "150%",
+    0
+   ],
+   [
+    "Magnesium (Magnesium Oxide)",
+    "500 mg",
+    "119%",
+    0
+   ],
+   [
+    "Zinc (Zinc Bisglycinate)",
+    "15 mg",
+    "136%",
+    0
+   ],
+   [
+    "Selenium (L-Selenomethionine)",
+    "50 mcg",
+    "91%",
+    0
+   ],
+   [
+    "Copper (Copper Bisglycinate)",
+    "0.5 mg",
+    "56%",
+    0
+   ],
+   [
+    "Manganese (Manganese Bisglycinate)",
+    "5 mg",
+    "217%",
+    0
+   ],
+   [
+    "Chromium (Chromium Polynicotinate [ChromeMate®])",
+    "50 mcg",
+    "143%",
+    0
+   ],
+   [
+    "Molybdenum (Molybdenum Glycinate)",
+    "50 mcg",
+    "111%",
+    0
+   ],
+   [
+    "Potassium (Potassium Phosphate, Potassium Chloride)",
+    "59 mg",
+    "1%",
+    0
+   ],
+   [
+    "Glutamic Acid HCl",
+    "50 mg",
+    "*",
+    0
+   ],
+   [
+    "Boron (Bororganic Glycine)",
+    "1 mg",
+    "*",
+    0
+   ],
+   [
+    "Vanadium (Vanadium Nicotinate Glycinate)",
+    "25 mcg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Magnesium Stearate, Maltodextrin, Acacia, Cellulose, Chamomile (flowering tops), Horsetail (aerial), Alfalfa (aerial/leaf), Watercress (leaf), Dandelion (root), Yellow Dock (root), and Parsley (aerial).",
+  "notes": ""
+ },
+ "76280045246": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "6 VegCaps",
+  "servings": "15",
+  "rows": [
+   [
+    "Calcium (from Calcium Citrate, Calcium Hydroxide)",
+    "1,000 mg",
+    "77%",
+    0
+   ],
+   [
+    "Magnesium (from Magnesium Oxide, Magnesium Citrate)",
+    "1,000 mg",
+    "238%",
+    0
+   ]
+  ],
+  "foot": "%DV=Daily Value",
+  "other": "Vegetable Cellulose Capsule, Magnesium Stearate, Parsley Leaf, Watercress Leaf, Alfalfa Leaf and Dandelion Root.",
+  "notes": "Excessive magnesium may cause diarrhea."
+ },
+ "76280045260": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "6 VegCaps",
+  "servings": "15",
+  "rows": [
+   [
+    "Vitamin D (as Ergocalciferol) (D-2)",
+    "10 mcg",
+    "50%",
+    0
+   ],
+   [
+    "Calcium (from Calcium Citrate)",
+    "1,000 mg",
+    "77%",
+    0
+   ],
+   [
+    "Magnesium (from Magnesium Oxide, Magnesium Citrate)",
+    "500 mg",
+    "119%",
+    0
+   ]
+  ],
+  "foot": "DV=Daily Value",
+  "other": "Vegetable Cellulose Capsule, Cellulose, Magnesium Stearate, Parsley Leaf, Alfalfa Leaf, Watercress Leaf and Dandelion Root.",
+  "notes": "Excessive magnesium may cause diarrhea."
+ },
+ "76280045307": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "4 VegCaps",
+  "servings": "22",
+  "rows": [
+   [
+    "Total Carbohydrate",
+    "<1 g",
+    "<1%†",
+    0
+   ],
+   [
+    "Dietary Fiber",
+    "<1 g",
+    "3%†",
+    1
+   ],
+   [
+    "Calcium (from Calcium Amino Acid Chelate Complex, Calcium Carbonate, Calcium Hydroxide)",
+    "1,000 mg",
+    "77%",
+    0
+   ],
+   [
+    "Magnesium (from Magnesium Amino Acid Chelate Complex, Magnesium Oxide)",
+    "500 mg",
+    "119%",
+    0
+   ],
+   [
+    "Glutamic Acid HCl",
+    "100 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "†Percent Daily Value based on a 2,000 calorie diet. *Daily Value not established.",
+  "other": "Vegetable Cellulose Capsule, Cellulose, Citric Acid (from Non-GMO Tapioca), L-Aspartic Acid, Magnesium Stearate, Whole Rice Concentrate, Rice Protein, Alfalfa Aerial, Dandelion Root, Watercress Leaf and Parsley Aerial.",
+  "notes": ""
+ },
+ "76280045833": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "4 Capsules",
+  "servings": "22",
+  "rows": [
+   [
+    "Vitamin D (as Cholecalciferol) (D-3)",
+    "10 mcg",
+    "50%",
+    0
+   ],
+   [
+    "Calcium (from Calcium Citrate, Calcium Carbonate)",
+    "1,000 mg",
+    "77%",
+    0
+   ]
+  ],
+  "foot": "%DV=Daily Value",
+  "other": "Gelatin Capsule, Magnesium Stearate, Watercress Leaf, Dandelion Root and Parsley Leaf.",
+  "notes": ""
+ },
+ "76280045857": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "4 VegCaps",
+  "servings": "30",
+  "rows": [
+   [
+    "Calcium (from Calcium Citrate, Calcium Carbonate)",
+    "1,000 mg",
+    "77%",
+    0
+   ]
+  ],
+  "foot": "DV=Daily Value",
+  "other": "Vegetable Cellulose Capsule, Magnesium Stearate, Watercress Leaf, Dandelion Root and Parsley Leaf.",
+  "notes": "Not for children under 4 years of age."
+ },
+ "76280046205": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "2 VegCaps",
+  "servings": "30",
+  "rows": [
+   [
+    "Magnesium (from Magnesium Asporotate™ Complex [Magnesium Aspartate, Magnesium Citrate, Magnesium Orotate])",
+    "400 mg",
+    "95%",
+    0
+   ]
+  ],
+  "foot": "DV=Daily Value",
+  "other": "Vegetable Cellulose Capsule, Magnesium Stearate, Rice Flour and Herb Base (Parsley Leaf, Alfalfa Leaf).",
+  "notes": ""
+ },
+ "76280046212": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "2 VegCaps",
+  "servings": "60",
+  "rows": [
+   [
+    "Magnesium (from Magnesium Asporotate™ Complex [Magnesium Aspartate, Magnesium Citrate, Magnesium Orotate])",
+    "400 mg",
+    "95%",
+    0
+   ]
+  ],
+  "foot": "DV=Daily Value",
+  "other": "Vegetable Cellulose Capsule, Magnesium Stearate, Rice Flour and Herb Base (Parsley Leaf, Organic Alfalfa Leaf).",
+  "notes": ""
+ },
+ "76280046502": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Manganese (from Manganese Chelate Complex)",
+    "50 mg",
+    "2,174%",
+    0
+   ]
+  ],
+  "foot": "",
+  "other": "Whole Food Base (Whole Rice Concentrate including Bran, Germ and Polishings), Vegetable Cellulose Capsule, Magnesium Stearate, Rice Flour, Watercress and Parsley Leaf.",
+  "notes": "If you have iron deficiency, only use under the supervision of your licensed health care practitioner."
+ },
+ "76280046700": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Potassium (from Potassium Amino Acid Complex)",
+    "99 mg",
+    "2%",
+    0
+   ]
+  ],
+  "foot": "DV=Daily Value",
+  "other": "Rice Flour, Vegetable Cellulose Capsule, Magnesium Stearate, Parsley, Chamomile and Watercress.",
+  "notes": ""
+ },
+ "76280046717": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Potassium (from Potassium Amino Acid Complex)",
+    "99 mg",
+    "2%",
+    0
+   ]
+  ],
+  "foot": "DV=Daily Value",
+  "other": "Rice Flour, Vegetable Cellulose Capsule, Magnesium Stearate, Parsley, Chamomile and Watercress.",
+  "notes": ""
+ },
+ "76280047004": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Zinc (from Zinc Asporotate™ [Aspartate, Citrate, Orotate])",
+    "15 mg",
+    "136%",
+    0
+   ],
+   [
+    "Pumpkin <i>(Cucurbita pepo)</i> (seed)",
+    "100 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Cellulose, Vegetable Cellulose Capsule, Whole Rice Concentrate, Calcium Silicate, Magnesium Stearate, Rice Extract Blend.",
+  "notes": ""
+ },
+ "76280047059": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Vitamin B-6 (as Pyridoxine HCl)",
+    "20 mg",
+    "1,176%",
+    0
+   ],
+   [
+    "Zinc (from Zinc Citrate, Zinc Bisglycinate)",
+    "15 mg",
+    "136%",
+    0
+   ]
+  ],
+  "foot": "DV=Daily Value",
+  "other": "Whole Rice Concentrate (including Bran, Polishings and Germ), Vegetable Cellulose Capsule and Magnesium Stearate.",
+  "notes": ""
+ },
+ "76280047073": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Vitamin B-6 (as Pyridoxine HCl)",
+    "20 mg",
+    "1,176%",
+    0
+   ],
+   [
+    "Zinc (from Zinc Monomethionine [OptiZinc®])",
+    "30 mg",
+    "273%",
+    0
+   ]
+  ],
+  "foot": "DV=Daily Value",
+  "other": "Whole Rice Concentrate (including bran, polishing and germ), Vegetable Cellulose Capsule, Kelp and Magnesium Stearate.",
+  "notes": ""
+ },
+ "76280047103": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Zinc (from Zinc Bisglycinate)",
+    "50 mg",
+    "455%",
+    0
+   ],
+   [
+    "Pumpkin <i>(Cucurbita pepo)</i> (seed)",
+    "50 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Cellulose, Whole Rice Concentrate, Organic Rice Extract Blend, Silica.",
+  "notes": "Use of this product for extended periods of time may negatively impact copper status, and it may be advisable to supplement with additional copper."
+ },
+ "76280047301": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Vitamin A (as Retinyl Palmitate)",
+    "3,000 mcg",
+    "333%",
+    0
+   ],
+   [
+    "Vitamin C (as Ascorbic Acid from Rose Hips, Acerola Cherry)",
+    "150 mg",
+    "167%",
+    0
+   ],
+   [
+    "Vitamin D (as Cholecalciferol) (D-3)",
+    "25 mcg",
+    "125%",
+    0
+   ],
+   [
+    "Vitamin E (as d-Alpha Tocopheryl Succinate)",
+    "67 mg",
+    "447%",
+    0
+   ],
+   [
+    "Thiamine (as Thiamine Mononitrate) (B-1)",
+    "10 mg",
+    "833%",
+    0
+   ],
+   [
+    "Riboflavin (B-2)",
+    "10 mg",
+    "769%",
+    0
+   ],
+   [
+    "Niacin (as Niacinamide) (B-3)",
+    "50 mg",
+    "313%",
+    0
+   ],
+   [
+    "Vitamin B-6 (as Pyridoxine HCl)",
+    "10 mg",
+    "588%",
+    0
+   ],
+   [
+    "Folate",
+    "680 mcg DFE (400 mcg Folic Acid)",
+    "170%",
+    0
+   ],
+   [
+    "Vitamin B-12 (as Cyanocobalamin)",
+    "25 mcg",
+    "1,042%",
+    0
+   ],
+   [
+    "Biotin",
+    "10 mcg",
+    "33%",
+    0
+   ],
+   [
+    "Pantothenic Acid (as Calcium d-Pantothenate)",
+    "25 mg",
+    "500%",
+    0
+   ],
+   [
+    "Choline (from Choline Bitartrate)",
+    "7.8 mg",
+    "1%",
+    0
+   ],
+   [
+    "Calcium (from Calcium Carbonate)",
+    "10 mg",
+    "<1%",
+    0
+   ],
+   [
+    "Iron (from Ferrous Fumarate)",
+    "1.8 mg",
+    "10%",
+    0
+   ],
+   [
+    "Iodine (from Kelp)",
+    "22.5 mcg",
+    "15%",
+    0
+   ],
+   [
+    "Magnesium (from Magnesium Oxide)",
+    "5 mg",
+    "1%",
+    0
+   ],
+   [
+    "Zinc (from Zinc Citrate)",
+    "1.5 mg",
+    "14%",
+    0
+   ],
+   [
+    "Selenium (from L-Selenomethionine)",
+    "1 mcg",
+    "2%",
+    0
+   ],
+   [
+    "Copper (from Copper Bisglycinate)",
+    "0.05 mg",
+    "6%",
+    0
+   ],
+   [
+    "Manganese (from Manganese Bisglycinate)",
+    "0.5 mg",
+    "22%",
+    0
+   ],
+   [
+    "Chromium (from ChromeMate®)",
+    "2 mcg",
+    "6%",
+    0
+   ],
+   [
+    "Potassium (from Potassium Citrate)",
+    "5 mg",
+    "<1%",
+    0
+   ],
+   [
+    "PABA (Para-Aminobenzoic Acid)",
+    "25 mg",
+    "*",
+    0
+   ],
+   [
+    "Inositol",
+    "20 mg",
+    "*",
+    0
+   ],
+   [
+    "Whole Food and Herb Base",
+    "46 mg",
+    "*",
+    0
+   ],
+   [
+    "Whole Rice Concentrate (including bran, polishings and germ), Alfalfa (aerial), Watercress (leaf), Chamomile (flowering tops), Carrot Juice (root), Yellow Dock (root), Parsley (aerial), Dandelion (root)",
+    "",
+    "",
+    1
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Rice Flour, Vegetable Cellulose Capsule, Magnesium Stearate, Sodium Alginate, Silica, Pea Starch, Modified Food Starch.",
+  "notes": "Not for use in children under 4. Do not use if you are pregnant or nursing. Accidental overdose of iron-containing products is a leading cause of fatal poisoning in children under six. In case of accidental overdose, call a doctor or poison control center immediately."
+ },
+ "76280047431": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "2 Capsules",
+  "servings": "60",
+  "rows": [
+   [
+    "Vitamin A (as Retinyl Palmitate, Beta Carotene) (Supplying 16,100 IU of Vitamin A)",
+    "4,830 mcg",
+    "537%",
+    0
+   ],
+   [
+    "Vitamin C (as Ascorbic Acid, Rose Hips, Acerola Cherry)",
+    "300 mg",
+    "333%",
+    0
+   ],
+   [
+    "Vitamin D (as Cholecalciferol) (D-3) (Supplying 400 IU as Vitamin D)",
+    "10 mcg",
+    "50%",
+    0
+   ],
+   [
+    "Vitamin E (as d-Alpha Tocopheryl Succinate) (Supplying 200 IU as Vitamin E)",
+    "130 mg",
+    "867%",
+    0
+   ],
+   [
+    "Thiamine (as Thiamine Mononitrate) (B-1)",
+    "50 mg",
+    "4,167%",
+    0
+   ],
+   [
+    "Riboflavin (B-2)",
+    "50 mg",
+    "3,846%",
+    0
+   ],
+   [
+    "Niacin (as Niacinamide) (B-3)",
+    "50 mg",
+    "313%",
+    0
+   ],
+   [
+    "Vitamin B-6 (as Pyridoxine HCl)",
+    "50 mg",
+    "2,941%",
+    0
+   ],
+   [
+    "Folate",
+    "680 mcg DFE (400 mcg Folic Acid)",
+    "170%",
+    0
+   ],
+   [
+    "Vitamin B-12 (as Cyanocobalamin)",
+    "47 mcg",
+    "1,958%",
+    0
+   ],
+   [
+    "Biotin",
+    "300 mcg",
+    "1,000%",
+    0
+   ],
+   [
+    "Pantothenic Acid (as Calcium d-Pantothenate)",
+    "50 mg",
+    "1,000%",
+    0
+   ],
+   [
+    "Choline (from Choline Bitartrate)",
+    "9 mg",
+    "2%",
+    0
+   ],
+   [
+    "Calcium (from Calcium Carbonate, Calcium Amino Acid Chelate Complex)",
+    "200 mg",
+    "15%",
+    0
+   ],
+   [
+    "Iron (from Iron Fumarate)",
+    "18 mg",
+    "100%",
+    0
+   ],
+   [
+    "Iodine (from Kelp, Potassium Iodide)",
+    "100 mcg",
+    "67%",
+    0
+   ],
+   [
+    "Magnesium (from Magnesium Oxide)",
+    "100 mg",
+    "24%",
+    0
+   ],
+   [
+    "Zinc (from Zinc Amino Acid Chelate Complex)",
+    "15 mg",
+    "136%",
+    0
+   ],
+   [
+    "Selenium (from Yeast Free Selenomethionine)",
+    "100 mcg",
+    "182%",
+    0
+   ],
+   [
+    "Copper (from Copper Gluconate)",
+    "1 mg",
+    "111%",
+    0
+   ],
+   [
+    "Manganese (from Manganese Gluconate)",
+    "6 mg",
+    "261%",
+    0
+   ],
+   [
+    "Chromium (from Chromium Polynicotinate [ChromeMate®])",
+    "200 mcg",
+    "571%",
+    0
+   ],
+   [
+    "Potassium (from Potassium Chloride)",
+    "20 mg",
+    "<1%",
+    0
+   ],
+   [
+    "PABA (Para-Aminobenzoic Acid)",
+    "25 mg",
+    "*",
+    0
+   ],
+   [
+    "Inositol",
+    "25 mg",
+    "*",
+    0
+   ],
+   [
+    "Boron (from Boric Complex [Citrate, Lysinate, Aspartate, and Glycinate])",
+    "1 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Gelatin Capsule, Eleuthero Root, Cellulose, Magnesium Stearate, Sodium Alginate, Pea Starch, Sucrose, Silica, Whole Rice Concentrate (including Bran, Polishings and Germ), Carrot Juice Powder and Soybean Oil.",
+  "notes": "Allergen: Contains Soy. Accidental overdose of iron-containing products is a leading cause of fatal poisoning in children under six. In case of accidental overdose, call a doctor or poison control center immediately."
+ },
+ "76280047905": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "2 VegCaps",
+  "servings": "30",
+  "rows": [
+   [
+    "Vitamin A (as Retinyl Palmitate)",
+    "1,500 mcg",
+    "167%",
+    0
+   ],
+   [
+    "Vitamin C (as Ascorbic Acid)",
+    "200 mg",
+    "222%",
+    0
+   ],
+   [
+    "Thiamine (as Thiamine Mononitrate) (B-1)",
+    "15 mg",
+    "1,250%",
+    0
+   ],
+   [
+    "Riboflavin (B-2)",
+    "50 mg",
+    "3,846%",
+    0
+   ],
+   [
+    "Niacin (as Niacinamide) (B-3)",
+    "20 mg",
+    "125%",
+    0
+   ],
+   [
+    "Vitamin B-6 (as Pyridoxine HCl)",
+    "50 mg",
+    "2,941%",
+    0
+   ],
+   [
+    "Folate",
+    "680 mcg DFE (400 mcg Folic Acid)",
+    "170%",
+    0
+   ],
+   [
+    "Biotin",
+    "1,000 mcg",
+    "3,333%",
+    0
+   ],
+   [
+    "Pantothenic Acid (from Calcium Pantothenate)",
+    "200 mg",
+    "4,000%",
+    0
+   ],
+   [
+    "Choline (from Choline Bitartrate)",
+    "39 mg",
+    "7%",
+    0
+   ],
+   [
+    "Iron (from Iron Amino Acid Chelate)",
+    "8 mg",
+    "44%",
+    0
+   ],
+   [
+    "Zinc (from Zinc Amino Acid Chelate)",
+    "10 mg",
+    "91%",
+    0
+   ],
+   [
+    "Manganese (from Manganese Amino Acid Chelate)",
+    "5 mg",
+    "217%",
+    0
+   ],
+   [
+    "L-Cysteine",
+    "100 mg",
+    "*",
+    0
+   ],
+   [
+    "Inositol",
+    "100 mg",
+    "*",
+    0
+   ],
+   [
+    "PABA (Para-Aminobenzoic Acid)",
+    "50 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Cellulose, Rice Flour, Magnesium Stearate, Silica, Modified Food Starch, Alfalfa Leaf, Parsley Leaf and Watercress Leaf.",
+  "notes": "Not for use by persons under the age of 18. Consult a licensed health care practitioner before using this product, especially if you are pregnant or nursing. Accidental overdose of iron-containing products is a leading cause of fatal poisoning in children under six. In case of accidental overdose, call a doctor or poison control center immediately. May decrease effectiveness of sulfanilamide drugs."
+ },
+ "76280047912": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "2 VegCaps",
+  "servings": "60",
+  "rows": [
+   [
+    "Vitamin A (as Retinyl Palmitate)",
+    "1,500 mcg",
+    "167%",
+    0
+   ],
+   [
+    "Vitamin C (as Ascorbic Acid)",
+    "200 mg",
+    "222%",
+    0
+   ],
+   [
+    "Thiamine (as Thiamine Mononitrate) (B-1)",
+    "15 mg",
+    "1,250%",
+    0
+   ],
+   [
+    "Riboflavin (B-2)",
+    "50 mg",
+    "3,846%",
+    0
+   ],
+   [
+    "Niacin (as Niacinamide) (B-3)",
+    "20 mg",
+    "125%",
+    0
+   ],
+   [
+    "Vitamin B-6 (as Pyridoxine HCl)",
+    "50 mg",
+    "2,941%",
+    0
+   ],
+   [
+    "Folate",
+    "680 mcg DFE (400 mcg Folic Acid)",
+    "170%",
+    0
+   ],
+   [
+    "Biotin",
+    "1,000 mcg",
+    "3,333%",
+    0
+   ],
+   [
+    "Pantothenic Acid (from Calcium Pantothenate)",
+    "200 mg",
+    "4,000%",
+    0
+   ],
+   [
+    "Choline (from Choline Bitartrate)",
+    "39 mg",
+    "7%",
+    0
+   ],
+   [
+    "Iron (from Iron Amino Acid Chelate)",
+    "8 mg",
+    "44%",
+    0
+   ],
+   [
+    "Zinc (from Zinc Amino Acid Chelate)",
+    "10 mg",
+    "91%",
+    0
+   ],
+   [
+    "Manganese (from Manganese Amino Acid Chelate)",
+    "5 mg",
+    "217%",
+    0
+   ],
+   [
+    "L-Cysteine",
+    "100 mg",
+    "*",
+    0
+   ],
+   [
+    "Inositol",
+    "100 mg",
+    "*",
+    0
+   ],
+   [
+    "PABA (Para-Aminobenzoic Acid)",
+    "50 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Cellulose, Rice Flour, Magnesium Stearate, Silica, Modified Food Starch, Alfalfa Leaf, Parsley Leaf and Watercress Leaf.",
+  "notes": "Not for use by persons under the age of 18. Consult a licensed health care practitioner before using this product, especially if you are pregnant or nursing. Accidental overdose of iron-containing products is a leading cause of fatal poisoning in children under six. In case of accidental overdose, call a doctor or poison control center immediately. May decrease effectiveness of sulfanilamide drugs."
+ },
+ "76280472950": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Vitamin A (as Retinyl Palmitate)",
+    "3,000 mcg",
+    "333%",
+    0
+   ],
+   [
+    "Vitamin C (as Ascorbic Acid from Rose Hips, Acerola Cherry)",
+    "150 mg",
+    "167%",
+    0
+   ],
+   [
+    "Vitamin D (as Cholecalciferol) (D-3)",
+    "25 mcg",
+    "125%",
+    0
+   ],
+   [
+    "Vitamin E (as d-Alpha Tocopheryl Succinate)",
+    "67 mg",
+    "447%",
+    0
+   ],
+   [
+    "Thiamine (as Thiamine Mononitrate) (B-1)",
+    "10 mg",
+    "833%",
+    0
+   ],
+   [
+    "Riboflavin (B-2)",
+    "10 mg",
+    "769%",
+    0
+   ],
+   [
+    "Niacin (as Niacinamide) (B-3)",
+    "50 mg",
+    "313%",
+    0
+   ],
+   [
+    "Vitamin B-6 (as Pyridoxine HCl)",
+    "10 mg",
+    "588%",
+    0
+   ],
+   [
+    "Folate",
+    "680 mcg DFE (400 mcg Folic Acid)",
+    "170%",
+    0
+   ],
+   [
+    "Vitamin B-12 (as Cyanocobalamin)",
+    "25 mcg",
+    "1,042%",
+    0
+   ],
+   [
+    "Biotin",
+    "10 mcg",
+    "33%",
+    0
+   ],
+   [
+    "Pantothenic Acid (as Calcium d-Pantothenate)",
+    "25 mg",
+    "500%",
+    0
+   ],
+   [
+    "Choline (from Choline Bitartrate)",
+    "7.8 mg",
+    "1%",
+    0
+   ],
+   [
+    "Calcium (from Calcium Carbonate)",
+    "10 mg",
+    "<1%",
+    0
+   ],
+   [
+    "Iron (from Ferrous Fumarate)",
+    "1.8 mg",
+    "10%",
+    0
+   ],
+   [
+    "Iodine (from Kelp)",
+    "22.5 mcg",
+    "15%",
+    0
+   ],
+   [
+    "Magnesium (from Magnesium Oxide)",
+    "5 mg",
+    "1%",
+    0
+   ],
+   [
+    "Zinc (from Zinc Citrate)",
+    "1.5 mg",
+    "14%",
+    0
+   ],
+   [
+    "Selenium (from L-Selenomethionine)",
+    "1 mcg",
+    "2%",
+    0
+   ],
+   [
+    "Copper (from Copper Bisglycinate)",
+    "0.05 mg",
+    "6%",
+    0
+   ],
+   [
+    "Manganese (from Manganese Bisglycinate)",
+    "0.5 mg",
+    "22%",
+    0
+   ],
+   [
+    "Chromium (from ChromeMate®)",
+    "2 mcg",
+    "6%",
+    0
+   ],
+   [
+    "Potassium (from Potassium Citrate)",
+    "5 mg",
+    "<1%",
+    0
+   ],
+   [
+    "PABA (Para-Aminobenzoic Acid)",
+    "25 mg",
+    "*",
+    0
+   ],
+   [
+    "Inositol",
+    "20 mg",
+    "*",
+    0
+   ],
+   [
+    "Whole Food and Herb Base",
+    "46 mg",
+    "*",
+    0
+   ],
+   [
+    "Whole Rice Concentrate (including bran, polishings and germ), Alfalfa (aerial), Watercress (leaf), Chamomile (flowering tops), Carrot Juice (root), Yellow Dock (root), Parsley (aerial), Dandelion (root)",
+    "",
+    "",
+    1
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Rice Flour, Vegetable Cellulose Capsule, Magnesium Stearate, Sodium Alginate, Silica, Pea Starch, Modified Food Starch.",
+  "notes": "Not for use in children under 4. Do not use if you are pregnant or nursing. Accidental overdose of iron-containing products is a leading cause of fatal poisoning in children under six. In case of accidental overdose, call a doctor or poison control center immediately."
+ },
+ "76280193251": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "2 VegCaps",
+  "servings": "30",
+  "rows": [
+   [
+    "Vitamin A (as Liposomal Beta Carotene)",
+    "900 mcg",
+    "100%",
+    0
+   ],
+   [
+    "Vitamin C (as Liposomal Ascorbic Acid)",
+    "90 mg",
+    "100%",
+    0
+   ],
+   [
+    "Vitamin D-3 (as Liposomal Cholecalciferol from Algae)",
+    "20 mcg",
+    "100%",
+    0
+   ],
+   [
+    "Vitamin E (as Liposomal d-alpha Tocopherol from Sunflower Oil)",
+    "15 mg",
+    "100%",
+    0
+   ],
+   [
+    "Vitamin K-1 (as Liposomal Phylloquinone)",
+    "120 mcg",
+    "100%",
+    0
+   ],
+   [
+    "Thiamine (as Liposomal Benfotiamine) (B-1)",
+    "1.2 mg",
+    "100%",
+    0
+   ],
+   [
+    "Riboflavin (as Liposomal Riboflavin-5-Phosphate) (B-2)",
+    "1.3 mg",
+    "100%",
+    0
+   ],
+   [
+    "Niacin (as Liposomal Niacinamide) (B-3)",
+    "16 mg",
+    "100%",
+    0
+   ],
+   [
+    "Vitamin B-6 (as Liposomal Pyridoxal-5-Phosphate) (P5P)",
+    "1.7 mg",
+    "100%",
+    0
+   ],
+   [
+    "Folate (from Liposomal (6S)-5-Methyltetrahydrofolic acid, Glucosamine Salt)",
+    "400 mcg DFE (235 mcg Folic Acid)",
+    "100%",
+    0
+   ],
+   [
+    "Vitamin B-12 (as Liposomal Methylcobalamin)",
+    "1,000 mcg",
+    "41,667%",
+    0
+   ],
+   [
+    "Biotin (Liposomal Biotin)",
+    "1,000 mcg",
+    "3,333%",
+    0
+   ],
+   [
+    "Pantothenic Acid (from Liposomal Calcium d-Pantothenate) (B-5)",
+    "5 mg",
+    "100%",
+    0
+   ],
+   [
+    "Choline (from Liposomal Choline Bitartrate)",
+    "5 mg",
+    "<1%",
+    0
+   ],
+   [
+    "Iron (from Liposomal Ferrous Fumerate)",
+    "18 mg",
+    "100%",
+    0
+   ],
+   [
+    "Iodine (from Liposomal Potassium Iodide)",
+    "150 mcg",
+    "100%",
+    0
+   ],
+   [
+    "Magnesium (from Liposomal Magnesium Oxide)",
+    "20 mg",
+    "5%",
+    0
+   ],
+   [
+    "Zinc (from Liposomal Zinc Citrate)",
+    "11 mg",
+    "100%",
+    0
+   ],
+   [
+    "Selenium (as Liposomal Yeast-Free L-Selenomethionine)",
+    "55 mcg",
+    "100%",
+    0
+   ],
+   [
+    "Manganese (from Liposomal Manganese Citrate)",
+    "2.3 mg",
+    "100%",
+    0
+   ],
+   [
+    "Chromium (from Liposomal Chromium Picolinate)",
+    "35 mcg",
+    "100%",
+    0
+   ],
+   [
+    "Molybdenum (from Liposomal Molybdenum Citrate)",
+    "45 mcg",
+    "100%",
+    0
+   ],
+   [
+    "Glycine (Liposomal Glycine)",
+    "60 mg",
+    "*",
+    0
+   ],
+   [
+    "Inositol (Liposomal Inositol)",
+    "20 mg",
+    "*",
+    0
+   ],
+   [
+    "PABA (Liposomal PABA)",
+    "5 mg",
+    "*",
+    0
+   ],
+   [
+    "Liposomal Trace Mineral Complex",
+    "5 mg",
+    "*",
+    0
+   ],
+   [
+    "Lutein [from Liposomal Marigold <i>(Tagetes spp.)</i> (flower extract)]",
+    "1 mg",
+    "*",
+    0
+   ],
+   [
+    "CoQ10 (Liposomal CoQ10)",
+    "5 mg",
+    "*",
+    0
+   ],
+   [
+    "Rose Hips (Liposomal Rose Hips) <i>(Rosa canina)</i> (fruit)",
+    "2 mg",
+    "*",
+    0
+   ],
+   [
+    "Acerola (Liposomal Acerola) <i>(Malpighia spp.)</i> (fruit juice)",
+    "2 mg",
+    "*",
+    0
+   ],
+   [
+    "Citrus Bioflavonoids (Liposomal Bioflavonoids)",
+    "5 mg",
+    "*",
+    0
+   ],
+   [
+    "Silica (from Liposomal Bamboo Stem Extract)",
+    "5 mg",
+    "*",
+    0
+   ],
+   [
+    "Aloe (Liposomal Aloe) <i>(Aloe vera)</i> (inner gel) (200x) (Equivalent to 1,000 mg fresh aloe vera gel)",
+    "5 mg",
+    "*",
+    0
+   ],
+   [
+    "Ginger (Liposomal Ginger) <i>(Zingiber officinalis)</i> (root)",
+    "5 mg",
+    "*",
+    0
+   ],
+   [
+    "Ashwagandha (Liposomal Ashwagandha) <i>(Withania somnifera)</i> (root extract)",
+    "20 mg",
+    "*",
+    0
+   ],
+   [
+    "GABA (Liposomal GABA)",
+    "5 mg",
+    "*",
+    0
+   ],
+   [
+    "Hyaluronic Acid (Liposomal Hyaluronic Acid)",
+    "5 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Cellulose, Lipid Blend from Sunflower Oil and Sustainable Palm Oil, Vegetable Cellulose Capsule, Magnesium Stearate, Modified Tapioca Starch, Silica, Maltodextrin, Sodium Alginate, Pea Starch and Gum Arabic.",
+  "notes": "Not for use by persons under the age of 18. Do not use if you are pregnant. Consult a licensed health care practitioner before using this product, especially if you are nursing. Accidental overdose of iron-containing products is a leading cause of fatal poisoning in children under six. In case of accidental overdose, call a doctor or poison control center immediately."
+ },
+ "76280473056": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Vitamin A (as Retinyl Palmitate, Beta Carotene [from <i>Blakeslea trispora</i>])",
+    "7,500 mcg RAE",
+    "833%",
+    0
+   ],
+   [
+    "Vitamin C (as Ascorbic Acid, from Rose Hips, Acerola Cherry)",
+    "150 mg",
+    "167%",
+    0
+   ],
+   [
+    "Vitamin D (as Cholecalciferol) (D-3)",
+    "10 mcg",
+    "50%",
+    0
+   ],
+   [
+    "Vitamin E (as d-alpha Tocopheryl Succinate)",
+    "67 mg",
+    "447%",
+    0
+   ],
+   [
+    "Thiamine (as Thiamine Mononitrate) (B-1)",
+    "10 mg",
+    "833%",
+    0
+   ],
+   [
+    "Riboflavin (B-2)",
+    "10 mg",
+    "769%",
+    0
+   ],
+   [
+    "Niacin (as Niacinamide) (B-3)",
+    "50 mg",
+    "313%",
+    0
+   ],
+   [
+    "Vitamin B-6 (as Pyridoxine HCl)",
+    "10 mg",
+    "588%",
+    0
+   ],
+   [
+    "Folate",
+    "680 mcg DFE (400 mcg folic acid)",
+    "170%",
+    0
+   ],
+   [
+    "Vitamin B-12 (as Cyanocobalamin)",
+    "25 mcg",
+    "1,042%",
+    0
+   ],
+   [
+    "Biotin",
+    "10 mcg",
+    "33%",
+    0
+   ],
+   [
+    "Pantothenic Acid (from Calcium d-Pantothenate)",
+    "25 mg",
+    "500%",
+    0
+   ],
+   [
+    "Choline (from Choline Bitartrate)",
+    "7.8 mg",
+    "1%",
+    0
+   ],
+   [
+    "Calcium (from Calcium Asporotate™**, Calcium d-Pantothenate)",
+    "10 mg",
+    "<1%",
+    0
+   ],
+   [
+    "Iodine (from Kelp)",
+    "22.5 mcg",
+    "15%",
+    0
+   ],
+   [
+    "Magnesium (from Magnesium Asporotate™**)",
+    "5 mg",
+    "1%",
+    0
+   ],
+   [
+    "Zinc (from Zinc Asporotate™)**",
+    "1.5 mg",
+    "14%",
+    0
+   ],
+   [
+    "Selenium (Selenomethionine)",
+    "1 mcg",
+    "2%",
+    0
+   ],
+   [
+    "Copper (from Copper Asporotate™)**",
+    "0.05 mg",
+    "6%",
+    0
+   ],
+   [
+    "Manganese (from Manganese Asporotate™)**",
+    "0.5 mg",
+    "22%",
+    0
+   ],
+   [
+    "Chromium (from Chromium Asporotate™)**",
+    "2 mcg",
+    "6%",
+    0
+   ],
+   [
+    "Potassium (from Potassium Asporotate™)**",
+    "5 mg",
+    "<1%",
+    0
+   ],
+   [
+    "PABA (Para-Aminobenzoic Acid)",
+    "25 mg",
+    "*",
+    0
+   ],
+   [
+    "Inositol",
+    "20 mg",
+    "*",
+    0
+   ],
+   [
+    "Whole Food & Herb Base",
+    "140 mg",
+    "*",
+    0
+   ],
+   [
+    "Rice Flour, Whole Rice Concentrate (including bran, polishings and germ), Alfalfa (leaf), Watercress (leaf), Chamomile (flowering tops), Carrot Juice, Horsetail (aerial), Yellow Dock (root), Parsley (leaf), Dandelion (root), Kelp",
+    "",
+    "",
+    1
+   ]
+  ],
+  "foot": "*Daily Value not established. **Asporotate™ denotes Aspartate, Citrate, Orotate.",
+  "other": "Vegetable Cellulose Capsule, Magnesium Stearate, Silica, Lecithin (soy) and Acacia Gum.",
+  "notes": "Do not use if you are pregnant or nursing."
+ },
+ "76280616903": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "2 VegCaps",
+  "servings": "30",
+  "rows": [
+   [
+    "Vitamin A (as Liposomal Beta Carotene)",
+    "900 mcg",
+    "100%",
+    0
+   ],
+   [
+    "Vitamin C (as Liposomal Ascorbic Acid)",
+    "90 mg",
+    "100%",
+    0
+   ],
+   [
+    "Vitamin D-3 (as Liposomal Cholecalciferol from Algae)",
+    "20 mcg",
+    "100%",
+    0
+   ],
+   [
+    "Vitamin E (as Liposomal d-alpha Tocopherol from Sunflower Oil)",
+    "15 mg",
+    "100%",
+    0
+   ],
+   [
+    "Vitamin K-1 (as Liposomal Phylloquinone)",
+    "120 mcg",
+    "100%",
+    0
+   ],
+   [
+    "Thiamine (as Liposomal Benfotiamine) (B-1)",
+    "1.2 mg",
+    "100%",
+    0
+   ],
+   [
+    "Riboflavin (as Liposomal Riboflavin-5-Phosphate) (B-2)",
+    "1.3 mg",
+    "100%",
+    0
+   ],
+   [
+    "Niacin (as Liposomal Niacinamide) (B-3)",
+    "16 mg",
+    "100%",
+    0
+   ],
+   [
+    "Vitamin B-6 (as Liposomal Pyridoxal-5-Phosphate) (P5P)",
+    "1.7 mg",
+    "100%",
+    0
+   ],
+   [
+    "Folate (from Liposomal (6S)-5-Methyltetrahydrofolic acid, Glucosamine Salt)",
+    "400 mcg DFE (235 mcg Folic Acid)",
+    "100%",
+    0
+   ],
+   [
+    "Vitamin B-12 (as Liposomal Methylcobalamin)",
+    "1,000 mcg",
+    "41,667%",
+    0
+   ],
+   [
+    "Biotin (Liposomal Biotin)",
+    "30 mcg",
+    "100%",
+    0
+   ],
+   [
+    "Pantothenic Acid (from Liposomal Calcium d-Pantothenate) (B-5)",
+    "5 mg",
+    "100%",
+    0
+   ],
+   [
+    "Choline (from Liposomal Choline Bitartrate)",
+    "5 mg",
+    "<1%",
+    0
+   ],
+   [
+    "Iron (from Liposomal Ferrous Fumerate)",
+    "4.5 mg",
+    "25%",
+    0
+   ],
+   [
+    "Magnesium (from Liposomal Magnesium Oxide)",
+    "20 mg",
+    "5%",
+    0
+   ],
+   [
+    "Zinc (from Liposomal Zinc Citrate)",
+    "11 mg",
+    "100%",
+    0
+   ],
+   [
+    "Selenium (as Liposomal Yeast-Free L-Selenomethionine)",
+    "55 mcg",
+    "100%",
+    0
+   ],
+   [
+    "Manganese (from Liposomal Manganese Citrate)",
+    "2.3 mg",
+    "100%",
+    0
+   ],
+   [
+    "Chromium (from Liposomal Chromium Picolinate)",
+    "35 mcg",
+    "100%",
+    0
+   ],
+   [
+    "Molybdenum (from Liposomal Molybdenum Citrate)",
+    "45 mcg",
+    "100%",
+    0
+   ],
+   [
+    "Vitamin K-2 (as Liposomal Menaquinone-7 from Chickpea)",
+    "10 mcg",
+    "*",
+    0
+   ],
+   [
+    "Glycine (Liposomal Glycine)",
+    "60 mg",
+    "*",
+    0
+   ],
+   [
+    "Inositol (Liposomal Inositol)",
+    "25 mg",
+    "*",
+    0
+   ],
+   [
+    "PABA (Liposomal PABA)",
+    "5 mg",
+    "*",
+    0
+   ],
+   [
+    "Liposomal Trace Mineral Complex",
+    "5 mg",
+    "*",
+    0
+   ],
+   [
+    "Lutein [as Marigold <i>(Tagetes spp.)</i> (flower extract)]",
+    "1 mg",
+    "*",
+    0
+   ],
+   [
+    "CoQ10 (Liposomal CoQ10)",
+    "10 mg",
+    "*",
+    0
+   ],
+   [
+    "Rose Hips (Liposomal Rose Hips) <i>(Rosa canina)</i> (fruit)",
+    "2 mg",
+    "*",
+    0
+   ],
+   [
+    "Acerola (Liposomal Acerola) <i>(Malpighia spp.)</i> (fruit juice)",
+    "2 mg",
+    "*",
+    0
+   ],
+   [
+    "Aloe (Liposomal Aloe) <i>(Aloe vera)</i> (inner gel) (200x) (Equivalent to 1,000mg fresh aloe vera gel)",
+    "5 mg",
+    "*",
+    0
+   ],
+   [
+    "Ginger (Liposomal Ginger) <i>(Zingiber officinalis)</i> (root)",
+    "1 mg",
+    "*",
+    0
+   ],
+   [
+    "Cranberry (as Liposomal CranActin AF™ Extract) <i>(Vaccinium macrocarpon)</i> (berry extract)",
+    "30 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Cellulose, Lipid Blend from Sunflower Oil and Sustainable Palm Oil, Vegetable Cellulose Capsule, Magnesium Stearate, Modified Tapioca Starch, Silica, Glycerol Monostearate, Sodium Alginate, Pea Starch and Gum Arabic.",
+  "notes": "Not for use by persons under the age of 18. Consult a licensed health care practitioner before using this product, especially if you are pregnant or nursing. Accidental overdose of iron-containing products is a leading cause of fatal poisoning in children under six. In case of accidental overdose, call a doctor or poison control center immediately."
+ },
+ "76280200553": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Vitamin A (as Beta Carotene)",
+    "1,500 mcg",
+    "167%",
+    0
+   ],
+   [
+    "Vitamin C (as Ascorbic Acid, from Rose Hips, Acerola Cherry)",
+    "100 mg",
+    "111%",
+    0
+   ],
+   [
+    "Vitamin D (as Cholecalciferol) (D-3)",
+    "25 mcg",
+    "125%",
+    0
+   ],
+   [
+    "Vitamin E (as d-Alpha Tocopheryl Succinate)",
+    "40 mg",
+    "267%",
+    0
+   ],
+   [
+    "Vitamin K (as Phylloquinone) (K-1)",
+    "80 mcg",
+    "67%",
+    0
+   ],
+   [
+    "Thiamine (as Thiamine Mononitrate) (B-1)",
+    "5 mg",
+    "417%",
+    0
+   ],
+   [
+    "Riboflavin (B-2)",
+    "5 mg",
+    "385%",
+    0
+   ],
+   [
+    "Niacin (as Niacinamide) (B-3)",
+    "20 mg",
+    "125%",
+    0
+   ],
+   [
+    "Vitamin B-6 (as Pyridoxine HCl)",
+    "5 mg",
+    "294%",
+    0
+   ],
+   [
+    "Folate",
+    "680 mcg DFE (400 mcg Folic Acid)",
+    "170%",
+    0
+   ],
+   [
+    "Vitamin B-12 (as Cyanocobalamin)",
+    "100 mcg",
+    "4,167%",
+    0
+   ],
+   [
+    "Biotin",
+    "300 mcg",
+    "1,000%",
+    0
+   ],
+   [
+    "Pantothenic Acid (from Calcium d-Pantothenate)",
+    "0.9 mg",
+    "18%",
+    0
+   ],
+   [
+    "Calcium (from Asporotate™**, Pantothenate)",
+    "9 mg",
+    "<1%",
+    0
+   ],
+   [
+    "Choline (from Choline Bitartrate)",
+    "7.8 mg",
+    "<1%",
+    0
+   ],
+   [
+    "Iodine (from Potassium Iodide)",
+    "160 mcg",
+    "107%",
+    0
+   ],
+   [
+    "Magnesium (from Magnesium Asporotate™**)",
+    "5 mg",
+    "1%",
+    0
+   ],
+   [
+    "Zinc (from Asporotate™**)",
+    "15 mg",
+    "136%",
+    0
+   ],
+   [
+    "Selenium (as Selenomethionine)",
+    "70 mcg",
+    "127%",
+    0
+   ],
+   [
+    "Copper (from Asporotate™**)",
+    "1 mg",
+    "111%",
+    0
+   ],
+   [
+    "Manganese (from Asporotate™**)",
+    "2 mg",
+    "87%",
+    0
+   ],
+   [
+    "Chromium (from Asporotate™**)",
+    "120 mcg",
+    "343%",
+    0
+   ],
+   [
+    "Molybdenum (from Asporotate™**)",
+    "75 mcg",
+    "167%",
+    0
+   ],
+   [
+    "Potassium (from Asporotate™**)",
+    "5 mg",
+    "<1%",
+    0
+   ],
+   [
+    "Inositol",
+    "20 mg",
+    "*",
+    0
+   ],
+   [
+    "PABA (Para-Aminobenzoic Acid)",
+    "20 mg",
+    "*",
+    0
+   ],
+   [
+    "Lutein (from Marigold <i>(Tagetes spp.)</i> (flower extract))",
+    "2 mg",
+    "*",
+    0
+   ],
+   [
+    "Active Man Blend",
+    "148 mg",
+    "*",
+    0
+   ],
+   [
+    "Eleuthero Root <i>(Eleutherococcus senticosus)</i> (root), Saw Palmetto <i>(Serenoa repens)</i> (berries), L-Isoleucine, L-Leucine, L-Valine, CoEnzyme Q10, Lycopene",
+    "",
+    "",
+    1
+   ],
+   [
+    "Proprietary Enzyme Blend",
+    "47 mg",
+    "*",
+    0
+   ],
+   [
+    "Amylase, Protease, Lipase, Bromelain, Lactase, Cellulase, Xylanase, Pectinase, Phytase (wheat), B-Glucanase, B-Glucosidase",
+    "",
+    "",
+    1
+   ],
+   [
+    "Whole Food Base",
+    "40 mg",
+    "*",
+    0
+   ],
+   [
+    "Pumpkin Seeds, Tomato, Carrot",
+    "",
+    "",
+    1
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established. **Asporotate™ denotes Aspartate, Citrate, Orotate.",
+  "other": "Vegetable Cellulose Capsule, Cellulose, Magnesium Stearate, Silica, Sodium Alginate, Pea Starch, Dicalcium Phosphate, Gum Arabic.",
+  "notes": "Contains: Wheat."
+ },
+ "76280518122": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Vitamin A (as Beta Carotene)",
+    "1,500 mcg",
+    "167%",
+    0
+   ],
+   [
+    "Vitamin C (as Ascorbic Acid from Rose Hips, Acerola Cherry)",
+    "100 mg",
+    "111%",
+    0
+   ],
+   [
+    "Vitamin D (as Cholecalciferol) (D-3)",
+    "25 mcg",
+    "125%",
+    0
+   ],
+   [
+    "Vitamin E (as d-Alpha Tocopheryl Succinate)",
+    "40 mg",
+    "267%",
+    0
+   ],
+   [
+    "Vitamin K (as Phytonadione)",
+    "80 mcg",
+    "67%",
+    0
+   ],
+   [
+    "Thiamine (as Thiamine Mononitrate) (B-1)",
+    "5 mg",
+    "417%",
+    0
+   ],
+   [
+    "Riboflavin (B-2)",
+    "5 mg",
+    "385%",
+    0
+   ],
+   [
+    "Niacin (as Niacinamide) (B-3)",
+    "20 mg",
+    "125%",
+    0
+   ],
+   [
+    "Vitamin B-6 (as Pyridoxine HCl)",
+    "5 mg",
+    "294%",
+    0
+   ],
+   [
+    "Folate",
+    "800 mcg DFE (470 mcg Folic Acid)",
+    "200%",
+    0
+   ],
+   [
+    "Vitamin B-12 (as Cyanocobalamin)",
+    "100 mcg",
+    "4,167%",
+    0
+   ],
+   [
+    "Biotin",
+    "500 mcg",
+    "1,667%",
+    0
+   ],
+   [
+    "Pantothenic Acid (from Calcium Pantothenate)",
+    "10 mg",
+    "200%",
+    0
+   ],
+   [
+    "Choline (from Choline Bitartrate)",
+    "7 mg",
+    "1%",
+    0
+   ],
+   [
+    "Calcium (from Calcium Carbonate)",
+    "10 mg",
+    "<1%",
+    0
+   ],
+   [
+    "Iron (from Ferrous Fumarate)",
+    "18 mg",
+    "100%",
+    0
+   ],
+   [
+    "Iodine (from Potassium Iodide)",
+    "150 mcg",
+    "100%",
+    0
+   ],
+   [
+    "Magnesium (from Magnesium Oxide)",
+    "5 mg",
+    "1%",
+    0
+   ],
+   [
+    "Zinc (from Zinc Citrate)",
+    "5 mg",
+    "45%",
+    0
+   ],
+   [
+    "Selenium (as Selenomethionine)",
+    "70 mcg",
+    "127%",
+    0
+   ],
+   [
+    "Copper (from Copper Bisglycinate)",
+    "1 mg",
+    "111%",
+    0
+   ],
+   [
+    "Manganese (from Manganese Bisglycinate)",
+    "2 mg",
+    "87%",
+    0
+   ],
+   [
+    "Chromium (from Chromium Polynicotinate [ChromeMate®])",
+    "120 mcg",
+    "343%",
+    0
+   ],
+   [
+    "Molybdenum (from Molybdenum Glycinate)",
+    "75 mcg",
+    "167%",
+    0
+   ],
+   [
+    "Potassium (from Potassium Citrate)",
+    "5 mg",
+    "<1%",
+    0
+   ],
+   [
+    "Inositol",
+    "20 mg",
+    "*",
+    0
+   ],
+   [
+    "Beauty Support Blend",
+    "150 mg",
+    "*",
+    0
+   ],
+   [
+    "MSM (Methylsulfonylmethane), L-Cysteine, L-Methionine",
+    "",
+    "",
+    1
+   ],
+   [
+    "Proprietary Enzyme Blend",
+    "50 mg",
+    "*",
+    0
+   ],
+   [
+    "Lipase, Protease, Amylase, Whole Papaya Fruit Powder, Bromelain, Lactase, Cellulase, Xylanase, B. Glucanase, B. Glucosidase, Pectinase, Phytase",
+    "",
+    "",
+    1
+   ],
+   [
+    "Lutein (from Marigold Flower Extract)",
+    "1 mg",
+    "*",
+    0
+   ],
+   [
+    "Whole Food Base",
+    "50 mg",
+    "*",
+    0
+   ],
+   [
+    "Whole Rice Concentrate, Tomato, Broccoli, Carrot",
+    "",
+    "",
+    1
+   ],
+   [
+    "PABA (Para-Aminobenzoic Acid)",
+    "20 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Maltodextrin, Magnesium Stearate, Sodium Alginate, Silica, Cellulose, Pea Starch, DIM (Diindolylmethane), and Tricalcium Phosphate.",
+  "notes": "Not for use by persons under the age of 18. Consult a licensed healthcare practitioner before using this product, especially if you are pregnant or nursing. Accidental overdose of iron-containing products is a leading cause of fatal poisoning in children under six. In case of accidental overdose, call a doctor or poison control center immediately. Folate intake should not exceed 250% of the DV (1,000 mcg) for pregnant women."
+ },
+ "76280986792": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Vitamin A (as Retinyl Palmitate, Beta Carotene)",
+    "1,500 mcg RAE",
+    "167%",
+    0
+   ],
+   [
+    "Vitamin C (as Ascorbic Acid)",
+    "100 mg",
+    "111%",
+    0
+   ],
+   [
+    "Vitamin D (as Cholecalciferol) (D-3)",
+    "50 mcg",
+    "250%",
+    0
+   ],
+   [
+    "Vitamin E (as d-Alpha Tocopheryl Succinate)",
+    "40 mg",
+    "267%",
+    0
+   ],
+   [
+    "Thiamine (as Thiamine Mononitrate) (B-1)",
+    "5 mg",
+    "417%",
+    0
+   ],
+   [
+    "Riboflavin (B-2)",
+    "5 mg",
+    "385%",
+    0
+   ],
+   [
+    "Niacin (as Niacinamide) (B-3)",
+    "30 mg",
+    "188%",
+    0
+   ],
+   [
+    "Vitamin B-6 (as Pyridoxal-5-Phosphate)",
+    "5 mg",
+    "294%",
+    0
+   ],
+   [
+    "Vitamin B-12 (as Methylcobalamin)",
+    "100 mcg",
+    "4,167%",
+    0
+   ],
+   [
+    "Biotin",
+    "300 mcg",
+    "1,000%",
+    0
+   ],
+   [
+    "Pantothenic Acid (from Calcium d-Pantothenate)",
+    "10 mg",
+    "18%",
+    0
+   ],
+   [
+    "Choline (from Choline Bitartrate)",
+    "7.8 mg",
+    "1%",
+    0
+   ],
+   [
+    "Calcium (from Calcium Carbonate)",
+    "20 mg",
+    "2%",
+    0
+   ],
+   [
+    "Iodine (from Potassium Iodide)",
+    "150 mcg",
+    "100%",
+    0
+   ],
+   [
+    "Magnesium (from Magnesium Oxide)",
+    "10 mg",
+    "2%",
+    0
+   ],
+   [
+    "Zinc (from Zinc Citrate)",
+    "15 mg",
+    "136%",
+    0
+   ],
+   [
+    "Selenium (Selenomethionine)",
+    "100 mcg",
+    "182%",
+    0
+   ],
+   [
+    "Manganese (from Manganese Bisglycinate)",
+    "2 mg",
+    "87%",
+    0
+   ],
+   [
+    "Chromium (from Chromium Picolinate)",
+    "200 mcg",
+    "571%",
+    0
+   ],
+   [
+    "Molybdenum (Sodium Molybdate)",
+    "75 mcg",
+    "167%",
+    0
+   ],
+   [
+    "Potassium (from Potassium Citrate)",
+    "5 mg",
+    "<1%",
+    0
+   ],
+   [
+    "Inositol",
+    "20 mg",
+    "*",
+    0
+   ],
+   [
+    "Alpha Lipoic Acid",
+    "20 mg",
+    "*",
+    0
+   ],
+   [
+    "CoQ10",
+    "20 mg",
+    "*",
+    0
+   ],
+   [
+    "Lutein (from Marigold <i>(Tagetes spp.)</i> (flower extract))",
+    "6 mg",
+    "*",
+    0
+   ],
+   [
+    "Hyaluronic Acid",
+    "5 mg",
+    "*",
+    0
+   ],
+   [
+    "Zeaxanthin (from Marigold <i>(Tagetes spp.)</i> (flower extract))",
+    "260 mcg",
+    "*",
+    0
+   ],
+   [
+    "Astaxanthin <i>(Haematococcus pluvialis)</i> (extract)",
+    "100 mcg",
+    "*",
+    0
+   ],
+   [
+    "Vitamin K-2 (as Menaquinone-7)",
+    "25 mcg",
+    "*",
+    0
+   ],
+   [
+    "Proprietary Enzyme Blend",
+    "50 mg",
+    "*",
+    0
+   ],
+   [
+    "Amylase, Protease, Lipase, Papaya Fruit Powder, Phytase, Bromelain, Lactase, Cellulase, Xylanase, B-Glucanase, B-Glucosidase, Pectinase, Alpha-Galactosidase",
+    "",
+    "",
+    1
+   ],
+   [
+    "Herb & Food Base",
+    "126 mg",
+    "*",
+    0
+   ],
+   [
+    "Eleuthero (root), Astragalus (root), Cranberry (berry extract)",
+    "",
+    "",
+    1
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Cellulose, Gum Arabic, Rice Flour, Modified Starch, Rose Hips, and Acerola Cherry.",
+  "notes": "Consult a physician if pregnant or nursing."
+ },
+ "76280109054": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Vitamin A (as Beta Carotene, Retinyl Palmitate)",
+    "7,500 mcg RAE",
+    "833%",
+    0
+   ],
+   [
+    "Vitamin C (as Ascorbic Acid, from Rose Hips, Acerola Cherry)",
+    "75 mg",
+    "83%",
+    0
+   ],
+   [
+    "Vitamin D (as Cholecalciferol) (D-3)",
+    "10 mcg",
+    "50%",
+    0
+   ],
+   [
+    "Vitamin E (as d-alpha-Tocopheryl Succinate)",
+    "67 mg",
+    "447%",
+    0
+   ],
+   [
+    "Thiamine (as Thiamine Mononitrate) (B-1)",
+    "5 mg",
+    "417%",
+    0
+   ],
+   [
+    "Riboflavin (B-2)",
+    "5 mg",
+    "385%",
+    0
+   ],
+   [
+    "Niacin (as Niacinamide) (B-3)",
+    "25 mg",
+    "156%",
+    0
+   ],
+   [
+    "Vitamin B-6 (as Pyridoxine HCl)",
+    "5 mg",
+    "294%",
+    0
+   ],
+   [
+    "Folate",
+    "680 mcg DFE (400 mcg folic acid)",
+    "170%",
+    0
+   ],
+   [
+    "Vitamin B-12 (as Cyanocobalamin)",
+    "25 mcg",
+    "1,042%",
+    0
+   ],
+   [
+    "Biotin",
+    "10 mcg",
+    "33%",
+    0
+   ],
+   [
+    "Pantothenic Acid (from Calcium d-Pantothenate)",
+    "25 mg",
+    "500%",
+    0
+   ],
+   [
+    "Choline (from Choline Bitartrate)",
+    "7.8 mg",
+    "1%",
+    0
+   ],
+   [
+    "Calcium (from Calcium Asporotate™**, Calcium Carbonate)",
+    "10 mg",
+    "<1%",
+    0
+   ],
+   [
+    "Iodine (from Kelp)",
+    "22.5 mcg",
+    "15%",
+    0
+   ],
+   [
+    "Magnesium (from Magnesium Asporotate™**, Magnesium Oxide)",
+    "5 mg",
+    "1%",
+    0
+   ],
+   [
+    "Zinc (from Zinc Asporotate™)**",
+    "1.5 mg",
+    "14%",
+    0
+   ],
+   [
+    "Selenium (as Selenomethionine)",
+    "1 mcg",
+    "2%",
+    0
+   ],
+   [
+    "Copper (from Copper Asporotate™)**",
+    "0.05 mg",
+    "6%",
+    0
+   ],
+   [
+    "Manganese (from Manganese Asporotate™)**",
+    "0.5 mg",
+    "22%",
+    0
+   ],
+   [
+    "Chromium (from Chromium Asporotate™)**",
+    "2 mcg",
+    "6%",
+    0
+   ],
+   [
+    "Potassium (from Potassium Asporotate™)**",
+    "5 mg",
+    "<1%",
+    0
+   ],
+   [
+    "PABA (Para-Aminobenzoic Acid)",
+    "25 mg",
+    "*",
+    0
+   ],
+   [
+    "Inositol",
+    "20 mg",
+    "*",
+    0
+   ],
+   [
+    "Whole Food and Herb Base",
+    "93 mg",
+    "*",
+    0
+   ],
+   [
+    "Whole Rice Concentrate (including bran, polishings and germ), Alfalfa (leaf), Watercress (leaf), Chamomille (flowering tops), Carrot Juice, Horsetail (aerial), Yellow Dock (root), Parsley (leaf), Dandelion (root)",
+    "",
+    "",
+    1
+   ]
+  ],
+  "foot": "*Daily Value not established. **Asporotate™ denotes Aspartate, Citrate, Orotate.",
+  "other": "Vegetable Cellulose Capsule, Magnesium Stearate and Silica.",
+  "notes": "Do not use if you are pregnant or nursing."
+ },
+ "76280081039": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "2 VegCaps",
+  "servings": "45",
+  "rows": [
+   [
+    "Cayenne <i>(Capsicum annuum)</i> (pepper)",
+    "320 mg",
+    "*",
+    0
+   ],
+   [
+    "Butcher's Broom <i>(Ruscus aculeatus)</i> (root)",
+    "320 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Cellulose, Annatto (seed extract), Ginger Root and Guar Gum.",
+  "notes": ""
+ },
+ "76280473124": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Vitamin A (as Retinyl Palmitate)",
+    "3,000 mcg",
+    "333%",
+    0
+   ],
+   [
+    "Vitamin C (as Ascorbic Acid from Rose Hips, Acerola Cherry)",
+    "150 mg",
+    "167%",
+    0
+   ],
+   [
+    "Vitamin D (as Cholecalciferol) (D-3)",
+    "25 mcg",
+    "125%",
+    0
+   ],
+   [
+    "Vitamin E (as d-Alpha Tocopheryl Succinate)",
+    "67 mg",
+    "447%",
+    0
+   ],
+   [
+    "Thiamine (as Thiamine Mononitrate) (B-1)",
+    "10 mg",
+    "833%",
+    0
+   ],
+   [
+    "Riboflavin (B-2)",
+    "10 mg",
+    "769%",
+    0
+   ],
+   [
+    "Niacin (as Niacinamide) (B-3)",
+    "50 mg",
+    "313%",
+    0
+   ],
+   [
+    "Vitamin B-6 (as Pyridoxine HCl)",
+    "10 mg",
+    "588%",
+    0
+   ],
+   [
+    "Folate",
+    "680 mcg DFE (400 mcg Folic Acid)",
+    "170%",
+    0
+   ],
+   [
+    "Vitamin B-12 (as Cyanocobalamin)",
+    "25 mcg",
+    "1,042%",
+    0
+   ],
+   [
+    "Biotin",
+    "10 mcg",
+    "33%",
+    0
+   ],
+   [
+    "Pantothenic Acid (as Calcium d-Pantothenate)",
+    "25 mg",
+    "500%",
+    0
+   ],
+   [
+    "Choline (from Choline Bitartrate)",
+    "7.8 mg",
+    "1%",
+    0
+   ],
+   [
+    "Calcium (from Calcium Carbonate)",
+    "10 mg",
+    "<1%",
+    0
+   ],
+   [
+    "Iron (as Ferrous Fumarate)",
+    "1.8 mg",
+    "10%",
+    0
+   ],
+   [
+    "Iodine (from Kelp)",
+    "22.5 mcg",
+    "15%",
+    0
+   ],
+   [
+    "Magnesium (from Magnesium Oxide)",
+    "5 mg",
+    "1%",
+    0
+   ],
+   [
+    "Zinc (from Zinc Citrate)",
+    "1.5 mg",
+    "14%",
+    0
+   ],
+   [
+    "Selenium (from L-Selenomethionine)",
+    "1 mcg",
+    "2%",
+    0
+   ],
+   [
+    "Copper (from Copper Bisglycinate)",
+    "50 mcg",
+    "6%",
+    0
+   ],
+   [
+    "Manganese (from Manganese Bisglycinate)",
+    "0.5 mg",
+    "22%",
+    0
+   ],
+   [
+    "Chromium (from ChromeMate®)",
+    "2 mcg",
+    "6%",
+    0
+   ],
+   [
+    "Potassium (from Potassium Citrate)",
+    "5 mg",
+    "<1%",
+    0
+   ],
+   [
+    "PABA (Para-Aminobenzoic Acid)",
+    "25 mg",
+    "*",
+    0
+   ],
+   [
+    "Inositol",
+    "20 mg",
+    "*",
+    0
+   ],
+   [
+    "Whole Food and Herb Base",
+    "46 mg",
+    "*",
+    0
+   ],
+   [
+    "Whole Rice Concentrate (including bran, polishings and germ), Alfalfa (aerial), Watercress (leaf), Chamomile (flowering tops), Carrot Juice (root), Yellow Dock (root), Parsley (aerial), Dandelion (root)",
+    "",
+    "",
+    1
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Rice Flour, Vegetable Cellulose Capsule, Magnesium Stearate, Sodium Alginate, Silica, Pea Starch, Modified Food Starch.",
+  "notes": "Not for use in children under 4. Do not use if you are pregnant or nursing. Accidental overdose of iron-containing products is a leading cause of fatal poisoning in children under six. In case of accidental overdose, call a doctor or poison control center immediately."
+ },
+ "76280081329": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "6 VegCaps",
+  "servings": "15",
+  "rows": [
+   [
+    "Calories",
+    "25",
+    "",
+    0
+   ],
+   [
+    "Total Fat",
+    "2 g",
+    "3%†",
+    0
+   ],
+   [
+    "Total Carbohydrate",
+    "<1 g",
+    "<1%†",
+    0
+   ],
+   [
+    "Vitamin C (as Ascorbic Acid)",
+    "35 mg",
+    "39%",
+    0
+   ],
+   [
+    "Calcium (from Calcium Caprylate)",
+    "162 mg",
+    "12%",
+    0
+   ],
+   [
+    "Magnesium (from Magnesium Caprylate)",
+    "98 mg",
+    "23%",
+    0
+   ],
+   [
+    "Zinc (from Zinc Caprylate)",
+    "7 mg",
+    "64%",
+    0
+   ],
+   [
+    "Caprylic Acid (from Calcium Caprylate, Magnesium Caprylate, and Zinc Caprylate)",
+    "2,180 mg",
+    "*",
+    0
+   ],
+   [
+    "Pau D'Arco <i>(Tabebuia spp.)</i> (inner bark)",
+    "420 mg",
+    "*",
+    0
+   ],
+   [
+    "Garlic <i>(Allium sativum)</i> (Contains 2880 mcg [12,000 mcg/g] Allicin Releasing Potential)",
+    "250 mg",
+    "*",
+    0
+   ],
+   [
+    "Grapefruit (seed extract)",
+    "240 mg",
+    "*",
+    0
+   ],
+   [
+    "Licorice <i>(Glycyrrhiza glabra)</i> (root)",
+    "240 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "†Percent Daily Value based on a 2,000 calorie diet. *Daily Value not established.",
+  "other": "Vegetable Cellulose Capsule, Whole Rice Concentrate, Silica, Dong Quai Root, Fennel Seed, Neem Leaf, Glycerin, Magnesium Stearate.",
+  "notes": "Do not use if pregnant or nursing."
+ },
+ "76280446869": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Vitamin C (as Ascorbic Acid)",
+    "125 mg",
+    "139%",
+    0
+   ],
+   [
+    "Quercetin Anhydrous",
+    "600 mg",
+    "*",
+    0
+   ],
+   [
+    "Bioflavonoid Concentrate",
+    "20 mg",
+    "*",
+    0
+   ],
+   [
+    "Hesperidin Concentrate",
+    "20 mg",
+    "*",
+    0
+   ],
+   [
+    "Rutin Concentrate",
+    "20 mg",
+    "*",
+    0
+   ],
+   [
+    "Bromelain",
+    "50 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Maltodextrin, Magnesium Stearate, and Silica.",
+  "notes": ""
+ },
+ "76280664560": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "3 VegCaps",
+  "servings": "30",
+  "rows": [
+   [
+    "Vitamin C (from Organic Amla) (fruit extract)",
+    "25 mg",
+    "28%",
+    0
+   ],
+   [
+    "Vitamin D-3 (Cholecalciferol)",
+    "25 mcg",
+    "125%",
+    0
+   ],
+   [
+    "Calcium (from Lithothamnion Seaweed)",
+    "500 mg",
+    "38%",
+    0
+   ],
+   [
+    "Magnesium (from Lithothamnion Seaweed)",
+    "35 mg",
+    "8%",
+    0
+   ],
+   [
+    "Marine Collagen (Type 1, 3) (from Wild-Caught Deep Sea Fish) (fish)",
+    "300 mg",
+    "*",
+    0
+   ],
+   [
+    "Vitamin K-2 (as Menaquinone-7 from Chickpea)",
+    "80 mcg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value not established.",
+  "other": "Vegetable Cellulose Capsule, Organic Rice Extract Blend and Glycerol Monostearate.",
+  "notes": ""
+ },
+ "76280463552": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "3 Capsules",
+  "servings": "30",
+  "rows": [
+   [
+    "Thiamine (as Thiamine Mononitrate) (B-1)",
+    "12 mg",
+    "1,000%",
+    0
+   ],
+   [
+    "Vitamin B-6 (as Pyridoxine HCl)",
+    "18 mg",
+    "1,059%",
+    0
+   ],
+   [
+    "Magnesium (from Magnesium Oxide)",
+    "400 mg",
+    "95%",
+    0
+   ],
+   [
+    "Malic Acid",
+    "1.2 g",
+    "*",
+    0
+   ],
+   [
+    "Griffonia <i>(Griffonia simplicifolia)</i> (bean extract) (Guaranteed 49 mg [98%] L-5-Hydroxytryptophan)",
+    "50 mg",
+    "*",
+    0
+   ],
+   [
+    "Special Herb Blend",
+    "350 mg",
+    "*",
+    0
+   ],
+   [
+    "St. John's Wort <i>(Hypericum perforatum)</i> (aerial), Chamomile <i>(Matricaria recutita)</i> (flowering tops), Hops <i>(Humulus lupulus)</i> (cone), Lavender <i>(Lavandula angustifolia)</i> (flower), Passion Flower <i>(Passiflora incarnata)</i> (flower), Valerian Root <i>(Valeriana officinalis)</i> (root)",
+    "",
+    "",
+    1
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Gelatin Capsule, Cellulose and Magnesium Stearate.",
+  "notes": "Not for use during pregnancy, while nursing or with MAO-inhibiting antidepressant prescriptions. May cause drowsiness; do not use while driving or operating heavy machinery. Due to the potential photosensitizing properties of St. John's Wort, avoid prolonged exposure to the sun."
+ },
+ "76280946123": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "24",
+  "rows": [
+   [
+    "Thiamin (Thiamine HCl)",
+    "100 mg",
+    "8333%",
+    0
+   ],
+   [
+    "Iodine (Kelp)",
+    "150 mcg",
+    "100%",
+    0
+   ],
+   [
+    "Chromax® Chromium (Chromium Picolinate)",
+    "200 mcg",
+    "571%",
+    0
+   ],
+   [
+    "Cramp Bark <i>(Viburnum opulus)</i> (bark)",
+    "100 mg",
+    "*",
+    0
+   ],
+   [
+    "Ginger <i>(Zingiber officinale)</i> (root extract)",
+    "50 mg",
+    "*",
+    0
+   ],
+   [
+    "Green Tea <i>(Camellia sinensis)</i> (leaf extract)",
+    "33 mg",
+    "*",
+    0
+   ],
+   [
+    "affron® Saffron <i>(Crocus sativus L.)</i> (stigma extract) (Guaranteed to contain 1 mg [3.5%] Lepticrosalides®)",
+    "30 mg",
+    "*",
+    0
+   ],
+   [
+    "Chasteberry <i>(Vitex agnus-castus)</i> (fruit extract) (Guaranteed to contain 100 mcg [0.5%] Agnusides)",
+    "20 mg",
+    "*",
+    0
+   ],
+   [
+    "Trace Mineral Complex",
+    "10 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Cellulose, Vegetable Capsule, Stearic Acid, Silica, Acacia (Gum Arabic), Maltodextrin, Potato Dextrin.",
+  "notes": "Do not use with hyperthyroid condition. Too much caffeine may cause nervousness, irritability, sleeplessness, and, occasionally, rapid heartbeat. Not recommended for use by children under 18 years of age. This product contains naturally occurring caffeine equivalent to approximately 1/3 a cup of coffee."
+ },
+ "76280081381": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "6 VegCaps",
+  "servings": "30",
+  "rows": [
+   [
+    "Calories",
+    "25",
+    "",
+    0
+   ],
+   [
+    "Total Fat",
+    "2 g",
+    "3%†",
+    0
+   ],
+   [
+    "Total Carbohydrate",
+    "<1 g",
+    "<1%†",
+    0
+   ],
+   [
+    "Vitamin C (as Ascorbic Acid)",
+    "35 mg",
+    "39%",
+    0
+   ],
+   [
+    "Calcium (from Calcium Caprylate)",
+    "162 mg",
+    "12%",
+    0
+   ],
+   [
+    "Magnesium (from Magnesium Caprylate)",
+    "98 mg",
+    "23%",
+    0
+   ],
+   [
+    "Zinc (from Zinc Caprylate)",
+    "7 mg",
+    "64%",
+    0
+   ],
+   [
+    "Caprylic Acid (from Calcium Caprylate, Magnesium Caprylate, and Zinc Caprylate)",
+    "2,180 mg",
+    "*",
+    0
+   ],
+   [
+    "Pau D'Arco <i>(Tabebuia spp.)</i> (inner bark)",
+    "420 mg",
+    "*",
+    0
+   ],
+   [
+    "Garlic <i>(Allium sativum)</i> (bulb) (Contains 2880 mcg [12,000 mcg/g] Allicin Releasing Potential)",
+    "240 mg",
+    "*",
+    0
+   ],
+   [
+    "Grapefruit (seed extract)",
+    "240 mg",
+    "*",
+    0
+   ],
+   [
+    "Licorice <i>(Glycyrrhiza glabra)</i> (root)",
+    "240 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "†Percent Daily Value based on a 2,000 calorie diet. *Daily Value not established.",
+  "other": "Vegetable Cellulose Capsule, Whole Rice Concentrate, Silica, Dong Quai Root, Fennel Seed, Neem Leaf, Glycerin, Magnesium Stearate.",
+  "notes": "Do not use if pregnant or nursing."
+ },
+ "76280329575": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "2 VegCaps",
+  "servings": "30",
+  "rows": [
+   [
+    "Calories",
+    "5",
+    "",
+    0
+   ],
+   [
+    "Total Carbohydrate",
+    "<1 g",
+    "<1%†",
+    0
+   ],
+   [
+    "Protein",
+    "<1 g",
+    "2%†",
+    0
+   ],
+   [
+    "Hops <i>(Humulus lupulus L.)</i> (cones CO2 extract) (Supplying 150 mg [30%] Alpha and Iso-Alpha Acids)",
+    "500 mg",
+    "*",
+    0
+   ],
+   [
+    "Turmeric <i>(Curcuma longa)</i> (root extract)",
+    "50 mg",
+    "*",
+    0
+   ],
+   [
+    "Bromelain (from pineapple stem) (Supplying 500 GDU)",
+    "200 mg",
+    "*",
+    0
+   ],
+   [
+    "White Willow <i>(Salix alba)</i> (bark)",
+    "100 mg",
+    "*",
+    0
+   ],
+   [
+    "Papain (Supplying 150,000 PU)",
+    "75 mg",
+    "*",
+    0
+   ],
+   [
+    "Ginger <i>(Zingiber officinale)</i> (root extract)",
+    "50 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "†Percent Daily Value based on a 2,000 calorie diet. *Daily Value (DV) not established.",
+  "other": "Maltodextrin, Vegetable Cellulose Capsule, Food Starch, Magnesium Stearate and Silica.",
+  "notes": "Do not use if you are pregnant or nursing, have bile duct obstruction, gallstones, stomach ulcers or hyperacidity."
+ },
+ "76280083798": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "2 VegCaps",
+  "servings": "30",
+  "rows": [
+   [
+    "L-Tyrosine",
+    "300 mg",
+    "*",
+    0
+   ],
+   [
+    "Grape <i>(Vitis vinifera)</i> (seed extract) (Supplying 99.75 mg [95%] Polyphenols, including Oligomeric Proanthocyanidins [OPCs])",
+    "105 mg",
+    "*",
+    0
+   ],
+   [
+    "Glutamic Acid HCl",
+    "100 mg",
+    "*",
+    0
+   ],
+   [
+    "GABA (Gamma Aminobutryic Acid)",
+    "100 mg",
+    "*",
+    0
+   ],
+   [
+    "Griffonia <i>(Griffonia simplicifolia)</i> (bean extract) (Supplying 50 mg [98%] L-5-Hydroxytryptophan)",
+    "51 mg",
+    "*",
+    0
+   ],
+   [
+    "Phosphatidylserine (from Lecithin) (soy)",
+    "20 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Cellulose and Magnesium Stearate.",
+  "notes": "Consult your health care practitioner especially if you are pregnant, nursing, taking any prescription drug, or have migraine headaches. Do not use with MAO inhibitor drugs. May cause drowsiness. Do not use while driving or operating heavy machinery."
+ },
+ "76280048025": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Pancreatin 4x**",
+    "175 mg",
+    "*",
+    0
+   ],
+   [
+    "Porcine Bile Powder",
+    "100 mg",
+    "*",
+    0
+   ],
+   [
+    "Papain (from Papaya)",
+    "50 mg",
+    "*",
+    0
+   ],
+   [
+    "Peppermint (aerial)",
+    "35 mg",
+    "*",
+    0
+   ],
+   [
+    "Ginger (root)",
+    "30 mg",
+    "*",
+    0
+   ],
+   [
+    "Pepsin (1:10,000)",
+    "40 mg",
+    "*",
+    0
+   ],
+   [
+    "Betaine HCl",
+    "25 mg",
+    "*",
+    0
+   ],
+   [
+    "Bromelain (from Pineapple stem) (150 GDU/g)",
+    "20 mg",
+    "*",
+    0
+   ],
+   [
+    "Aloe Vera Gel 200x",
+    "5 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established. **17,500 units protease activity; 17,500 units amylase activity; 1,400 units lipase activity.",
+  "other": "Vegetable Cellulose Capsule, Cellulose, Maltodextrin (from Non-GMO Corn), Magnesium Stearate and Silica.",
+  "notes": "Do not use if you are pregnant."
+ },
+ "76280083781": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 Chewable Tablet",
+  "servings": "",
+  "rows": [
+   [
+    "Calories",
+    "5",
+    "",
+    0
+   ],
+   [
+    "Total Carbohydrate",
+    "<1 g",
+    "<1%†",
+    0
+   ],
+   [
+    "DMAE (as Dimethylaminoethanol Bitartrate)",
+    "25 mg",
+    "*",
+    0
+   ],
+   [
+    "L-Tyrosine",
+    "25 mg",
+    "*",
+    0
+   ],
+   [
+    "Grape <i>(Vitis vinifera)</i> (seed extract) (Supplying 9.5 mg [95%] Polyphenols, including Oligomeric Proanthocyanidins [OPCs])",
+    "10 mg",
+    "*",
+    0
+   ],
+   [
+    "Phosphatidylserine (from Lecithin) (soy)",
+    "10 mg",
+    "*",
+    0
+   ],
+   [
+    "Griffonia <i>(Griffonia simplicifolia)</i> (bean extract) (Guaranteed to contain 3.9 mg [98%] L-5-Hydroxytryptophan, equivalent to 26 mg whole Griffonia Bean)",
+    "4 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "†Percent Daily Value based on a 2,000 calorie diet. *Daily Value (DV) not established.",
+  "other": "Xylitol, Organic Inulin, FOS Blend (Fructooligosaccharides), Blueberry (fruit extract), Natural Grape Flavor with other Natural Flavors (milk), Guar Gum, Citric Acid, Stearic Acid, Silica and Stevia (leaf extract).",
+  "notes": "Do not use with MAO inhibitor drugs or other prescription antidepressants. May cause drowsiness. To be used only under adult supervision."
+ },
+ "76280085211": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "2 VegCaps",
+  "servings": "30",
+  "rows": [
+   [
+    "Vitamin C (as Ascorbic Acid)",
+    "170 mg",
+    "189%",
+    0
+   ],
+   [
+    "Vitamin E (as d-Alpha Tocopheryl Succinate)",
+    "13 mg",
+    "87%",
+    0
+   ],
+   [
+    "Zinc (from Zinc Amino Acid Chelate Complex)",
+    "20 mg",
+    "182%",
+    0
+   ],
+   [
+    "Grapefruit <i>(Citrus paradisi)</i> (seed extract)",
+    "250 mg",
+    "*",
+    0
+   ],
+   [
+    "Colostrum (Australia Source)",
+    "250 mg",
+    "*",
+    0
+   ],
+   [
+    "Astragalus <i>(Astragalus membranaceus)</i> (root extract) (4:1)",
+    "200 mg",
+    "*",
+    0
+   ],
+   [
+    "Beta Glucan (1,3/1,6) (from Yeast Cell Wall)",
+    "40 mg",
+    "*",
+    0
+   ],
+   [
+    "Noni <i>(Morinda citrifolia)</i> (fruit)",
+    "25 mg",
+    "*",
+    0
+   ],
+   [
+    "Cordyceps <i>(Cordyceps sinensis)</i> (mycelial biomass extract)",
+    "10 mg",
+    "*",
+    0
+   ],
+   [
+    "Maitake <i>(Grifola frondosa)</i> (mushroom mycelium/brown rice biomass)",
+    "30 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Glycerin, Magnesium Stearate, Silica and Cellulose.",
+  "notes": ""
+ },
+ "76280905786": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "2 Enteric VegCaps",
+  "servings": "30",
+  "rows": [
+   [
+    "Total Carbohydrate",
+    "<1 g",
+    "<1%†",
+    0
+   ],
+   [
+    "Dietary Fiber",
+    "1 g",
+    "4%†",
+    1
+   ],
+   [
+    "Twenty-Four Strain Probiotic Blend (Supplying over 30 Billion Living Organisms)",
+    "1 g",
+    "*",
+    0
+   ],
+   [
+    "<i>L. plantarum, L. paracasei, B. lactis, L. lactis, B. infantis, B. breve, B. bifidum, B. longum, L. bulgaricus, L. casei, L. delbrueckii, L. rhamnosus, L. brevis, E. faecium, L. salivarius, L. gasseri, L. helveticus, L. fermentum, L. kefir, P. acidilacti, S. thermophilus, L. acidophilus, Lc. lactis, Lc. cremoris</i>, and Inulin (strain codes are printed on the label)",
+    "",
+    "",
+    1
+   ]
+  ],
+  "foot": "†Percent Daily Value based on a 2,000 calorie diet. *Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Cellulose, Organic Rice Extract Blend and Silica.",
+  "notes": "Do not take within two hours of taking antibiotics. Keep refrigerated."
+ },
+ "76280493009": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "2 Enteric VegCaps",
+  "servings": "50",
+  "rows": [
+   [
+    "Total Carbohydrate",
+    "<1 g",
+    "<1%†",
+    0
+   ],
+   [
+    "Dietary Fiber",
+    "<1 g",
+    "2%†",
+    1
+   ],
+   [
+    "12-Strain Probiotic Blend (Supplying 20 Billion CFU Living Organisms)",
+    "1 g",
+    "*",
+    0
+   ],
+   [
+    "<i>B. lactis, B. bifidum, B. infantis, B. longum, L. acidophilus, L. brevis, L. bulgaricus, L. casei, L. plantarum, L. rhamnosus, L. salivarius</i> and <i>S. thermophilus</i>",
+    "",
+    "",
+    1
+   ]
+  ],
+  "foot": "†Percent Daily Value based on a 2,000 calorie diet. *Daily Value not established.",
+  "other": "Inulin, Vegetable Cellulose Capsule, Organic Rice Extract Blend and Silica.",
+  "notes": "Do not take within two hours of taking antibiotics. Keep refrigerated."
+ },
+ "76280213799": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "2 Enteric VegCaps",
+  "servings": "30",
+  "rows": [
+   [
+    "Total Carbohydrate",
+    "1 g",
+    "<1%†",
+    0
+   ],
+   [
+    "Dietary Fiber",
+    "1 g",
+    "2%†",
+    1
+   ],
+   [
+    "Sodium",
+    "5 mg",
+    "<1%",
+    0
+   ],
+   [
+    "Prebiotic Blend: Acacia (gum), Solnul® (Resistant Potato Starch)",
+    "200 mg",
+    "*",
+    0
+   ],
+   [
+    "Ultimate Potency Probiotic Blend",
+    "119 mg",
+    "*",
+    0
+   ],
+   [
+    "<i>Ls. paracasei, B. lactis, L. paracasei, Ls. rhamnosus, L. acidophilus, L. rhamnosus, L. reuteri, L. brevis, B. breve, Ls. paracasei, Lp. plantarum, L. sakei, Lc. lactis, S. thermophilus</i> (strain codes are printed on the label)",
+    "",
+    "",
+    1
+   ],
+   [
+    "mycrobiome® Probiotic Blend",
+    "422 mg",
+    "*",
+    0
+   ],
+   [
+    "<i>S. thermophilus, Ls. rhamnosus, Ls. paracasei, B. lactis, Lp. plantarum, L. gasseri, B. bifidum, B. breve, B. infantis, B. longum, E. faecium, L. acidophilus, L. bulgaricus, Ls. casei, L. helveticus, Lm. fermentum, L. lactis, Lg. salivarius, Lc. lactis, P. acidilactici</i> (strain codes are printed on the label)",
+    "",
+    "",
+    1
+   ],
+   [
+    "Postbiotic: <i>L. rhamnosus</i> CRL1505 HI",
+    "20 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "†Percent Daily Values (DV) are based on a 2,000 calorie diet. *Daily Value (DV) not established.",
+  "other": "Cellulose, Vegetable Cellulose Capsule, Silica.",
+  "notes": "Take with a meal. Do not take within two hours of taking antibiotics. Keep refrigerated."
+ },
+ "76280251036": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 Teaspoon (2 Grams)",
+  "servings": "30",
+  "rows": [
+   [
+    "Calories",
+    "10",
+    "",
+    0
+   ],
+   [
+    "Total Carbohydrate",
+    "2 g",
+    "<1%†",
+    0
+   ],
+   [
+    "Fermented Organic Chaga Mushroom <i>(Inonotus obliquus)</i> (Mycelium/Organic Whole Oat Biomass)",
+    "250 mg",
+    "*",
+    0
+   ],
+   [
+    "Fermented Organic Maitake Mushroom <i>(Grifola frondosa)</i> (Mycelium/Organic Whole Oat Biomass)",
+    "250 mg",
+    "*",
+    0
+   ],
+   [
+    "Fermented Organic Reishi Mushroom <i>(Ganoderma lucidum)</i> (Mycelium/Organic Whole Oat Biomass)",
+    "250 mg",
+    "*",
+    0
+   ],
+   [
+    "Fermented Organic Royal Agaricus Mushroom <i>(Agaricus blazei)</i> (Mycelium/Organic Whole Oat Biomass)",
+    "250 mg",
+    "*",
+    0
+   ],
+   [
+    "Fermented Organic Shiitake Mushroom <i>(Lentinula edodes)</i> (Mycelium/Organic Whole Oat Biomass)",
+    "250 mg",
+    "*",
+    0
+   ],
+   [
+    "Fermented Organic Turkey Tail Mushroom <i>(Trametes versicolor)</i> (Mycelium/Organic Whole Oat Biomass)",
+    "250 mg",
+    "*",
+    0
+   ],
+   [
+    "Fermented Organic Cordyceps Mushroom <i>(Cordyceps militaris)</i> (Mycelium/Organic Whole Oat Biomass)",
+    "250 mg",
+    "*",
+    0
+   ],
+   [
+    "Fermented Organic Lion's Mane Mushroom <i>(Hericium erinaceus)</i> (Mycelium/Organic Whole Oat Biomass)",
+    "250 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "†Percent Daily Value (DV) based on a 2,000 calorie diet. *Daily Value (DV) not established.",
+  "other": "None.",
+  "notes": "Mix 1 teaspoon into 8 ounces of water, beverage or smoothie once daily (from the label directions)."
+ },
+ "76280462128": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 Chewable Tablet",
+  "servings": "",
+  "rows": [
+   [
+    "Total Carbohydrate",
+    "0 g",
+    "<1%†",
+    0
+   ],
+   [
+    "Total Sugars",
+    "0 g",
+    "*",
+    1
+   ],
+   [
+    "Includes 0 g Added Sugars",
+    "",
+    "<1%†",
+    1
+   ],
+   [
+    "Papain (Supplying 100,000 FCC PU)",
+    "2 mg",
+    "*",
+    0
+   ],
+   [
+    "Amylase (Supplying 250 FCC)",
+    "50 mg",
+    "*",
+    0
+   ],
+   [
+    "Protease (Supplying 50 FCC HUT)",
+    "10 mg",
+    "*",
+    0
+   ],
+   [
+    "Bromelain (Supplying 12 MCU)",
+    "7 mg",
+    "*",
+    0
+   ],
+   [
+    "Papaya (fruit)",
+    "10 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "†Percent Daily Value based on a 2,000 calorie diet. *Daily Value (DV) not established.",
+  "other": "Xylitol, Maltodextrin, Cellulose, Natural Pineapple Flavor with Other Natural Flavors, Citric Acid, Magnesium Stearate, Silica and Stevia (leaf extract).",
+  "notes": ""
+ },
+ "76280549010": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "4 VegCaps",
+  "servings": "30",
+  "rows": [
+   [
+    "Calories",
+    "10",
+    "",
+    0
+   ],
+   [
+    "Magnesium (from Magnesium Bisglycinate)",
+    "350 mg",
+    "83%",
+    0
+   ],
+   [
+    "BioPerine® Black Pepper Extract <i>(Piper nigrum)</i> (fruit)",
+    "5 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value not established.",
+  "other": "Vegetable Cellulose Capsule, Magnesium Stearate, Cellulose and Silica.",
+  "notes": ""
+ },
+ "76280082074": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 Chewable Tablet",
+  "servings": "",
+  "rows": [
+   [
+    "Total Carbohydrate",
+    "<1 g",
+    "<1%†",
+    0
+   ],
+   [
+    "Sugars",
+    "1 g",
+    "",
+    1
+   ],
+   [
+    "Dietary Fiber",
+    "1 g",
+    "2%*",
+    1
+   ],
+   [
+    "Vitamin B-6 (as Pyridoxine HCl)",
+    "6 mg",
+    "353%",
+    0
+   ],
+   [
+    "Stevia <i>(Stevia rebaudiana)</i> (leaf extract)",
+    "4 mg",
+    "*",
+    0
+   ],
+   [
+    "Ginger <i>(Zingiber officinale)</i> (root extract) (8:1)",
+    "67.5 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "†Percent Daily Value based on a 2,000 calorie diet. *Daily Value (DV) not established.",
+  "other": "Molasses, Honey, Cellulose, Stearic Acid, Acacia Gum, Silica and Magnesium Stearate.",
+  "notes": "Keep your licensed health care practitioner informed when using this product, especially if you have gallstones. Do not feed to children under 1 year of age. Bee products may cause an allergic reaction in some people."
+ },
+ "76280493016": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "2 Enteric VegCaps",
+  "servings": "25",
+  "rows": [
+   [
+    "Total Carbohydrate",
+    "<1 g",
+    "<1%†",
+    0
+   ],
+   [
+    "Dietary Fiber",
+    "<1 g",
+    "2%†",
+    1
+   ],
+   [
+    "12-Strain Probiotic Blend (Supplying 20 Billion CFU Living Organisms)",
+    "1 g",
+    "*",
+    0
+   ],
+   [
+    "<i>B. lactis, B. bifidum, B. infantis, B. longum, L. acidophilus, L. brevis, L. bulgaricus, L. casei, L. plantarum, L. rhamnosus, L. salivarius</i> and <i>S. thermophilus</i>",
+    "",
+    "",
+    1
+   ]
+  ],
+  "foot": "†Percent Daily Value based on a 2,000 calorie diet. *Daily Value not established.",
+  "other": "Inulin, Vegetable Cellulose Capsule, Organic Rice Extract Blend and Silica.",
+  "notes": "Do not take within two hours of taking antibiotics. Keep refrigerated."
+ },
+ "76280082104": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Calcium (from Calcium Phosphate)",
+    "93 mg",
+    "7%",
+    0
+   ],
+   [
+    "Phosphorus (from Calcium Phosphate)",
+    "72 mg",
+    "6%",
+    0
+   ],
+   [
+    "Propolis 2x (Equivalent to 390 mg fresh Proplis) (bee colonies)",
+    "195 mg",
+    "*",
+    0
+   ],
+   [
+    "Bee Pollen (bee colonies)",
+    "200 mg",
+    "*",
+    0
+   ],
+   [
+    "Royal Jelly 3.5x (Equivalent to 87.5 mg fresh and pure Royal Jelly) (Royal Jelly concentrate)",
+    "25 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Maltodextrin, Magnesium Stearate, Cellulose and Silica.",
+  "notes": "Not for use by children under 2 years of age. Bee products may cause an allergic reaction in some people."
+ },
+ "76280084221": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "180",
+  "rows": [
+   [
+    "Vitamin C (as Ascorbic Acid)",
+    "30 mg",
+    "33%",
+    0
+   ],
+   [
+    "Cranberry <i>(Vaccinum macrocarpon)</i> (berry extract) (as CranActin® Cranberry AF™ Extract)",
+    "400 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value not established.",
+  "other": "Vegetable Cellulose Capsule, Maltodextrin (from Non-GMO Corn), Tricalcium Phosphate, Magnesium Hydroxide, Rice Bran Extract, Cellulose, Magnesium Oxide, Vegetable Juice Concentrate and Silica.",
+  "notes": ""
+ },
+ "76280107272": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 Softgel",
+  "servings": "",
+  "rows": [
+   [
+    "Calories",
+    "10",
+    "",
+    0
+   ],
+   [
+    "Total Fat",
+    "1 g",
+    "1%†",
+    0
+   ],
+   [
+    "Pumpkin Seed Oil <i>(Cucurbita spp.)</i> (Guaranteed to contain 520 mg [52%] Linoleic Acid [Omega 6], 180 mg [18%] Oleic Acid [Omega 9] and 125 mg [12.5%] Palmitic Acid)",
+    "1,000 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "†Percent Daily Value (DV) based on a 2,000 calorie diet. *Daily Value (DV) not established.",
+  "other": "Softgel (Gelatin, Glycerin), Purified Water.",
+  "notes": ""
+ },
+ "76280149074": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 Scoop (6.9g)",
+  "servings": "25",
+  "rows": [
+   [
+    "Calories",
+    "25",
+    "",
+    0
+   ],
+   [
+    "Total Carbohydrate",
+    "2 g",
+    "<1%†",
+    0
+   ],
+   [
+    "Total Sugars",
+    "0 g",
+    "*",
+    1
+   ],
+   [
+    "Includes 0 g Added Sugars",
+    "",
+    "<1%†",
+    1
+   ],
+   [
+    "Protein",
+    "4 g",
+    "",
+    0
+   ],
+   [
+    "Vitamin C (Ascorbic Acid)",
+    "100 mg",
+    "111%",
+    0
+   ],
+   [
+    "VeCollal® (Amino Acid Blend)",
+    "5,000 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "†Percent Daily Values (DV) are based on a 2,000 calorie diet. *Daily Value (DV) not established.",
+  "other": "Natural Vanilla Flavor with Other Natural Flavors, Sea Salt, Gotu Kola <i>(Centella asiatica)</i> (extract), Steviol Glycoside, Silica, Ginseng <i>(Panax ginseng)</i> (root extract).",
+  "notes": "Consult a licensed healthcare practitioner before using this product."
+ },
+ "76280683073": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 Enteric VegCap",
+  "servings": "30",
+  "rows": [
+   [
+    "Prebiotic Blend: Acacia (gum), Solnul® (Resistant Potato Starch)",
+    "100 mg",
+    "*",
+    0
+   ],
+   [
+    "Women's Probiotic Blend",
+    "70 mg",
+    "*",
+    0
+   ],
+   [
+    "<i>L. rhamnosus</i> CA15, <i>L. plantarum</i> DR7®, <i>L. crispatus</i> SP28, <i>Ls. paracasei</i> IMC502, <i>Ls. rhamnosus</i> IMC501, <i>L. johnsonii</i> SP72, <i>L. reuteri</i> LR92, <i>L. brevis</i> SP48",
+    "",
+    "",
+    1
+   ],
+   [
+    "mycrobiome® Probiotic Blend",
+    "216 mg",
+    "*",
+    0
+   ],
+   [
+    "<i>S. thermophilus</i> SP4, <i>Ls. rhamnosus</i> Lb21, <i>Ls. paracasei</i> BGP2, <i>B. lactis</i> BLC1, <i>Lp. plantarum</i> 14D, <i>L. gasseri</i> SP33, <i>B. bifidum</i> SP9, <i>B. breve</i> BBR8, <i>B. infantis</i> SP37, <i>B. longum</i> SP54, <i>E. faecium</i> SP95, <i>L. acidophilus</i> LA1, <i>L. bulgaricus</i> LB2, <i>Ls. casei</i> BGP93, <i>Lm. fermentum</i> CS57, <i>L. helveticus</i> SP27, <i>L. lactis</i> LL82, <i>Lg. salivarius</i> SP2, <i>Lc. lactis</i> SP38, <i>P. acidilactici</i> SP29",
+    "",
+    "",
+    1
+   ],
+   [
+    "Postbiotic: <i>L. rhamnosus</i> CRL1505 HI",
+    "10 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Cellulose, Vegetable Cellulose Capsule, Silica.",
+  "notes": "Do not take within two hours of taking antibiotics. Keep refrigerated."
+ },
+ "76280265354": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 Chewable Tablet",
+  "servings": "",
+  "rows": [
+   [
+    "Total Carbohydrate",
+    "0 g",
+    "<1%†",
+    0
+   ],
+   [
+    "Total Sugars",
+    "0 g",
+    "*",
+    1
+   ],
+   [
+    "Includes 0 g Added Sugars",
+    "",
+    "<1%†",
+    1
+   ],
+   [
+    "Papain (Supplying 100,000 FCC PU)",
+    "2 mg",
+    "*",
+    0
+   ],
+   [
+    "Amylase (Supplying 250 FCC)",
+    "50 mg",
+    "*",
+    0
+   ],
+   [
+    "Protease (Supplying 50 FCC HUT)",
+    "10 mg",
+    "*",
+    0
+   ],
+   [
+    "Bromelain (Supplying 12 MCU)",
+    "7 mg",
+    "*",
+    0
+   ],
+   [
+    "Papaya (fruit)",
+    "10 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "†Percent Daily Value based on a 2,000 calorie diet. *Daily Value (DV) not established.",
+  "other": "Xylitol, Maltodextrin, Cellulose, Natural Pineapple Flavor with Other Natural Flavors, Citric Acid, Magnesium Stearate, Silica and Stevia (leaf extract).",
+  "notes": ""
+ },
+ "76280814590": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 Scoop (7.5 grams)",
+  "servings": "30",
+  "rows": [
+   [
+    "Calories",
+    "20",
+    "",
+    0
+   ],
+   [
+    "Total Carbohydrate",
+    "4 g",
+    "1%†",
+    0
+   ],
+   [
+    "Dietary Fiber",
+    "4 g",
+    "14%†",
+    1
+   ],
+   [
+    "Total Sugars",
+    "2 g",
+    "*",
+    1
+   ],
+   [
+    "Includes 2 g Added Sugars",
+    "",
+    "4%†",
+    1
+   ],
+   [
+    "D-Mannose",
+    "2,000 mg",
+    "*",
+    0
+   ],
+   [
+    "Cranberry <i>(Vaccinium macrocarpon)</i> (berry extract) (as CranActin® Cranberry AF™ Extract) standardized to PACs (Proanthocyanidins)",
+    "400 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "†Percent Daily Values (DV) are based on a 2,000 calorie diet. *Daily Value (DV) not established.",
+  "other": "Inulin, Organic Natural Lemon, Cranberry and Berry Flavors with Other Natural Flavors, Silica, Acacia Gum, Citric Acid, Malic Acid, Magnesium Hydroxide, Beet <i>(Beta vulgaris)</i> (root), Stevia <i>(Stevia rebaudiana)</i> (leaf extract), and Guar Gum.",
+  "notes": ""
+ },
+ "76280489477": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Japanese Knotweed <i>(Polygonum cuspidatum)</i> (root/rhizome extract) (Guaranteed 90 mg [40%] Total Resveratrol and 45 mg [20%] Trans-Resveratrol)",
+    "225 mg",
+    "*",
+    0
+   ],
+   [
+    "Grape <i>(Vitis vinifera)</i> (skin extract) (Guaranteed 20 mg [20%] Polyphenols)",
+    "100 mg",
+    "*",
+    0
+   ],
+   [
+    "Grape <i>(Vitis vinifera)</i> (seed extract) (Guaranteed 190 mg [95%] Polyphenols, including Oligomeric Proanthocyanidins [OPC's])",
+    "200 mg",
+    "*",
+    0
+   ],
+   [
+    "Red Wine Extract",
+    "25 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Organic Rice Extract Blend and Silica.",
+  "notes": "Do not use if you are pregnant."
+ },
+ "76280904086": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 Enteric VegCap",
+  "servings": "30",
+  "rows": [
+   [
+    "Prebiotic Blend: Acacia (gum), Solnul® (Resistant Potato Starch)",
+    "100 mg",
+    "*",
+    0
+   ],
+   [
+    "Adult 50+ Probiotic Blend",
+    "71 mg",
+    "*",
+    0
+   ],
+   [
+    "<i>Ls. paracasei</i> IMC502, <i>Ls. rhamnosus</i> IMC501, <i>L. plantarum</i> DR7®, <i>L. reuteri</i> LR92, <i>L. brevis</i> SP48, <i>L. plantarum</i> KABP®-011, <i>L. plantarum</i> KABP®-012, <i>L. plantarum</i> KABP®-013",
+    "",
+    "",
+    1
+   ],
+   [
+    "mycrobiome® Probiotic Blend",
+    "216 mg",
+    "*",
+    0
+   ],
+   [
+    "<i>S. thermophilus</i> SP4, <i>Ls. rhamnosus</i> Lb21, <i>Ls. paracasei</i> BGP2, <i>B. lactis</i> BLC1, <i>Lp. plantarum</i> 14D, <i>L. gasseri</i> SP33, <i>B. bifidum</i> SP9, <i>B. breve</i> BBR8, <i>B. infantis</i> SP37, <i>B. longum</i> SP54, <i>E. faecium</i> SP95, <i>L. acidophilus</i> LA1, <i>L. bulgaricus</i> LB2, <i>Ls. casei</i> BGP93, <i>Lm. fermentum</i> CS57, <i>L. helveticus</i> SP27, <i>L. lactis</i> LL82, <i>Lg. salivarius</i> SP2, <i>Lc. lactis</i> SP38, <i>P. acidilactici</i> SP29",
+    "",
+    "",
+    1
+   ],
+   [
+    "Postbiotic: <i>L. rhamnosus</i> CRL1505 HI",
+    "10 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Cellulose, Vegetable Cellulose Capsule, Silica.",
+  "notes": "Take with a meal. Do not take within two hours of taking antibiotics. Keep refrigerated."
+ },
+ "76280571141": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Shoden® Ashwagandha <i>(Withania somniferia)</i> (root/leaf extract) (42 mg [35%] Withanolides)",
+    "120 mg",
+    "*",
+    0
+   ],
+   [
+    "L-Theanine",
+    "200 mg",
+    "*",
+    0
+   ],
+   [
+    "Fermented Organic Shiitake Mushroom <i>(Letinus edodes)</i> (Mycelium/Oat Biomass)",
+    "100 mg",
+    "*",
+    0
+   ],
+   [
+    "GABA",
+    "100 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Cellulose, Stearic Acid, Silica.",
+  "notes": "Consult a licensed health care practitioner before using this product. Do not use if you are pregnant."
+ },
+ "76280903966": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "30",
+  "rows": [
+   [
+    "Total Carbohydrate",
+    "1 g",
+    "<1%†",
+    0
+   ],
+   [
+    "Morosil® Moro Red Orange <i>(Citrus sinensis (L.) Osbeck)</i> (fruit extract)",
+    "400 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "†Percent Daily Value (DV) based on a 2,000 calorie diet. *Daily Value (DV) not established.",
+  "other": "Maltodextrin, Cellulose, Vegetable Cellulose Capsule and Silica.",
+  "notes": "Keep your licensed health care practitioner informed when using this product, especially if taking prescription medication."
+ },
+ "76280832174": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Lutein (Marigold <i>[Tagetes spp.]</i> flower extract) (Supplying 1 mg Zeaxanthin)",
+    "24 mg",
+    "*",
+    0
+   ],
+   [
+    "Bilberry <i>(Vaccinium myrtillus)</i> (fruit extract) (Supplying 21 mg [36%] Anthocyanosides)",
+    "60 mg",
+    "*",
+    0
+   ],
+   [
+    "Lutein Eyes™ Blend",
+    "150 mg",
+    "*",
+    0
+   ],
+   [
+    "Spinach Leaf, Blueberry Fruit Powder, Rosemary Leaf Extract",
+    "",
+    "",
+    1
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Cellulose, Vegetable Cellulose Capsule, Gum Arabic, Magnesium Stearate and Silica.",
+  "notes": "Do not use if you are pregnant."
+ },
+ "76280846522": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Japanese Knotweed <i>(Polygonum cuspidatum)</i> (root/rhizome extract) (Guaranteed 250 mg [98%] Transresveratrol)",
+    "255 mg",
+    "*",
+    0
+   ],
+   [
+    "Grape <i>(Vitis vinifera)</i> (seed extract) (Guaranteed 237.5 mg [95%] Polyphenols, including Oligomeric Proanthocyanidins [OPC])",
+    "250 mg",
+    "*",
+    0
+   ],
+   [
+    "Pterostilbene",
+    "25 mg",
+    "*",
+    0
+   ],
+   [
+    "Grape <i>(Vitis vinifera)</i> (skin extract) (Guaranteed 5 mg [20%] Polyphenols)",
+    "25 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value not established.",
+  "other": "Vegetable Cellulose Capsule, Organic Rice Extract Blend and Silica.",
+  "notes": "Keep your licensed health care practitioner informed when using this product, especially if you are pregnant or nursing."
+ },
+ "76280895049": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "4 VegCaps",
+  "servings": "60",
+  "rows": [
+   [
+    "Calories",
+    "10",
+    "",
+    0
+   ],
+   [
+    "Magnesium (from Magnesium Bisglycinate)",
+    "350 mg",
+    "83%",
+    0
+   ],
+   [
+    "BioPerine® Black Pepper Extract <i>(Piper nigrum)</i> (fruit)",
+    "5 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value not established.",
+  "other": "Vegetable Cellulose Capsule, Magnesium Stearate, Cellulose and Silica.",
+  "notes": ""
+ },
+ "76280048612": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "2 VegCaps",
+  "servings": "30",
+  "rows": [
+   [
+    "L-Lysine (L-Lysine HCl)",
+    "1,000 mg",
+    "*",
+    0
+   ],
+   [
+    "Beta Glucan 1,3/1,6 (from Yeast <i>[Saccharomyces cerevisiae]</i> Cell Wall)",
+    "5 mg",
+    "*",
+    0
+   ],
+   [
+    "Olive Leaf <i>(Olea europaea)</i> (leaf)",
+    "25 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Cellulose and Organic Rice Extract Blend.",
+  "notes": "Keep your licensed health care practitioner informed when using this product, especially if you are pregnant or lactating."
+ },
+ "76280832181": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Lutein (Marigold <i>[Tagetes spp.]</i> flower extract) (Supplying 1 mg Zeaxanthin)",
+    "24 mg",
+    "*",
+    0
+   ],
+   [
+    "Bilberry <i>(Vaccinium myrtillus)</i> (fruit extract) (Supplying 21 mg [36%] Anthocyanosides)",
+    "60 mg",
+    "*",
+    0
+   ],
+   [
+    "Lutein Eyes™ Blend",
+    "150 mg",
+    "*",
+    0
+   ],
+   [
+    "Spinach Leaf, Blueberry Fruit Extract, Rosemary Leaf Extract",
+    "",
+    "",
+    1
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Cellulose, Vegetable Cellulose Capsule, Acacia, Magnesium Stearate and Silica.",
+  "notes": ""
+ },
+ "76280832150": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Vitamin C (as Ascorbyl Palmitate)",
+    "4 mg",
+    "4%",
+    0
+   ],
+   [
+    "Lutein (as Marigold <i>[Tagetes spp.]</i> Flower Extract) (Supplying 718 mcg Zeaxanthin)",
+    "18 mg",
+    "*",
+    0
+   ],
+   [
+    "Lutein Eyes™ Blend",
+    "90 mg",
+    "*",
+    0
+   ],
+   [
+    "Spinach Leaf, Blueberry Fruit Extract, Rosemary Leaf Extract and Bilberry Fruit Extract",
+    "",
+    "",
+    1
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Maltodextrin, Vegetable Cellulose Capsule and Stearic Acid.",
+  "notes": ""
+ },
+ "76280577860": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "30",
+  "rows": [
+   [
+    "Quercefit® (Quercetin Phytosome™) (Standardized to 40% Quercetin)",
+    "250 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Cellulose, Sunflower Lecithin, Vegetable Cellulose Capsule, Potato Maltodextrin, Stearic Acid, Silica, and Magnesium Stearate.",
+  "notes": ""
+ },
+ "76280610741": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Vitamin C (from Strontium Calcium Ascorbate as Reacta-C®)",
+    "500 mg",
+    "556%",
+    0
+   ],
+   [
+    "Bioflavonoid Concentrate (from Citrus)",
+    "200 mg",
+    "*",
+    0
+   ],
+   [
+    "Vitamin C Support Base",
+    "25 mg",
+    "*",
+    0
+   ],
+   [
+    "Hesperidin Concentrate, Rutin Concentrate, Acerola Cherry, DIM",
+    "",
+    "",
+    1
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Magnesium Stearate, Calcium L-Threonate and Silica.",
+  "notes": ""
+ },
+ "76280418873": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 Lozenge",
+  "servings": "",
+  "rows": [
+   [
+    "Total Carbohydrate",
+    "<1 g",
+    "<1%†",
+    0
+   ],
+   [
+    "Sugar Alcohol",
+    "<1 g",
+    "*",
+    1
+   ],
+   [
+    "Chromium (from Chromium Picolinate)",
+    "1,000 mcg",
+    "2,857%",
+    0
+   ]
+  ],
+  "foot": "†Percent Daily Value based on a 2,000 calorie diet. *Daily Value (DV) not established.",
+  "other": "Xylitol, Cellulose, Natural Flavors (Lemon and Raspberry with other Natural Flavors), Magnesium Stearate, FOS Blend (fructooligosaccharides, sprouted mung bean extract), Citric Acid, Silica and Malic Acid.",
+  "notes": ""
+ },
+ "76280048162": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Betaine HCl",
+    "250 mg",
+    "*",
+    0
+   ],
+   [
+    "Glutamic Acid HCl",
+    "100 mg",
+    "*",
+    0
+   ],
+   [
+    "Pepsin (Porcine source)",
+    "150 mg",
+    "*",
+    0
+   ],
+   [
+    "Papain",
+    "50 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Maltodextrin, Vegetable Cellulose Capsule, Cellulose, and Magnesium Stearate.",
+  "notes": "Do not take on an empty stomach. If you have high stomach acid (hyperacidity) or ulcers, consult a physician before using this product. Do not use if you are pregnant."
+ },
+ "76280685206": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 Lozenge",
+  "servings": "",
+  "rows": [
+   [
+    "Folate (as Quatrefolic® (6S)-5-Methyltetrahydrofolate Glucosamine Salt)",
+    "800 mcg DFE (470 mcg Folic Acid)",
+    "200%",
+    0
+   ],
+   [
+    "Vitamin B-12 (as Methylcobalamin)",
+    "2,000 mcg",
+    "83,333%",
+    0
+   ]
+  ],
+  "foot": "DV=Daily Value",
+  "other": "Organic Inulin, Xylitol, Natural Cherry Flavor with other Natural Flavors, Silica, Citric Acid, Malic Acid and Stevia (leaf extract).",
+  "notes": ""
+ },
+ "76280574456": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Vitamin D-3 (as Cholecalciferol) (Supplying 5,000 IU of Vitamin D)",
+    "125 mcg",
+    "625%",
+    0
+   ],
+   [
+    "Calcium (from Calcium Phosphate)",
+    "110 mg",
+    "8%",
+    0
+   ],
+   [
+    "Phosphorus (from Calcium Phosphate)",
+    "85 mg",
+    "7%",
+    0
+   ],
+   [
+    "Vitamin K-2 (as Menaquinone-7 from Chickpea)",
+    "50 mcg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Glycerol Monostearate, Magnesium Stearate, Silica, Modified Food Starch, and Cellulose.",
+  "notes": ""
+ },
+ "76280049909": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "L-Tyrosine",
+    "500 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Magnesium Stearate and Cellulose.",
+  "notes": "Do not use with prescription MAO inhibitor."
+ },
+ "76280463019": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "3 VegCaps",
+  "servings": "30",
+  "rows": [
+   [
+    "Magnesium (from Magnesium Citrate, Aquamin® Marine Magnesium (seawater source))",
+    "400 mg",
+    "95%",
+    0
+   ]
+  ],
+  "foot": "DV=Daily Value",
+  "other": "Vegetable Cellulose Capsule, Cellulose, Magnesium Stearate, Arabic Gum, Watercress Leaf, Dandelion Root, Alfalfa Leaf and Parsley Leaf.",
+  "notes": ""
+ },
+ "76280229639": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "30",
+  "rows": [
+   [
+    "Meriva® (Curcumin Phytosome™) (Standardized to 20% Curcuminoids)",
+    "500 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Cellulose, Sunflower Lecithin, Vegetable Capsule, Magnesium Stearate, Silica.",
+  "notes": ""
+ },
+ "76280385847": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Vitamin D-3 (as Cholecalciferol) (Supplying 5,000 IU of Vitamin D)",
+    "125 mcg",
+    "625%",
+    0
+   ],
+   [
+    "Calcium (from Calcium Phosphate)",
+    "110 mg",
+    "8%",
+    0
+   ],
+   [
+    "Phosphorus (from Calcium Phosphate)",
+    "85 mg",
+    "7%",
+    0
+   ],
+   [
+    "Vitamin K-2 (as Menaquinone-7 from Chickpea)",
+    "50 mcg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Glycerol Monostearate, Magnesium Stearate, Silica, Modified Food Starch, and Cellulose.",
+  "notes": ""
+ },
+ "76280459319": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Copper (from Copper Bisglycinate)",
+    "2 mg",
+    "222%",
+    0
+   ]
+  ],
+  "foot": "DV=Daily Value",
+  "other": "Whole Rice Concentrate, Vegetable Cellulose Capsule, Rice Extract Blend, Maltodextrin, Citric Acid, and Silica.",
+  "notes": "If this product is taken for an extended period of time, be aware you may need other minerals, especially zinc and iron."
+ },
+ "76280118087": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Mangosteen <i>(Garcinia mangostana)</i> (whole fruit)",
+    "475 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Magnesium Stearate, and Rice Extract Blend.",
+  "notes": ""
+ },
+ "76280051001": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "2 VegCaps",
+  "servings": "30",
+  "rows": [
+   [
+    "Adrenal (bovine)",
+    "340 mg",
+    "*",
+    0
+   ],
+   [
+    "Adrenal Caps™ Proprietary Herb Activators™",
+    "430 mg",
+    "*",
+    0
+   ],
+   [
+    "Eleuthero <i>(Eleutherococcus senticosus)</i> (root), Licorice <i>(Glycyrrhiza glabra)</i> (root), Gotu Kola <i>(Centella asiatica)</i> (aerial), Clove <i>(Syzgium aromaticum)</i> (flower)",
+    "",
+    "",
+    1
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule and ConcenTrace® AC Powder.",
+  "notes": ""
+ },
+ "76280471052": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Iodine (from Kelp)",
+    "53 mcg",
+    "35%",
+    0
+   ],
+   [
+    "Zinc (from Zinc Bisglycinate)",
+    "50 mg",
+    "455%",
+    0
+   ],
+   [
+    "Copper (from Copper Bisglycinate)",
+    "2 mg",
+    "222%",
+    0
+   ],
+   [
+    "Pumpkin <i>(Cucurbita pepo)</i> (hulled seeds)",
+    "10 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Cellulose, Vegetable Cellulose Capsule, Magnesium Stearate, and Silica.",
+  "notes": "Use of this product for extended periods of time may negatively impact copper status, and it may be advisable to supplement with additional copper."
+ },
+ "76280048988": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "L-Arginine (as L-Arginine HCl)",
+    "500 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Cellulose, Organic Rice Extract Blend and Silica.",
+  "notes": ""
+ },
+ "76280081527": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "2 VegCaps",
+  "servings": "60",
+  "rows": [
+   [
+    "Total Carbohydrate",
+    "2 g",
+    "<1%†",
+    0
+   ],
+   [
+    "Glucosamine Sulfate (as Glucosamine Sulfate KCl) (shellfish)",
+    "1,500 mg",
+    "*",
+    0
+   ],
+   [
+    "Turmeric <i>(Curcuma longa)</i> (root extract)",
+    "84 mg",
+    "*",
+    0
+   ],
+   [
+    "Boswellia <i>(Boswellia serrata)</i> (gum extract)",
+    "84 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "†Percent Daily Value based on a 2,000 calorie diet. *Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule and Magnesium Stearate.",
+  "notes": "Do not use if you are pregnant."
+ },
+ "76280574197": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Vitamin C (as Liposomal Ascorbic Acid)",
+    "500 mg",
+    "556%",
+    0
+   ],
+   [
+    "Liposomal Blend",
+    "241 mg",
+    "*",
+    0
+   ],
+   [
+    "Phosphatidylcholine (from Sunflowers), Palmitic Acid and Oleic Acid",
+    "",
+    "",
+    1
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Cellulose, Magnesium Stearate and Silica.",
+  "notes": ""
+ },
+ "76280121551": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Niacin (from Inositol Hexanicotinate) (B-3)",
+    "50 mg",
+    "313%",
+    0
+   ],
+   [
+    "Red Yeast Rice <i>(Monascus purpureus)</i> (extract)",
+    "600 mg",
+    "*",
+    0
+   ],
+   [
+    "Coenzyme Q-10",
+    "30 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Magnesium Stearate, Silica, and Rice Flour.",
+  "notes": "This product is not to be used by anyone under 20 years of age."
+ },
+ "76280048148": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Betaine HCl",
+    "650 mg",
+    "*",
+    0
+   ],
+   [
+    "Pepsin",
+    "100 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Rice Flour, Magnesium Stearate and Maltodextrin.",
+  "notes": "Do not take this product when your meal consists only of salad or fruit. If you have hyper (high) stomach acid or ulcers, consult a physician before using this product. Do not exceed twelve capsules per day."
+ },
+ "76280644753": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Forskohlii <i>(Coleus forskohlii)</i> (root extract) (Guaranteed 40 mg [10%] Forskolin)",
+    "400 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetarian Capsule, Rice Flour and Organic Rice Extract Blend.",
+  "notes": ""
+ },
+ "76280081015": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "2 VegCaps",
+  "servings": "90",
+  "rows": [
+   [
+    "Cayenne <i>(Capsicum annuum)</i> (pepper)",
+    "600 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Cellulose, Vegetable Cellulose Capsule, Annatto (seed extract), Ginger (root) and Guar Gum.",
+  "notes": ""
+ },
+ "76280862133": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Affron® Saffron <i>(Crocus sativus)</i> (stigma extract) (Guaranteed to contain 1 mg [3.5%] Lepticrosalides®)",
+    "30 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Glycine, Cellulose, Vegetable Cellulose Capsule, Silica.",
+  "notes": "Consult a licensed health care practitioner before using this product. Do not use if pregnant or nursing."
+ },
+ "76280089127": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 Capsule",
+  "servings": "",
+  "rows": [
+   [
+    "Vitamin E (as d-Alpha Tocopheryl Succinate & Acetate)",
+    "20 mg",
+    "133%",
+    0
+   ],
+   [
+    "Coenzyme Q-10",
+    "100 mg",
+    "*",
+    0
+   ],
+   [
+    "Hawthorn <i>(Crataegus laevigata)</i> (berry)",
+    "130 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Cellulose, Gelatin Capsule, Silica, Magnesium Stearate, Sunflower Lecithin, and Calcium Silicate.",
+  "notes": ""
+ },
+ "76280845815": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Rhodiola <i>(Rhodiola rosea)</i> (root extract) (Guaranteed to contain 9 mg [3%] Rosavins and 3 mg [1%] Salidrosides)",
+    "100 mg",
+    "*",
+    0
+   ],
+   [
+    "Schizandra <i>(Schizandra chinensis)</i> (fruit extract) (Guaranteed to contain 4 mg [2%] Schizandrins)",
+    "200 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Maltodextrin (from Non-GMO Corn), Vegetable Cellulose Capsule, Cellulose, Whole Rice Concentrate, Organic Rice Extract Blend and Silica.",
+  "notes": "Do not use if you are pregnant or nursing."
+ },
+ "76280374025": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "3 VegCaps",
+  "servings": "60",
+  "rows": [
+   [
+    "Magnesium (from Magnesium Citrate, Aquamin® Marine Magnesium (seawater source))",
+    "400 mg",
+    "95%",
+    0
+   ]
+  ],
+  "foot": "DV=Daily Value",
+  "other": "Vegetable Cellulose Capsule, Cellulose, Magnesium Stearate, Arabic Gum, Watercress Leaf, Dandelion Root, Alfalfa Leaf and Parsley Leaf.",
+  "notes": ""
+ },
+ "76280471021": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Zinc (from Zinc Citrate)",
+    "50 mg",
+    "455%",
+    0
+   ],
+   [
+    "Pumpkin <i>(Cucurbita pepo)</i> (seed)",
+    "50 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value not established.",
+  "other": "Cellulose, Vegetable Cellulose Capsule, Rice Flour, Magnesium Stearate and Calcium Silicate.",
+  "notes": ""
+ },
+ "76280109344": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Nattokinase (Soybean Fibrinase) (Supplying 1250 FU [Fibrinolytic Units])",
+    "100 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value not established.",
+  "other": "Rice Flour, Vegetable Cellulose Capsule, Cellulose, Magnesium Stearate, Silica and Enteric Coating.",
+  "notes": "Do not use this product if you are taking anticoagulant (blood thinning) medications or have any condition associated with bleeding. Take on an empty stomach."
+ },
+ "76280824810": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 Softgel",
+  "servings": "",
+  "rows": [
+   [
+    "Ubiquinol (CoQH2; reduced CoQ10) (as Kaneka Q+®)",
+    "100 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value not established.",
+  "other": "D-Limonene Oil, Gelatin, Glycerin, Purified Water, Caprylic Acid, Capric Acid, Alpha Lipoic Acid and Caramel Liquid.",
+  "notes": ""
+ },
+ "76280206777": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Berberine HCl (from Indian Barberry) <i>(Berberis aristata)</i> (root extract)",
+    "250 mg",
+    "*",
+    0
+   ],
+   [
+    "Oregon Grape <i>(Berberis aquifolium)</i> (root)",
+    "270 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Magnesium Stearate.",
+  "notes": "Do not use if you are pregnant."
+ },
+ "76280082524": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 Vegan Softgel",
+  "servings": "",
+  "rows": [
+   [
+    "Oregano Oil <i>(Origanum vulgare L.)</i> (aerial) Olive Oil <i>(Olea europaea)</i> (fruit) Blend",
+    "150 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Softgel (Non-GMO Tapioca Starch, Non-GMO Glycerin and Water) and Olive Oil.",
+  "notes": "Do not use if you are pregnant."
+ },
+ "76280399028": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Ashwagandha <i>(Withania somnifera)</i> (root extract) (Supplying 7 mg [1.5%] Withanolides)",
+    "470 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Cellulose, Magnesium Stearate, and Silica.",
+  "notes": "Do not use if you are pregnant. This product may potentiate the effects of barbiturates."
+ },
+ "76280461053": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Iron (from Iron Amino Acid Chelate Complex)",
+    "50 mg",
+    "278%",
+    0
+   ]
+  ],
+  "foot": "",
+  "other": "Herbal Base (Parsley, Rice Flour, Yellow Dock Root), Vegetable Cellulose Capsule and Ascorbyl Palmitate.",
+  "notes": "Keep your licensed healthcare practitioner informed when using this product, especially if pregnant or nursing. Not for use by persons under the age of 18. Accidental overdose of iron-containing products is a leading cause of fatal poisoning in children under six. In case of accidental overdose, call a doctor or poison control center immediately."
+ },
+ "76280413496": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 Softgel",
+  "servings": "",
+  "rows": [
+   [
+    "Oregano Oil <i>(Origanum vulgare)</i> (aerial extract) (Supplying 40 mg [70%] carvacrol)",
+    "57 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Extra Virgin Olive Oil, Softgel (Gelatin and Glycerin) and Purified Water.",
+  "notes": "Do not use if you are pregnant."
+ },
+ "76280124354": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Echinacea <i>(Echinacea angustifolia)</i> (root)",
+    "230 mg",
+    "*",
+    0
+   ],
+   [
+    "Echinacea <i>(Echinacea purpurea)</i> (root)",
+    "230 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Magnesium Stearate and Rice Bran Extract.",
+  "notes": ""
+ },
+ "76280435450": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 Lozenge",
+  "servings": "",
+  "rows": [
+   [
+    "Total Carbohydrate",
+    "<1 g",
+    "<1%†",
+    0
+   ],
+   [
+    "Biotin",
+    "5,000 mcg",
+    "16,667%",
+    0
+   ]
+  ],
+  "foot": "†Percent Daily Values (DV) are based on a 2,000 calorie diet.",
+  "other": "Sorbitol, Xylitol, Natural Peach Flavor with Other Natural Flavors, Stearic Acid, Silica, Orange Juice Powder, Malic Acid and Citric Acid.",
+  "notes": ""
+ },
+ "76280544336": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Tongkat Ali <i>(Eurycoma longifolia)</i> (root)",
+    "400 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value not established.",
+  "other": "Vegetable Cellulose Capsule, Cellulose, Magnesium Stearate, Rice Bran Extract, and Silica.",
+  "notes": "Do not use if you are pregnant or nursing."
+ },
+ "76280116632": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "2 VegCaps",
+  "servings": "30",
+  "rows": [
+   [
+    "Cinnamon <i>(Cinnamomum verum)</i> (bark)",
+    "1,000 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule and Cellulose.",
+  "notes": "Do not use if you are pregnant."
+ },
+ "76280352740": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 Capsule",
+  "servings": "30",
+  "rows": [
+   [
+    "<i>Akkermansia Muciniphila</i> Akk11 (Supplying 10 Billion TFU)",
+    "100 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Resistant Potato Starch, Vegetable Cellulose Capsule, Stearic Acid, and Silica.",
+  "notes": ""
+ },
+ "76280048186": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Pancreatin 4x (Porcine source) (Supplying 32,500 USP units Protease, 32,500 USP units Amylase and 2,600 USP units Lipase)",
+    "325 mg",
+    "*",
+    0
+   ],
+   [
+    "Papain",
+    "50 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Maltodextrin, and Cellulose.",
+  "notes": ""
+ },
+ "76280381702": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "2 VegCaps",
+  "servings": "50",
+  "rows": [
+   [
+    "Organic Sage <i>(Salvia officinalis)</i> (leaf)",
+    "570 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule.",
+  "notes": "Do not use if you are pregnant. Not for long-term use; do not exceed recommended dose."
+ },
+ "76280081008": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "2 VegCaps",
+  "servings": "45",
+  "rows": [
+   [
+    "Cayenne <i>(Capsicum annuum)</i> (pepper)",
+    "600 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Cellulose, Vegetable Cellulose Capsule, Annatto (seed extract), Ginger (root) and Guar Gum.",
+  "notes": ""
+ },
+ "76280124453": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Elderberry <i>(Sambucus nigra)</i> (berry)",
+    "350 mg",
+    "*",
+    0
+   ],
+   [
+    "Elderberry <i>(Sambucus nigra)</i> (flower)",
+    "100 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Silica, Oat Fiber, Gum Arabic, Sunflower Lecithin, and Sunflower Oil.",
+  "notes": ""
+ },
+ "76280124446": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Echinacea <i>(Echinacea purpurea)</i> (root)",
+    "220 mg",
+    "*",
+    0
+   ],
+   [
+    "Elderberry <i>(Sambucus nigra)</i> (berry)",
+    "220 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Rice Bran Extract, Silica and Cellulose.",
+  "notes": "Not recommended to exceed 8 weeks of continual usage without a rest period (from the label directions)."
+ },
+ "76280376951": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Rhodiola <i>(Rhodiola rosea)</i> (root extract) (Guaranteed to contain 1 mg [1%] each Rosavins and Salidrosides)",
+    "100 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Organic Agave Inulin, Chocory Root Inulin, Vegetable Cellulose Capsule, Maltodextrin, Magnesium Stearate, and Rice Bran Extract.",
+  "notes": "Do not use if you are pregnant or nursing."
+ },
+ "76280049411": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "L-Lysine (L-Lysine HCl)",
+    "500 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Organic Rice Extract Blend and Cellulose.",
+  "notes": ""
+ },
+ "76280048155": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Betaine HCl",
+    "650 mg",
+    "*",
+    0
+   ],
+   [
+    "Pepsin",
+    "100 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Rice Flour, Magnesium Stearate and Maltodextrin.",
+  "notes": "Do not take this product when your meal consists only of salad or fruit. If you have hyper (high) stomach acid or ulcers, consult a physician before using this product. Do not exceed twelve capsules per day."
+ },
+ "76280129281": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Turmeric <i>(Curcuma longa)</i> (root extract) (Guaranteed to contain 285 mg [95%] Curcumin)",
+    "300 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule and Magnesium Stearate.",
+  "notes": ""
+ },
+ "76280458954": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 Tablet",
+  "servings": "",
+  "rows": [
+   [
+    "Chromium (from Chromium Picolinate)",
+    "500 mcg",
+    "1,429%",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Cellulose, Stearic Acid, Croscarmellose Sodium and Magnesium Stearate.",
+  "notes": ""
+ },
+ "76280049213": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "L-Glutamine",
+    "500 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Whole Rice Concentrate, Vegetable Cellulose Capsule, Organic Rice Extract Blend and Silica.",
+  "notes": ""
+ },
+ "76280049718": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "L-Phenylalanine",
+    "500 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule.",
+  "notes": "Do not take if pregnant, nursing or taking MAO inhibitor anti-depressant drugs."
+ },
+ "76280049312": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "L-Glutathione (reduced)",
+    "50 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Cellulose, Vegetable Cellulose Capsule, and Organic Rice Extract Blend.",
+  "notes": ""
+ },
+ "76280049404": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "L-Lysine (L-Lysine HCl)",
+    "500 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Organic Rice Extract Blend and Cellulose.",
+  "notes": ""
+ },
+ "76280627541": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Monolaurin (Glyceryl Monolaurate [GML]) (Coconut)",
+    "500 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Magnesium Stearate and Silica.",
+  "notes": ""
+ },
+ "76280142600": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Iodine (from Potassium Iodide)",
+    "500 mcg",
+    "333%",
+    0
+   ]
+  ],
+  "foot": "DV=Daily Value",
+  "other": "Cellulose, Vegetable Cellulose Capsule, Rice Bran Extract and Silica.",
+  "notes": "Daily supplemental iodine intake should not exceed 500 mcg."
+ },
+ "76280709711": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 Rounded Scoop (5.57 Grams)",
+  "servings": "50",
+  "rows": [
+   [
+    "Calories",
+    "10",
+    "",
+    0
+   ],
+   [
+    "Magnesium (Magnesium Bisglycinate)",
+    "350 mg",
+    "83%",
+    0
+   ]
+  ],
+  "foot": "DV=Daily Value",
+  "other": "Citric Acid.",
+  "notes": ""
+ },
+ "76280446852": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Quercetin",
+    "500 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Stearic Acid, Silica, and Cellulose.",
+  "notes": ""
+ },
+ "76280106725": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "3 Drops",
+  "servings": "Approx. 430",
+  "rows": [
+   [
+    "Oregano Complete™ Blend",
+    "68 mg",
+    "*",
+    0
+   ],
+   [
+    "Extra Virgin Olive Oil <i>(Olea europaea)</i>, Mediterranean Wild Oregano <i>(Origanum vulgare)</i> (leaf oil) (Guaranteed to contain 14 mg [70%] Carvacrol)",
+    "",
+    "",
+    1
+   ]
+  ],
+  "foot": "*Daily Value not established.",
+  "other": "",
+  "notes": "Do not use if you are pregnant. Shake well before using. Mix 3 drops of oil in 1-4 oz of water or juice or apply topically as needed. Due to strength of product, heat sensation may occur."
+ },
+ "76280131253": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Korean Ginseng <i>(Panax ginseng)</i> (root)",
+    "550 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule and Organic Rice Extract Blend.",
+  "notes": ""
+ },
+ "76280049039": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "L-Carnitine (from L-Carnitine L-Tartrate)",
+    "500 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Organic Rice Extract Blend and Silica.",
+  "notes": ""
+ },
+ "76280049046": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "L-Carnitine (from L-Carnitine L-Tartrate)",
+    "500 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Organic Rice Extract Blend and Silica.",
+  "notes": ""
+ },
+ "76280045611": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "4 VegCaps",
+  "servings": "62",
+  "rows": [
+   [
+    "Calcium (from Calcium Carbonate, Calcium Hydroxide, Calcium Citrate, Calcium Amino Acid Chelate)",
+    "1,000 mg",
+    "77%",
+    0
+   ],
+   [
+    "Magnesium (from Magnesium Oxide, Magnesium Citrate, Magnesium Amino Acid Chelate)",
+    "500 mg",
+    "119%",
+    0
+   ],
+   [
+    "Zinc (from Zinc Amino Acid Chelate)",
+    "25 mg",
+    "227%",
+    0
+   ],
+   [
+    "Glutamic Acid HCl",
+    "100 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Magnesium Stearate, Whole Rice Concentrate (including the Bran, Polishings and Germ), Alfalfa leaf, Watercress, Dandelion Root and Parsley Leaf.",
+  "notes": "Do not use if you are pregnant."
+ },
+ "76280045895": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 Tablet",
+  "servings": "",
+  "rows": [
+   [
+    "Chromium (from Chromium Picolinate)",
+    "200 mcg",
+    "571%",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Cellulose, Stearic Acid, Croscarmellose Sodium and Magnesium Stearate.",
+  "notes": ""
+ },
+ "76280106794": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Milk Thistle <i>(Silybum marianum)</i> (seed extract) (Guaranteed to contain 280 mg [80%] Silymarin)",
+    "350 mg",
+    "*",
+    0
+   ],
+   [
+    "Milk Thistle <i>(Silybum marianum)</i> (seed)",
+    "110 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Organic Rice Extract Blend, Whole Rice Concentrate and Silica.",
+  "notes": ""
+ },
+ "76280458916": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 Tablet",
+  "servings": "",
+  "rows": [
+   [
+    "Chromium (from Chromium Picolinate)",
+    "200 mcg",
+    "571%",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Cellulose, Stearic Acid, Croscarmellose Sodium and Magnesium Stearate.",
+  "notes": ""
+ },
+ "76280832167": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Vitamin C (as Ascorbyl Palmitate)",
+    "4 mg",
+    "4%",
+    0
+   ],
+   [
+    "Lutein (as Marigold <i>[Tagetes spp.]</i> Flower Extract) (Supplying 718 mcg Zeaxanthin)",
+    "18 mg",
+    "*",
+    0
+   ],
+   [
+    "Lutein Eyes™ Blend",
+    "90 mg",
+    "*",
+    0
+   ],
+   [
+    "Spinach Leaf, Blueberry Fruit Extract, Rosemary Leaf Extract and Bilberry Fruit Extract",
+    "",
+    "",
+    1
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Maltodextrin, Vegetable Cellulose Capsule and Stearic Acid.",
+  "notes": ""
+ },
+ "76280633498": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "2 VegCaps",
+  "servings": "60",
+  "rows": [
+   [
+    "Calories",
+    "5",
+    "",
+    0
+   ],
+   [
+    "Total Carbohydrate",
+    "1 g",
+    "<1%†",
+    0
+   ],
+   [
+    "Total Sugars",
+    "1 g",
+    "*",
+    1
+   ],
+   [
+    "Includes 1 g Added Sugars",
+    "",
+    "2%†",
+    1
+   ],
+   [
+    "Vitamin C (as Ascorbic Acid)",
+    "30 mg",
+    "33%",
+    0
+   ],
+   [
+    "D-Mannose",
+    "1,000 mg",
+    "*",
+    0
+   ],
+   [
+    "Cranberry <i>(Vaccinium macrocarpon)</i> (berry extract) (as CranActin® Cranberry AF™ Extract) standardized to PACs (Proanthocyanidins)",
+    "400 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "†Percent Daily Values (DV) are based on a 2,000 calorie diet. *Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Silica, Magnesium Stearate, Magnesium Hydroxide, Cellulose, and Tricalcium Phosphate.",
+  "notes": ""
  }
 }
