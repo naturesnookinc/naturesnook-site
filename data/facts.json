@@ -79482,5 +79482,149 @@
   "foot": "*Daily Value (DV) not established.",
   "other": "Cellulose, Vegetable Cellulose Capsule, Gum Arabic, Magnesium Stearate, Water and Silica.",
   "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed healthcare practitioner informed when using this product. Directions (from the label): Use only as directed. Take 1 VegCap daily with a meal or glass of water. Store in a cool, dry place."
+ },
+ "76280031553": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Bitter Melon <i>(Momordica charantia)</i> (fruit extract) (Guaranteed to contain 50 mg [10%] Bitter Principles, including Charantin)",
+    "500 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Cellulose and Silica.",
+  "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed healthcare practitioner informed when using this product. Especially if you are taking a prescription medication. Do not use if you are pregnant. Directions (from the label): Use only as directed. Take 1 VegCap daily with a meal or glass of water. Store in a cool, dry place."
+ },
+ "76280031577": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Chromium (from Chromium Polynicotinate)",
+    "200 mcg",
+    "571%",
+    0
+   ],
+   [
+    "Bitter Melon <i>(Momordica charantia)</i> (fruit extract) (Guaranteed 50 mg [10%] Bitter Principles, including Charantin)",
+    "500 mg",
+    "*",
+    0
+   ],
+   [
+    "Gymnema <i>(Gymnema sylvestre)</i> (leaf extract) (Guaranteed 112.5 mg [75%] Gymnemic Acids)",
+    "150 mg",
+    "*",
+    0
+   ],
+   [
+    "Alpha Lipoic Acid",
+    "25 mg",
+    "*",
+    0
+   ],
+   [
+    "Vanadyl Sulfate",
+    "7 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Fenugreek Seeds, Vegetable Cellulose Capsule, Stearic Acid and Silica.",
+  "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed healthcare practitioner informed when using this product. Do not use if you are pregnant. Directions (from the label): Use only as directed. Take 1 VegCap two times daily with a meal or glass of water. Store in a cool, dry place."
+ },
+ "76280031706": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Black Cohosh <i>(Cimicifuga racemosa)</i> (root and root extract) (Guaranteed to contain 1 mg [0.2%] Triterpene Glycosides calculated as 27-deoxyactein)",
+    "545 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Maltodextrin and Magnesium Stearate.",
+  "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed healthcare practitioner informed when using this product. Do not use if you are pregnant or nursing. Directions (from the label): Use only as directed. Take 1 VegCap daily with a meal or glass of water. Store in a cool, dry place. California Proposition 65 warning is printed on the label."
+ },
+ "76280031737": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Black Cohosh <i>(Cimicifuga racemosa)</i> (root extract) (Guaranteed 2 mg [2.5%] Triterpene Glycosides)",
+    "80 mg",
+    "*",
+    0
+   ],
+   [
+    "Black Cohosh <i>(Cimicifuga racemosa)</i> (root) (Containing 27-Deoxyactein)",
+    "100 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Cellulose, Vegetable Cellulose Capsule, Organic Rice Extract Blend and Silica.",
+  "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed healthcare practitioner informed when using this product. Do not use if you are pregnant or nursing. Directions (from the label): Use only as directed. Take 1 VegCap daily with a meal or glass of water. Store in a cool, dry place."
+ },
+ "76280032055": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Cat's Claw <i>(Uncaria tomentosa)</i> (bark extract) (Guaranteed 8 mg [4%] Total Oxindole Alkaloids)",
+    "200 mg",
+    "*",
+    0
+   ],
+   [
+    "Cat's Claw <i>(Uncaria tomentosa)</i> (bark)",
+    "200 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Whole Rice Concentrate, Organic Rice Extract Blend and Silica.",
+  "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed healthcare practitioner informed when using this product. Do not use if you are pregnant or attempting to become pregnant. Directions (from the label): Use only as directed. Take 1 VegCap daily with a meal or glass of water. Store in a cool, dry place."
+ },
+ "76280033625": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "2 VegCaps",
+  "servings": "30",
+  "rows": [
+   [
+    "Cordyceps <i>(Cordyceps sinensis)</i> (mycelial biomass) (Guaranteed 100 mg [10%] Cordycepic Acid)",
+    "1,000 mg",
+    "*",
+    0
+   ],
+   [
+    "Cordyceps <i>(Cordyceps sinensis)</i> (mycelial biomass extract)",
+    "5 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Cellulose, Magnesium Stearate and Silica.",
+  "notes": "Warning (from the label): Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed healthcare practitioner informed when using this product. Directions (from the label): Use only as directed. Take 2 VegCaps daily with a meal or glass of water. Store in a cool, dry place."
  }
 }
