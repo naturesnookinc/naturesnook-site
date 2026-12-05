@@ -31,6 +31,8 @@ Dec 4 2026 (night): typed facts tables from Tylan's label photos for 16 Solaray 
 
 Dec 4 night batch 3: 15 more tables (Senna, Siliverin, Pantothenic 250, Peak ATP, Selenium YF 200, Total Cleanse Colon, SleepMag, Shilajit, Spectro w/ iron 360 + iron-free 360 & 250 (by servings), Spectro Energy (matched by lutein/greens panel; Vitamin E printed '130 mcg'), Super Bio C 100/250/360 (by servings; 100 assumed same panel)). Spectro Woman, Spectro Man, Total Cleanse Lymph (matched by red clover/cleavers panel) and Uric Acid (tart cherry/celery panel) added in batch 4 (19 tables: also St John's Wort, Super Bio D3, Turkey Tail, Triphala, Total Cleanse Kidneys & Liver, Thyroid Blend SP-26, Thyroid Caps, Tart Cherry, Super Digestaway 60 & 90, Triple Elderberry, C & Bioflavonoids 100 & 250, C chewables 500).
 
+Batch 5: 21 tables (B-Complex 100 x3 sizes, B-Complex 50 x3, B-Complex 75, B-Complex chewables, B-1, B-2, B-6 TR 50 & 100, B-12 2000 lozenge, Turmeric 600 30 & 60, Turmeric w/ Bromelain & Boswellia, Uva Ursi, Valerian). Sizes share one panel. B-Complex 75 lists choline 29 mg with '*' as printed.
+
 ## Prices still needed for products without a table/picture
 Solaray Yellow Dock 500 mg (76280017007), Avena Sativa 350 mg (76280014181), Red Root 420 mg (76280015003), Sarsaparilla 450 mg (76280015409), Garlic 500 mg 100 ct, American Ginseng, Eleuthero, Glucomannan, Green Tea, Mushroom Immune Complex, Muira Puama, Chlorella, Damiana, Echinacea Purpurea, Fennel, Fenugreek & Thyme, Catuaba, Flaxseed Oil, DHA, Black Currant Seed Oil, Borage, Evening Primrose, CranActin, Crandophilus, Peppermint Oil w/ Rosemary & Thyme, Beta Glucan x2, Hormone Blend SP-1
 
