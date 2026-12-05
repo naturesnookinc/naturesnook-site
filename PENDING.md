@@ -27,6 +27,8 @@ Size/strength corrected from the manufacturer label for the same UPC (tell Tylan
 
 Dec 4 2026 (evening): added pictures + tables for Country Life Acid Rescue mint 60 (15794053910) and On-the-Go berry 14 (15794054054), and front pictures + label details for Starwest Activated Charcoal Powder 4 oz (767963110503) and 1 lb (767963026620). Country Life Acid Rescue berry 60 (15794053927) still has no picture. Also added Sunwarrior Active Creatine Raspberry and Lemonade 350 g (pictures + tables); the unflavored 300 g (814784029818) still has none.
 
+Dec 4 2026 (night): typed facts tables from Tylan's label photos for 16 Solaray products still waiting on front pictures (Buffered C chewables 485, Buffered C powder, Buffered C w/ Bioflavonoid 100 & 250, Buffered C w/ Rose Hips 100, Cal-Mag Citrate w/ D-2 180 and w/ D 180, Children's Chewables 60 & 120, B-Stress AM, Mega B-Stress, Echinacea 460 100 ct, CircuLegs 60 & 120, DHEA 50, Hawthorn). Bioflavonoid 100 vs 250 matched by bottle size. Held: a green-label Once Daily High Energy multi (7,500 mcg vitamin A, 70 mg whole food base) - unsure if it's 76280047318 or the Timed Release 76280109016; ask.
+
 ## Prices still needed for products without a table/picture
 Solaray Yellow Dock 500 mg (76280017007), Avena Sativa 350 mg (76280014181), Red Root 420 mg (76280015003), Sarsaparilla 450 mg (76280015409), Garlic 500 mg 100 ct, American Ginseng, Eleuthero, Glucomannan, Green Tea, Mushroom Immune Complex, Muira Puama, Chlorella, Damiana, Echinacea Purpurea, Fennel, Fenugreek & Thyme, Catuaba, Flaxseed Oil, DHA, Black Currant Seed Oil, Borage, Evening Primrose, CranActin, Crandophilus, Peppermint Oil w/ Rosemary & Thyme, Beta Glucan x2, Hormone Blend SP-1
 
