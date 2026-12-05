@@ -33,6 +33,8 @@ Dec 4 night batch 3: 15 more tables (Senna, Siliverin, Pantothenic 250, Peak ATP
 
 Batch 5: 18 tables (B-Complex 100 x3 sizes, B-Complex 50 x3, B-Complex 75, B-Complex chewables, B-1, B-2, B-6 TR 50 & 100, B-12 2000 lozenge, Turmeric 600 30 & 60, Turmeric w/ Bromelain & Boswellia, Uva Ursi, Valerian). Sizes share one panel. B-Complex 75 lists choline 29 mg with '*' as printed.
 
+Batch 6 (fronts from Tylan): 19 front pictures + Electrolyte Recovery Watermelon facts. Empty Capsules gelatin 0 and 00 bags matched 500 vs 1000 by bag shape (no count printed) - confirm. Echinacea 180 front sent, but 180 already had a picture; the 100 ct (76280012439) still needs one.
+
 ## Prices still needed for products without a table/picture
 Solaray Yellow Dock 500 mg (76280017007), Avena Sativa 350 mg (76280014181), Red Root 420 mg (76280015003), Sarsaparilla 450 mg (76280015409), Garlic 500 mg 100 ct, American Ginseng, Eleuthero, Glucomannan, Green Tea, Mushroom Immune Complex, Muira Puama, Chlorella, Damiana, Echinacea Purpurea, Fennel, Fenugreek & Thyme, Catuaba, Flaxseed Oil, DHA, Black Currant Seed Oil, Borage, Evening Primrose, CranActin, Crandophilus, Peppermint Oil w/ Rosemary & Thyme, Beta Glucan x2, Hormone Blend SP-1
 

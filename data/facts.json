@@ -92789,5 +92789,76 @@
   "foot": "*Daily Value (DV) not established.",
   "other": "Vegetable Cellulose Capsule and Organic Rice Extract Blend (some bottles: Vegetable Cellulose Capsule and Magnesium Stearate).",
   "notes": ""
+ },
+ "76280545753": {
+  "title": "Supplement Facts",
+  "by": "Solaray, Salt Lake City, UT",
+  "serving": "1 Scoop (7.56 Grams)",
+  "servings": "30",
+  "rows": [
+   [
+    "Calories",
+    "15",
+    "",
+    0
+   ],
+   [
+    "Total Carbohydrate",
+    "<1 g",
+    "<1%†",
+    0
+   ],
+   [
+    "Dietary Fiber",
+    "<1 g",
+    "2%†",
+    1
+   ],
+   [
+    "Total Sugars",
+    "0 g",
+    "†",
+    1
+   ],
+   [
+    "Vitamin B12 (Methylcobalamin)",
+    "2.4 mcg",
+    "100%",
+    0
+   ],
+   [
+    "Magnesium (Magnesium Glycinate)",
+    "60 mg",
+    "14%",
+    0
+   ],
+   [
+    "Chloride (Sodium Chloride, Potassium Chloride)",
+    "700 mg",
+    "15%",
+    0
+   ],
+   [
+    "Sodium (Sodium Chloride, Sodium Citrate)",
+    "350 mg",
+    "15%",
+    0
+   ],
+   [
+    "Potassium (Potassium Chloride, Potassium Citrate)",
+    "700 mg",
+    "15%",
+    0
+   ],
+   [
+    "Tart Cherry <i>(Prunus cerasus)</i> (skin)",
+    "500 mg",
+    "**",
+    0
+   ]
+  ],
+  "foot": "†Percent Daily Values (DV) are based on a 2,000 calorie diet. **Daily Value (DV) not established.",
+  "other": "Citric Acid, Glycine, Natural Watermelon Flavor with Other Natural Flavors, Silica, and Stevia (leaf extract).",
+  "notes": "Directions: Mix 1 scoop into 8 ounces of water or beverage of your choice once daily."
  }
 }
