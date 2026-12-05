@@ -88494,5 +88494,776 @@
   "foot": "% Daily Value shown as: adults and children 4 or more years of age / children 1 through 3 years of age. †Percent Daily Value (DV) based on a 2,000 calorie diet. *Daily Value (DV) not established.",
   "other": "Sorbitol, Fructose, Natural Cherry Flavor with Other Natural Flavors, Hydrogenated Soybean Oil, Magnesium Stearate, Silica, Glucono Delta Lactone, Mono- and Diglycerides, Stearic Acid, Rose Hips, and Acerola Cherry.",
   "notes": "Directions: Take 2 chewables daily. WARNING: Accidental overdose of iron-containing products is a leading cause of fatal poisoning in children under six. In case of accidental overdose, call a doctor or poison control center immediately. California residents: WARNING: Reproductive Harm – www.P65Warnings.ca.gov."
+ },
+ "76280023800": {
+  "title": "Supplement Facts",
+  "by": "Solaray, Salt Lake City, UT",
+  "serving": "2 VegCaps",
+  "servings": "50",
+  "rows": [
+   [
+    "Proprietary Blend",
+    "1,000 mg",
+    "*",
+    0
+   ],
+   [
+    "Saw Palmetto <i>(Serenoa repens)</i> (berry), Horsetail <i>(Equisetum arvense)</i> (aerial), Watercress <i>(Nasturtium officinale)</i> (aerial), Juniper <i>(Juniperus communis)</i> (berry), White Willow <i>(Salix alba)</i> (bark), Rosemary <i>(Rosmarinus officinalis)</i> (leaf), Burdock <i>(Arctium lappa)</i> (root), Mullein <i>(Verbascum thapsus)</i> (leaf)",
+    "",
+    "",
+    1
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule and Trace Mineral Complex.",
+  "notes": "Not for children under 4 years of age. Do not use if you are pregnant. Do not use for more than four to six weeks in succession."
+ },
+ "76280975123": {
+  "title": "Supplement Facts",
+  "by": "Solaray, Salt Lake City, UT",
+  "serving": "1 Chewable Tablet",
+  "servings": "",
+  "rows": [
+   [
+    "Calories",
+    "5",
+    "",
+    0
+   ],
+   [
+    "Total Carbohydrate",
+    "<1 g",
+    "<1%†",
+    0
+   ],
+   [
+    "Vitamin B-6 (as Pyridoxine HCl)",
+    "20 mg",
+    "1,176%",
+    0
+   ],
+   [
+    "L-Theanine",
+    "200 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "†Percent Daily Value based on a 2,000 calorie diet. *Daily Value (DV) not established.",
+  "other": "Sorbitol, Xylitol, Natural Lemon Lime Flavor and other Natural Flavors (milk, soy), Maltodextrin, Stearic Acid, Citric Acid, Magnesium Stearate, Stevia (leaf extract), Malic Acid and Silica.",
+  "notes": "Contains allergen: Milk, Soy."
+ },
+ "76280553307": {
+  "title": "Supplement Facts",
+  "by": "Solaray, Salt Lake City, UT",
+  "serving": "2 VegCaps",
+  "servings": "30",
+  "rows": [
+   [
+    "NAD+ (from Liposomal NAD+)",
+    "500 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Cellulose, Vegetable Cellulose Capsule, Sunflower Lecithin, Acacia Gum, Stearic Acid, and Silica.",
+  "notes": ""
+ },
+ "76280728507": {
+  "title": "Supplement Facts",
+  "by": "Solaray, Salt Lake City, UT",
+  "serving": "2 VegCaps",
+  "servings": "30",
+  "rows": [
+   [
+    "Calories",
+    "10",
+    "",
+    0
+   ],
+   [
+    "Total Fat",
+    "0.5 g",
+    "<1%†",
+    0
+   ],
+   [
+    "Total Carbohydrate",
+    "<1 g",
+    "<1%†",
+    0
+   ],
+   [
+    "Dietary Fiber",
+    "<1 g",
+    "3%†",
+    1
+   ],
+   [
+    "L-Glutathione (from Liposomal Glutathione)",
+    "500 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "†Percent Daily Values (DV) are based on a 2,000 calorie diet. *Daily Value (DV) not established.",
+  "other": "Cellulose, Vegetable Cellulose Capsule, Sunflower Phospholipids, Stearic Acid, and Silica.",
+  "notes": ""
+ },
+ "76280774474": {
+  "title": "Supplement Facts",
+  "by": "Solaray, Salt Lake City, UT",
+  "serving": "1 VegCap",
+  "servings": "30",
+  "rows": [
+   [
+    "Lycopene (from Tomato (fruit extract))",
+    "20 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Cellulose, Vegetable Cellulose Capsule, Sodium Alginate, Acacia Gum, Pea Starch, and Silica.",
+  "notes": "Do not use if you are pregnant or nursing."
+ },
+ "76280047318": {
+  "title": "Supplement Facts",
+  "by": "",
+  "serving": "1 VegCap",
+  "servings": "120",
+  "rows": [
+   [
+    "Vitamin A (as Retinyl Palmitate)",
+    "3,000 mcg",
+    "333%",
+    0
+   ],
+   [
+    "Vitamin C (as Ascorbic Acid from Rose Hips, Acerola Cherry)",
+    "150 mg",
+    "167%",
+    0
+   ],
+   [
+    "Vitamin D (as Cholecalciferol) (D-3)",
+    "25 mcg",
+    "125%",
+    0
+   ],
+   [
+    "Vitamin E (as d-Alpha Tocopheryl Succinate)",
+    "67 mg",
+    "447%",
+    0
+   ],
+   [
+    "Thiamine (as Thiamine Mononitrate) (B-1)",
+    "10 mg",
+    "833%",
+    0
+   ],
+   [
+    "Riboflavin (B-2)",
+    "10 mg",
+    "769%",
+    0
+   ],
+   [
+    "Niacin (as Niacinamide) (B-3)",
+    "50 mg",
+    "313%",
+    0
+   ],
+   [
+    "Vitamin B-6 (as Pyridoxine HCl)",
+    "10 mg",
+    "588%",
+    0
+   ],
+   [
+    "Folate",
+    "680 mcg DFE (400 mcg Folic Acid)",
+    "170%",
+    0
+   ],
+   [
+    "Vitamin B-12 (as Cyanocobalamin)",
+    "25 mcg",
+    "1,042%",
+    0
+   ],
+   [
+    "Biotin",
+    "10 mcg",
+    "33%",
+    0
+   ],
+   [
+    "Pantothenic Acid (as Calcium d-Pantothenate)",
+    "25 mg",
+    "500%",
+    0
+   ],
+   [
+    "Choline (from Choline Bitartrate)",
+    "7.8 mg",
+    "1%",
+    0
+   ],
+   [
+    "Calcium (from Calcium Carbonate)",
+    "10 mg",
+    "<1%",
+    0
+   ],
+   [
+    "Iron (from Ferrous Fumarate)",
+    "1.8 mg",
+    "10%",
+    0
+   ],
+   [
+    "Iodine (from Kelp)",
+    "22.5 mcg",
+    "15%",
+    0
+   ],
+   [
+    "Magnesium (from Magnesium Oxide)",
+    "5 mg",
+    "1%",
+    0
+   ],
+   [
+    "Zinc (from Zinc Citrate)",
+    "1.5 mg",
+    "14%",
+    0
+   ],
+   [
+    "Selenium (from L-Selenomethionine)",
+    "1 mcg",
+    "2%",
+    0
+   ],
+   [
+    "Copper (from Copper Bisglycinate)",
+    "0.05 mg",
+    "6%",
+    0
+   ],
+   [
+    "Manganese (from Manganese Bisglycinate)",
+    "0.5 mg",
+    "22%",
+    0
+   ],
+   [
+    "Chromium (from ChromeMate®)",
+    "2 mcg",
+    "6%",
+    0
+   ],
+   [
+    "Potassium (from Potassium Citrate)",
+    "5 mg",
+    "<1%",
+    0
+   ],
+   [
+    "PABA (Para-Aminobenzoic Acid)",
+    "25 mg",
+    "*",
+    0
+   ],
+   [
+    "Inositol",
+    "20 mg",
+    "*",
+    0
+   ],
+   [
+    "Whole Food and Herb Base",
+    "46 mg",
+    "*",
+    0
+   ],
+   [
+    "Whole Rice Concentrate (including bran, polishings and germ), Alfalfa (aerial), Watercress (leaf), Chamomile (flowering tops), Carrot Juice (root), Yellow Dock (root), Parsley (aerial), Dandelion (root)",
+    "",
+    "",
+    1
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Rice Flour, Vegetable Cellulose Capsule, Magnesium Stearate, Sodium Alginate, Silica, Pea Starch, Modified Food Starch.",
+  "notes": "Not for use in children under 4. Do not use if you are pregnant or nursing. Accidental overdose of iron-containing products is a leading cause of fatal poisoning in children under six. In case of accidental overdose, call a doctor or poison control center immediately."
+ },
+ "76280109016": {
+  "title": "Supplement Facts",
+  "by": "Solaray, Salt Lake City, UT",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Vitamin A (as Beta Carotene, Retinyl Palmitate)",
+    "7,500 mcg",
+    "833%",
+    0
+   ],
+   [
+    "Vitamin C (as Ascorbic Acid, from Rose Hips, Acerola Cherry)",
+    "150 mg",
+    "167%",
+    0
+   ],
+   [
+    "Vitamin D (as Cholecalciferol) (D-3)",
+    "10 mcg",
+    "50%",
+    0
+   ],
+   [
+    "Vitamin E (as d-Alpha Tocopheryl Succinate)",
+    "67 mg",
+    "447%",
+    0
+   ],
+   [
+    "Thiamine (as Thiamine Mononitrate) (B-1)",
+    "10 mg",
+    "833%",
+    0
+   ],
+   [
+    "Riboflavin (B-2)",
+    "10 mg",
+    "769%",
+    0
+   ],
+   [
+    "Niacin (as Niacinamide) (B-3)",
+    "50 mg",
+    "313%",
+    0
+   ],
+   [
+    "Vitamin B-6 (as Pyridoxine HCl)",
+    "10 mg",
+    "588%",
+    0
+   ],
+   [
+    "Folic Acid",
+    "680 mcg DFE (400 mcg Folic Acid)",
+    "170%",
+    0
+   ],
+   [
+    "Vitamin B-12 (as Cyanocobalamin)",
+    "25 mcg",
+    "1,042%",
+    0
+   ],
+   [
+    "Biotin",
+    "10 mcg",
+    "33%",
+    0
+   ],
+   [
+    "Pantothenic Acid (as Calcium d-Pantothenate)",
+    "25 mg",
+    "500%",
+    0
+   ],
+   [
+    "Choline (from Choline Bitartrate)",
+    "7.8 mg",
+    "1%",
+    0
+   ],
+   [
+    "Calcium (from Calcium Asporotate™**, Calcium Carbonate)",
+    "10 mg",
+    "<1%",
+    0
+   ],
+   [
+    "Iron (from Ferrous Fumarate)",
+    "1.8 mg",
+    "10%",
+    0
+   ],
+   [
+    "Iodine (from Kelp)",
+    "22.5 mcg",
+    "15%",
+    0
+   ],
+   [
+    "Magnesium (from Magnesium Asporotate™**, Magnesium Oxide)",
+    "5 mg",
+    "1%",
+    0
+   ],
+   [
+    "Zinc (from Zinc Asporotate™**)",
+    "1.5 mg",
+    "14%",
+    0
+   ],
+   [
+    "Selenium (as Selenomethionine)",
+    "1 mcg",
+    "2%",
+    0
+   ],
+   [
+    "Copper (from Copper Asporotate™**)",
+    "0.05 mg",
+    "6%",
+    0
+   ],
+   [
+    "Manganese (from Manganese Asporotate™**)",
+    "0.5 mg",
+    "22%",
+    0
+   ],
+   [
+    "Chromium (from Chromium Asporotate™**)",
+    "2 mcg",
+    "6%",
+    0
+   ],
+   [
+    "Potassium (from Potassium Asporotate™**)",
+    "5 mg",
+    "<1%",
+    0
+   ],
+   [
+    "PABA (Para-Aminobenzoic Acid)",
+    "25 mg",
+    "*",
+    0
+   ],
+   [
+    "Inositol",
+    "20 mg",
+    "*",
+    0
+   ],
+   [
+    "Whole Food and Herb Base",
+    "70 mg",
+    "*",
+    0
+   ],
+   [
+    "Rice Flour, Whole Rice Concentrate (including Bran, polishings and germ), Alfalfa (leaf), Watercress (leaf), Chamomile (flowering tops), Carrot Juice, Horsetail (aerial), Yellow Dock (root), Parsley (leaf), Dandelion (root)",
+    "",
+    "",
+    1
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established. **Asporotate™ denotes Aspartate, Citrate, Orotate.",
+  "other": "Vegetable Cellulose Capsule, Sodium Alginate, Pea Starch, Modified Food Starch, Magnesium Stearate, Silica, Acacia Gum, Stearic Acid.",
+  "notes": "Do not use if you are pregnant or nursing. Accidental overdose of iron-containing products is a leading cause of fatal poisoning in children under six. In case of accidental overdose, call a doctor or poison control center immediately."
+ },
+ "76280398571": {
+  "title": "Supplement Facts",
+  "by": "Solaray, Salt Lake City, UT",
+  "serving": "1 VegCap",
+  "servings": "60",
+  "rows": [
+   [
+    "β-Nicotinamide Mononucleotide (NMN)",
+    "500 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Cellulose, Stearic Acid, and Silica.",
+  "notes": ""
+ },
+ "76280572322": {
+  "title": "Supplement Facts",
+  "by": "Solaray, Salt Lake City, UT",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "NAC (N-Acetyl-L-Cysteine)",
+    "600 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Cellulose, Vegetable Cellulose Capsule, Organic Rice Extract Blend, Stearic Acid, Magnesium Stearate and Silica.",
+  "notes": ""
+ },
+ "76280013801": {
+  "title": "Supplement Facts",
+  "by": "Solaray, Salt Lake City, UT",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Marshmallow <i>(Althaea officinalis)</i> (root)",
+    "480 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value not established.",
+  "other": "Vegetable Cellulose Capsule.",
+  "notes": ""
+ },
+ "76280302288": {
+  "title": "Supplement Facts",
+  "by": "Solaray, Salt Lake City, UT",
+  "serving": "4 VegCaps",
+  "servings": "30",
+  "rows": [
+   [
+    "Calories",
+    "10",
+    "",
+    0
+   ],
+   [
+    "Total Carbohydrate",
+    "3 g",
+    "<1%†",
+    0
+   ],
+   [
+    "Myo-Inositol",
+    "2,000 mg",
+    "*",
+    0
+   ],
+   [
+    "D-Chiro Inositol",
+    "50 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "†Percent Daily Values (DV) are based on a 2,000 calorie diet. *Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Cellulose, and Silica.",
+  "notes": ""
+ },
+ "76280037814": {
+  "title": "Supplement Facts",
+  "by": "Solaray, Salt Lake City, UT",
+  "serving": "1 Softgel",
+  "servings": "",
+  "rows": [
+   [
+    "Saw Palmetto Extract <i>(Serenoa repens)</i> (berry oil) (Guaranteed to contain 136 mg [85%] Fatty Acids and Plant Sterols)",
+    "160 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value not established.",
+  "other": "Softgel (Gelatin and Glycerin) and Virgin Olive Oil.",
+  "notes": ""
+ },
+ "76280127195": {
+  "title": "Supplement Facts",
+  "by": "Solaray, Salt Lake City, UT",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Serrapeptase (Supplying 2,000 units/mg or 20,000 units per serving)",
+    "10 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value not established.",
+  "other": "Rice Flour, Vegetable Cellulose Capsule, Cellulose, Maltodextrin, Magnesium Stearate, Silica and Enteric Coating.",
+  "notes": "Directions: Take 1 VegCap on an empty stomach."
+ },
+ "76280046601": {
+  "title": "Supplement Facts",
+  "by": "Solaray, Salt Lake City, UT",
+  "serving": "1 Capsule",
+  "servings": "",
+  "rows": [
+   [
+    "Potassium (from Potassium Asporotate™ [Potassium Aspartate, Potassium Citrate, Potassium Orotate])",
+    "99 mg",
+    "2%",
+    0
+   ]
+  ],
+  "foot": "",
+  "other": "Gelatin Capsule, Herb Base (Parsley, Chamomile, Watercress) and Magnesium Stearate.",
+  "notes": ""
+ },
+ "76280046618": {
+  "title": "Supplement Facts",
+  "by": "Solaray, Salt Lake City, UT",
+  "serving": "1 Capsule",
+  "servings": "",
+  "rows": [
+   [
+    "Potassium (from Potassium Asporotate™ [Potassium Aspartate, Potassium Citrate, Potassium Orotate])",
+    "99 mg",
+    "2%",
+    0
+   ]
+  ],
+  "foot": "",
+  "other": "Gelatin Capsule, Herb Base (Parsley, Chamomile, Watercress) and Magnesium Stearate.",
+  "notes": ""
+ },
+ "76280059038": {
+  "title": "Supplement Facts",
+  "by": "Solaray, Salt Lake City, UT",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Cat's Claw <i>(Uncaria tomentosa)</i> (bark)",
+    "350 mg",
+    "*",
+    0
+   ],
+   [
+    "Horse Chestnut <i>(Aesculus hippocastanum)</i> (seed extract) (Supplying 25.2 mg [18%] Aescin)",
+    "140 mg",
+    "*",
+    0
+   ],
+   [
+    "Ginkgo <i>(Ginkgo biloba)</i> (leaf extract) (Supplying 14.4 mg [24%] Ginkgo Flavoglycosides and 3.6 mg [6%] Terpene Lactones)",
+    "60 mg",
+    "*",
+    0
+   ],
+   [
+    "DopaBean™ <i>(Mucuna pruriens)</i> (bean extract) (Supplying 4 mg [20%] Catecholamines and 2 mg [10%] L-Dopa)",
+    "20 mg",
+    "*",
+    0
+   ],
+   [
+    "Phosphatidylserine Concentrate (lecithin) (soy) (Supplying 7 mg [70%] Phosphatidylserine)",
+    "10 mg",
+    "*",
+    0
+   ],
+   [
+    "Huperzine A (from Chinese Moss <i>(Huperzia serrata)</i> (extract))",
+    "10 mcg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "*Daily Value (DV) not established.",
+  "other": "Vegetable Cellulose Capsule, Maltodextrin, Cellulose, Magnesium Stearate and Silica.",
+  "notes": "Contains: Soy. Do not use if you are pregnant or nursing, or attempting to become pregnant. Contraindicated in hypertension."
+ },
+ "76280021707": {
+  "title": "Supplement Facts",
+  "by": "Solaray, Salt Lake City, UT",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Proprietary Blend",
+    "400 mg",
+    "*",
+    0
+   ],
+   [
+    "Valerian <i>(Valeriana officinalis)</i> (root), Hops <i>(Humulus lupulus)</i> (cone), Skullcap <i>(Scutellaria lateriflora)</i> (aerial), Passion Flower <i>(Passiflora incarnata)</i> (flower), Dandelion <i>(Taraxacum officinale)</i> (root), Chamomile <i>(Matricaria recutita)</i> (flowering tops), Marshmallow <i>(Althaea officinalis)</i> (root), Hawthorn <i>(Crataegus oxyacantha)</i> (berry)",
+    "",
+    "",
+    1
+   ]
+  ],
+  "foot": "*Daily Value not established.",
+  "other": "Vegetable Cellulose Capsule and Trace Mineral Complex.",
+  "notes": "Directions: Take 1 VegCap before bedtime with a glass of water."
+ },
+ "76280046809": {
+  "title": "Supplement Facts",
+  "by": "Solaray, Salt Lake City, UT",
+  "serving": "1 Capsule",
+  "servings": "",
+  "rows": [
+   [
+    "Selenium (from Organically Bound Selenium Yeast)",
+    "50 mcg",
+    "91%",
+    0
+   ]
+  ],
+  "foot": "",
+  "other": "Nutritional Yeast, Gelatin Capsule and Magnesium Stearate.",
+  "notes": ""
+ },
+ "76280046908": {
+  "title": "Supplement Facts",
+  "by": "Solaray, Salt Lake City, UT",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Selenium (from Organically Bound Selenium Yeast)",
+    "100 mcg",
+    "182%",
+    0
+   ]
+  ],
+  "foot": "",
+  "other": "Nutritional Yeast, Vegetable Cellulose Capsule and Silica.",
+  "notes": ""
+ },
+ "76280046953": {
+  "title": "Supplement Facts",
+  "by": "Solaray, Salt Lake City, UT",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Selenium (from Organically Bound Selenium Yeast)",
+    "200 mcg",
+    "364%",
+    0
+   ]
+  ],
+  "foot": "",
+  "other": "Nutritional Yeast, Vegetable Cellulose Capsule and Magnesium Stearate.",
+  "notes": ""
+ },
+ "76280046762": {
+  "title": "Supplement Facts",
+  "by": "Solaray, Salt Lake City, UT",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Selenium (from Yeast-Free L-Selenomethionine)",
+    "100 mcg",
+    "182%",
+    0
+   ]
+  ],
+  "foot": "",
+  "other": "Whole Rice Concentrate, Vegetable Cellulose Capsule and Magnesium Stearate.",
+  "notes": ""
  }
 }
