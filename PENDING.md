@@ -35,6 +35,8 @@ Batch 5: 18 tables (B-Complex 100 x3 sizes, B-Complex 50 x3, B-Complex 75, B-Com
 
 Batch 6 (fronts from Tylan): 19 front pictures + Electrolyte Recovery Watermelon facts. Empty Capsules gelatin 0 and 00 bags matched 500 vs 1000 by bag shape (no count printed) - confirm. Echinacea 180 front sent, but 180 already had a picture; the 100 ct (76280012439) still needs one.
 
+Dec 6: NMN 500 and Liposomal NAD+ fronts added (rest of that batch were repeats).
+
 Batch 7 (fronts): 18 products got pictures (Mega B-Stress, Kids 60, Buffered C Rose Hips 100, Once Daily 120 regular + Timed Release (TR matched to the '+ Energy Metabolism' label, regular to the 'Cellular Energy' label like the 60/30/180), Hawthorn, Hair SP-38, Lycopene, L-Theanine chew, Lipo Glutathione, plus front+facts for Creatine Shilajit unflavored & pineapple, Creatine+MBP, Her Life Stages Libido & Menopause, Mag Glycinate Powder 500, Lipo Prenatal, Testosterone Support with typed tables).
 
 ## Prices still needed for products without a table/picture
