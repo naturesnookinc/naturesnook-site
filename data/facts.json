@@ -93242,5 +93242,58 @@
   "foot": "% Daily Value shown for pregnant/lactating women. *Daily Value (DV) not established.",
   "other": "Lipid Blend from Sunflower Oil and Sustainable Palm Oil, Vegetable Cellulose Capsule, Cellulose, Magnesium Stearate, Modified Tapioca Starch, Silica, Sodium Alginate, and Pea Starch.",
   "notes": "Not for use by persons under the age of 18. Consult a licensed healthcare practitioner before using this product, especially if you are pregnant or nursing. Accidental overdose of iron-containing products is a leading cause of fatal poisoning in children under six. In case of accidental overdose, call a doctor or poison control center immediately. Folate intake should not exceed 250% of the DV (1,000 mcg) for pregnant women."
+ },
+ "76280717556": {
+  "title": "Supplement Facts",
+  "by": "Solaray, Salt Lake City, UT",
+  "serving": "2 VegCaps",
+  "servings": "30",
+  "rows": [
+   [
+    "Total Carbohydrate",
+    "<1 g",
+    "<1%†",
+    0
+   ],
+   [
+    "Zinc (Zinc Citrate)",
+    "11 mg",
+    "100%",
+    0
+   ],
+   [
+    "Grape <i>(Vitis vinifera)</i> (skin extract)",
+    "300 mg",
+    "*",
+    0
+   ],
+   [
+    "Diindolylmethane (DIM)",
+    "200 mg",
+    "*",
+    0
+   ],
+   [
+    "Calcium D-Glucarate",
+    "100 mg",
+    "*",
+    0
+   ],
+   [
+    "Quercetin (Quercetin Dihydrate)",
+    "100 mg",
+    "*",
+    0
+   ],
+   [
+    "Nettle <i>(Urtica dioica)</i> (root extract)",
+    "100 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "†Percent Daily Value (DV) based on a 2,000 calorie diet. *Daily Values (DV) not established.",
+  "other": "Cellulose, Vegetable Cellulose Capsule, Maltodextrin, and Silica.",
+  "notes": ""
  }
 }
