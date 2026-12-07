@@ -1,4 +1,4 @@
-# Pending work (updated 2026-12-06, Solaray pictures batch)
+# Pending work (updated 2026-12-07)
 
 Start a new session with: "read PENDING.md and continue". Update this file every time you push.
 
@@ -33,6 +33,7 @@ Dec 6 2026: front pictures from Tylan for 18 Solaray products: Marshmallow, NAC 
 Dec 6 2026 (later): front pictures for 15 more Solaray products: Total Cleanse Colon, Shilajit, SleepMag, Spectro Multivitamin 360 (with iron, white cap), Spectro Multivitamin iron-free 250 & 360 (Iron Free badge), Spectro Energy, Spectro Woman, Spectro Man, Super Bio Vitamin C 100 / 250 / 360, Thyroid Blend SP-26, Super Bio D3 125 mcg 120, St. John's Wort Vital Extracts 120.
 Dec 6 2026 (third batch): front pictures for 17 more Solaray products: Triphala, Turkey Tail, Tart Cherry, Thyroid Caps (size fixed to 60 VegCaps per label), Total Cleanse Kidneys / Liver / Lymph / Uric Acid, Super Digestaway 60 & 90, Vitamin C & Bioflavonoids 250, Vitamin C Chewables 500, B-Complex Chewables, B-Complex 100 (100 & 250), Triple Strength Black Elderberry, Vitamin A Dry 7500 mcg. Still no picture: B-Complex 100 50 ct, B-Complex 50 (all sizes), B-Complex 75, Vitamin C & Bioflavonoids 100.
 Dec 6 2026 (fourth batch): front pictures for 15 more Solaray products: B-Complex 100 50 ct, B-Complex 50 (50/100/250), B-Complex 75, Vitamin C & Bioflavonoids 100, Vitamin B-1 100, B-2 100, B-6 TR 50 & 100, B-12 2000 lozenges, Turmeric w/ Bromelain & Boswellia, Turmeric 600 30 ct, Valerian, Uva Ursi. Turmeric 600 60 ct (76280186628) still has no picture.
+Dec 7 2026: Terry Naturally Adrenaplex 120 (front + facts pictures, same table as the 60 ct with 60 servings) and BosMed Respiratory Support 60 softgels (front + facts pictures, new typed table).
 
 Dec 4 night batch 3: 15 more tables (Senna, Siliverin, Pantothenic 250, Peak ATP, Selenium YF 200, Total Cleanse Colon, SleepMag, Shilajit, Spectro w/ iron 360 + iron-free 360 & 250 (by servings), Spectro Energy (matched by lutein/greens panel; Vitamin E printed '130 mcg'), Super Bio C 100/250/360 (by servings; 100 assumed same panel)). Spectro Woman, Spectro Man, Total Cleanse Lymph (matched by red clover/cleavers panel) and Uric Acid (tart cherry/celery panel) added in batch 4 (19 tables: also St John's Wort, Super Bio D3, Turkey Tail, Triphala, Total Cleanse Kidneys & Liver, Thyroid Blend SP-26, Thyroid Caps, Tart Cherry, Super Digestaway 60 & 90, Triple Elderberry, C & Bioflavonoids 100 & 250, C chewables 500).
 

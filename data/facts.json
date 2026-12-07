@@ -93295,5 +93295,123 @@
   "foot": "†Percent Daily Value (DV) based on a 2,000 calorie diet. *Daily Values (DV) not established.",
   "other": "Cellulose, Vegetable Cellulose Capsule, Maltodextrin, and Silica.",
   "notes": ""
+ },
+ "367703371029": {
+  "title": "Supplement Facts",
+  "by": "Manufactured by a cGMP compliant facility exclusively for: EuroPharma, Inc., Green Bay, WI 54311. (866) 807-2731, EuroPharmaUSA.com",
+  "serving": "2 Capsules",
+  "servings": "60",
+  "rows": [
+   [
+    "Vitamin C (as ascorbic acid)",
+    "200 mg",
+    "222%",
+    0
+   ],
+   [
+    "Vitamin B6 (as pyridoxal-5-phosphate)",
+    "10 mg",
+    "588%",
+    0
+   ],
+   [
+    "Pantothenic Acid (as d-calcium pantothenate)",
+    "100 mg",
+    "2,000%",
+    1
+   ],
+   [
+    "L-tyrosine",
+    "450 mg",
+    "**",
+    0
+   ],
+   [
+    "Adrenal Extract (freeze dried)",
+    "200 mg",
+    "**",
+    0
+   ],
+   [
+    "Licorice (<i>Glycyrrhiza glabra</i>) Root (5:1) Extract",
+    "125 mg",
+    "**",
+    0
+   ],
+   [
+    "Rehmannia (<i>Rehmannia glutinosa</i>) Root (5:1) Extract",
+    "75 mg",
+    "**",
+    0
+   ],
+   [
+    "Pregnenolone",
+    "15 mg",
+    "**",
+    0
+   ],
+   [
+    "DHEA (dehydroepiandrosterone) (micronized)",
+    "10 mg",
+    "**",
+    0
+   ]
+  ],
+  "foot": "**Daily Value (DV) not established.",
+  "other": "gelatin, maltodextrin, microcrystalline cellulose, silica, vegetable source magnesium stearate.",
+  "notes": "Adults (18 years old and up): 2 capsules daily. May be taken as 1 capsule twice daily. If pregnant or nursing, consult a healthcare practitioner before use. No sugar, salt, yeast, wheat, gluten, soy, dairy products, artificial coloring, artificial flavoring, or artificial preservatives."
+ },
+ "367703162368": {
+  "title": "Supplement Facts",
+  "by": "Manufactured by a cGMP compliant facility exclusively for: EuroPharma, Inc., Green Bay, WI 54311. (866) 807-2731, EuroPharmaUSA.com",
+  "serving": "1 Softgel",
+  "servings": "60",
+  "rows": [
+   [
+    "Calories",
+    "5",
+    "",
+    0
+   ],
+   [
+    "Total Fat",
+    "0.5 g",
+    "<1%†",
+    1
+   ],
+   [
+    "Proprietary Complex",
+    "375 mg",
+    "**",
+    0
+   ],
+   [
+    "Boswellia (<i>Boswellia serrata</i>) Gum Resin Extract (BOS-10®) standardized to contain ≥70% total organic and boswellic acids, with AKBA ≥10%, with ≤5% beta-boswellic acids",
+    "",
+    "",
+    1
+   ],
+   [
+    "Ravintsara (<i>Cinnamomum camphora</i>) Leaf Oil",
+    "",
+    "",
+    1
+   ],
+   [
+    "Thyme (<i>Thymus satureioides</i>) Aerial Oil",
+    "",
+    "",
+    1
+   ],
+   [
+    "Myrtle (<i>Myrtus communis</i>) Leaf Oil",
+    "",
+    "",
+    1
+   ]
+  ],
+  "foot": "**Daily Value (DV) not established. †Percent Daily Values (DV) are based on a 2,000 calorie diet.",
+  "other": "extra virgin olive oil, gelatin, glycerin, purified water, sunflower lecithin, beeswax, annatto in sunflower oil (softgel color).",
+  "notes": "Recommendations: 1 softgel, two or three times daily. If pregnant or nursing, consult a healthcare practitioner before use. No sugar, salt, yeast, wheat, gluten, corn, soy, dairy products, artificial coloring, artificial flavoring, or artificial preservatives."
  }
 }
