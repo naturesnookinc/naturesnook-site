@@ -1725,10 +1725,14 @@ header.scrolled{box-shadow:0 10px 24px -20px rgba(27,31,28,.5)}
 /* Product groups: same brand + same name = one card; sizes/scents/flavors become options in the product view */
 (function(){
   var raw=document.getElementById('catalog-data'); if(!raw) return;
-  var items=JSON.parse(raw.textContent), G={}, C={};
-  function key(i){return i[1]+'|'+i[2]}
-  items.forEach(function(i){(G[key(i)]=G[key(i)]||[]).push(i)});
+  var items=JSON.parse(raw.textContent), G={}, C={}, B={}, SPLIT={};
   function size(i){return i[4].split(' · ')[1]||''}
+  function base(i){return i[1]+'|'+i[2]}
+  items.forEach(function(i){(B[base(i)]=B[base(i)]||[]).push(i)});
+  /* Soaps that come in several scents AND several sizes: one card per scent, sizes as options */
+  Object.keys(B).forEach(function(k){var m=B[k]; if(m.length>1&&/soap/i.test(m[0][2])){var vs={},ss={}; m.forEach(function(x){vs[x[3]]=1;ss[size(x)]=1}); if(Object.keys(vs).length>1&&Object.keys(ss).length>1) SPLIT[k]=1}});
+  function key(i){var b=base(i); return SPLIT[b]?b+'|'+i[3]:b}
+  items.forEach(function(i){(G[key(i)]=G[key(i)]||[]).push(i)});
   function parts(s){return String(s||'').split(/,\s*/).map(function(x){return x.trim()}).filter(Boolean)}
   function uniq(a){var o=[];a.forEach(function(x){if(o.indexOf(x)<0)o.push(x)});return o}
   function cap(s){return s.charAt(0).toUpperCase()+s.slice(1)}
