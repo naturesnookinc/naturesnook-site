@@ -1726,8 +1726,11 @@ header.scrolled{box-shadow:0 10px 24px -20px rgba(27,31,28,.5)}
 (function(){
   var raw=document.getElementById('catalog-data'); if(!raw) return;
   var items=JSON.parse(raw.textContent), G={}, C={}, B={}, SPLIT={};
-  function size(i){return i[4].split(' · ')[1]||''}
-  function base(i){return i[1]+'|'+i[2]}
+  function size(i){var p=i[4].split(' · '); return p.length>1?p[1]:(/\d/.test(p[0])?p[0]:'')}
+  /* Hand-set grouping fixes. ALIAS: older label name -> current name, so both group together. BYKIND: split a product by the first part of its variant (Classic vs Select). */
+  var ALIAS={"Dr. Bronner's|18-in-1 Hemp Pure-Castile Soap":"Dr. Bronner's|18-in-1 Pure-Castile Magic Soap"};
+  var BYKIND={"Cobram Estate|100% California Extra Virgin Olive Oil":1};
+  function base(i){var b=i[1]+'|'+i[2]; b=ALIAS[b]||b; if(BYKIND[b]) b+='|'+(parts(i[3])[0]||''); return b}
   items.forEach(function(i){(B[base(i)]=B[base(i)]||[]).push(i)});
   /* Soaps that come in several scents AND several sizes: one card per scent, sizes as options */
   Object.keys(B).forEach(function(k){var m=B[k]; if(m.length>1&&/soap/i.test(m[0][2])){var vs={},ss={}; m.forEach(function(x){vs[x[3]]=1;ss[size(x)]=1}); if(Object.keys(vs).length>1&&Object.keys(ss).length>1) SPLIT[k]=1}});
@@ -1743,6 +1746,7 @@ header.scrolled{box-shadow:0 10px 24px -20px rgba(27,31,28,.5)}
     var common=ps[0].filter(function(p){return ps.every(function(q){return q.indexOf(p)>-1})});
     var v=ps.map(function(q){return q.filter(function(p){return common.indexOf(p)<0}).map(cap).join(', ')});
     var s=m.map(size), uv=uniq(v), us=uniq(s), dimV=uv.length>1, dimS=us.length>1;
+    var combo=false; if(dimV&&dimS&&uv.length===m.length&&us.length===m.length){ s=m.map(function(x,j){return v[j]+' \u00b7 '+s[j]}); us=uniq(s); dimV=false; combo=true; }
     if(!dimV&&!dimS){ s=m.map(function(x){return x[4]}); us=uniq(s); dimS=us.length>1;
       if(!dimS){ s=m.map(function(x,n){return 'Option '+(n+1)}); us=s.slice(); dimS=true; } }
     var nm=(m[0][2]+' '+m[0][0]).toLowerCase(), noun;
@@ -1752,17 +1756,18 @@ header.scrolled{box-shadow:0 10px 24px -20px rgba(27,31,28,.5)}
     else if(/\blips?\b|toothpaste|candy|gum\b|mints?\b|grocery|protein|drink|electrolyte|\bbars?\b|stevia|drops|spread|lollipop|powder|tea\b|teas\b|gumm|chew/.test(nm)) noun='flavor';
     else if(/beauty|home/.test(nm)) noun='scent';
     else noun='type';
-    return C[k]={m:m,v:v,s:s,uv:uv,us:us,dimV:dimV,dimS:dimS,noun:noun,common:common.join(', ')};
+    return C[k]={m:m,v:v,s:s,uv:uv,us:us,dimV:dimV,dimS:dimS,noun:noun,combo:combo,common:common.join(', ')};
   }
   function plural(n,w){return n+' '+(n===1?w:w==='strength'?'strengths':w+'s')}
   function summary(i){
     var g=info(i); if(!g) return '';
     var a=[];
     if(g.dimV) a.push(plural(g.uv.length,g.noun)); else if(g.common) a.push(g.common);
-    if(g.dimS) a.push(plural(g.us.length,'size')); else if(g.us[0]) a.push(g.us[0]);
+    if(g.dimS) a.push(plural(g.us.length,g.combo?'option':'size')); else if(g.us[0]) a.push(g.us[0]);
     return a.join(' · ');
   }
-  window.nnGroup={key:key,members:function(i){return G[key(i)]||[i]},info:info,summary:summary};
+  function title(i){var b=i[1]+'|'+i[2]; return ALIAS[b]?ALIAS[b].split('|').slice(1).join('|'):i[2]}
+  window.nnGroup={key:key,members:function(i){return G[key(i)]||[i]},info:info,summary:summary,title:title};
 })();
 </script>
 <script>
@@ -1995,7 +2000,7 @@ header.scrolled{box-shadow:0 10px 24px -20px rgba(27,31,28,.5)}
       var tile=pic?'<div class="ph ph-photo'+((PHOTOS._cutout||[]).indexOf(i[6])>-1?' ph-cutout':'')+'"><img src="'+pic+'" alt="'+esc(i[1]+' '+i[2])+'" loading="lazy"></div>':own?'<div class="ph lbl-tile" aria-hidden="true"><span class="lt-logo"></span><span class="lt-name">'+esc(i[2])+'</span></div>':'<div class="ph gen-tile b-'+brandKey(i[1])+'" aria-hidden="true"><span class="gt-band"></span><span class="gt-brand">'+esc(i[1])+'</span></div>';
       var gi=window.nnGroup?nnGroup.info(i):null, gms=gi?(GM[nnGroup.key(i)]||[i]):null;
       if(gi){ var lo=Math.min.apply(null,gms.map(function(x){return +x[5]})), hi=Math.max.apply(null,gms.map(function(x){return +x[5]})), nm=gms.filter(function(x){return x[8]}).length, ns=gms.filter(function(x){return x[7]}).length;
-        return '<li class="item item-group" tabindex="0" role="button" data-upc="'+esc(i[6])+'" aria-label="'+esc(i[1]+' '+i[2]+', '+nnGroup.summary(i))+', view options">'+(i[10]?tile.replace(/<\/div>$/,favTag(i)+'</div>'):tile)+'<div class="info">'+(i[10]?'<span class="fav-line">'+esc(favInfo(i).label)+'</span>':'')+'<span class="brand-name">'+esc(i[1])+'</span><h3>'+esc(i[2])+'</h3><span class="size g-sum">'+esc(nnGroup.summary(i))+'</span>'+(WHY[i[6]]?'<span class="why">'+esc(WHY[i[6]])+'</span>':'')+'<div class="price"><span class="now">'+money(lo)+(hi>lo?'<span class="g-dash">\u2013</span>'+money(hi):'')+'</span></div>'+(nm?'<div class="g-note">Member deal on '+(nm===gms.length?(nm===1?'this':'all'):nm+' of '+gms.length)+'</div>':ns?'<div class="g-note">On sale: '+(ns===gms.length?'all':ns+' of '+gms.length)+'</div>':'')+'</div></li>'; }
+        return '<li class="item item-group" tabindex="0" role="button" data-upc="'+esc(i[6])+'" aria-label="'+esc(i[1]+' '+i[2]+', '+nnGroup.summary(i))+', view options">'+(i[10]?tile.replace(/<\/div>$/,favTag(i)+'</div>'):tile)+'<div class="info">'+(i[10]?'<span class="fav-line">'+esc(favInfo(i).label)+'</span>':'')+'<span class="brand-name">'+esc(i[1])+'</span><h3>'+esc(nnGroup.title(i))+'</h3><span class="size g-sum">'+esc(nnGroup.summary(i))+'</span>'+(WHY[i[6]]?'<span class="why">'+esc(WHY[i[6]])+'</span>':'')+'<div class="price"><span class="now">'+money(lo)+(hi>lo?'<span class="g-dash">\u2013</span>'+money(hi):'')+'</span></div>'+(nm?'<div class="g-note">Member deal on '+(nm===gms.length?(nm===1?'this':'all'):nm+' of '+gms.length)+'</div>':ns?'<div class="g-note">On sale: '+(ns===gms.length?'all':ns+' of '+gms.length)+'</div>':'')+'</div></li>'; }
       return '<li class="item" tabindex="0" role="button" data-upc="'+esc(i[6])+'" aria-label="'+esc(i[1]+' '+i[2]+(i[3]?', '+i[3]:''))+', view details">'+(i[10]?tile.replace(/<\/div>$/,favTag(i)+'</div>'):tile)+'<div class="info">'+(i[10]?'<span class="fav-line">'+esc(favInfo(i).label)+'</span>':'')+'<span class="brand-name">'+esc(i[1])+'</span><h3>'+esc(i[2])+'</h3><span class="size">'+esc([i[3],size].filter(Boolean).join(' · '))+'</span>'+(WHY[i[6]]?'<span class="why">'+esc(WHY[i[6]])+'</span>':'')+priceHTML(i)+'</div></li>';
     }).join('').replace(/^/,topicNote?topicNote:alt?(alt.fix?'<li class="alt-note">No results for <strong>'+esc(state.q.trim())+'</strong>. '+alt.note+' instead.</li>':'<li class="alt-note"><span class="an-lead">No exact match for <strong>'+esc(state.q.trim())+'</strong>.</span> '+(alt.html?alt.note:esc(alt.note))+' Not quite right? Call us at (208) 356-5284 and we\u2019ll help you find it or order it.</li>'):''):'<li class="empty">'+(state.q.trim()?'<strong>'+esc(state.q.trim())+'</strong> isn\'t in our online list yet. We\'re still adding sections, and we may carry it in store or be able to order it. Call us at (208) 356-5284.':'Nothing here yet. We\'re still adding sections to our online list. Call us at (208) 356-5284.')+'</li>';
     more.hidden=current.length<=shown;
@@ -2054,7 +2059,7 @@ header.scrolled{box-shadow:0 10px 24px -20px rgba(27,31,28,.5)}
     }
     if(g.dimS){
       var list=g.m.filter(function(x,j){return !g.dimV||g.v[j]===cv});
-      if(list.length>1||g.dimV) out+='<div class="po-row"><span class="po-h">Size: <b>'+esc(cs)+'</b></span><div class="po-list">'+list.map(function(x){var j=g.m.indexOf(x); return btn(x,g.s[j],x[6]===i[6],difP(g.m))}).join('')+'</div></div>';
+      if(list.length>1||g.dimV) out+='<div class="po-row"><span class="po-h">'+(g.combo?'Option':'Size')+': <b>'+esc(cs)+'</b></span><div class="po-list">'+list.map(function(x){var j=g.m.indexOf(x); return btn(x,g.s[j],x[6]===i[6],difP(g.m))}).join('')+'</div></div>';
     }
     return out;
   }
