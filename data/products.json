@@ -1846,19 +1846,6 @@
   "msrp": "19.99"
  },
  {
-  "name": "Alive! Kids Gummy Multivitamin",
-  "variant": "Zero sugar",
-  "form": "Dietary supplement \u00b7 40 gummies",
-  "brand": "Nature's Way",
-  "dept": "Vitamins & Supplements",
-  "price": "12.74",
-  "shelf_price": "12.74",
-  "upc": "33674150009",
-  "pos": "KIDS GUMMY ZERO SUGAR MULTI",
-  "source": "Kids' health aisle photos 2026-10-15",
-  "msrp": "14.99"
- },
- {
   "name": "Alive! Kids Premium Gummy Multivitamin",
   "variant": "",
   "form": "Dietary supplement \u00b7 90 gummies",
@@ -3685,19 +3672,6 @@
   "msrp": "23.49",
   "member_off": "4.00",
   "member_until": "2026-12-29"
- },
- {
-  "name": "Apple Cider Vinegar Gummy",
-  "variant": "Organic",
-  "form": "Dietary supplement \u00b7 60 gummies",
-  "brand": "Nature's Way",
-  "dept": "Vitamins & Supplements",
-  "price": "15.99",
-  "shelf_price": "15.99",
-  "upc": "33674137529",
-  "pos": "APPLE CIDER VINEGAR",
-  "source": "metabolic support shelf photos 2026-10-15",
-  "msrp": "17.99"
  },
  {
   "name": "Apple Fiber",
