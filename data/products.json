@@ -11780,18 +11780,6 @@
  {
   "name": "Chamomile Flowers",
   "variant": "",
-  "form": "Bulk \u00b7 4 oz",
-  "brand": "Starwest Botanicals",
-  "dept": "Herbs & Tinctures",
-  "price": "15.05",
-  "shelf_price": "15.05",
-  "upc": "767963147646",
-  "pos": "CHAMOMILE FLOWERS 4 OZ",
-  "source": "bulk herbs C shelf photos 2026-10-16"
- },
- {
-  "name": "Chamomile Flowers",
-  "variant": "",
   "form": "Bulk \u00b7 16 oz",
   "brand": "Starwest Botanicals",
   "dept": "Herbs & Tinctures",
@@ -26670,18 +26658,6 @@
   "upc": "76280013504",
   "pos": "HORSETAIL",
   "source": "single herbs E-K & Kyolic shelf photos 2026-10-16"
- },
- {
-  "name": "Horsetail Herb",
-  "variant": "Organic, cut & sifted",
-  "form": "Bulk \u00b7 16 oz",
-  "brand": "Frontier Co-op",
-  "dept": "Herbs & Tinctures",
-  "price": "26.35",
-  "shelf_price": "26.35",
-  "upc": "89836009685",
-  "pos": "HORSETAIL HERB 16 OZ",
-  "source": "bulk herbs H-M shelf photos 2026-10-16"
  },
  {
   "name": "Horsetail Herb Powder",

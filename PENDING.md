@@ -48,6 +48,7 @@ Dec 9 2026: added from shelf tags: Herb Pharm Grindelia 1 oz (pictures + facts t
 Dec 9 2026: removed per Tylan: Wilde Protein Chips 2.25 oz Himalayan Pink Salt (856802008016) and Chicken & Waffles (856802008009), Herb Pharm Chaste Tree 1 oz (90700000387). The Wilde 4 oz bags stay.
 Dec 9 2026: price increases from new shelf tags: Herb Pharm Olive Leaf $17.98; Mullein Blend, Licorice, Ginger, Clove $18.98; Nature's Way Vitamin C Gummy 120 $19.54 (no MSRP on new tag; SaveNaturally $3 kept); Nature's Plus Animal Parade 90 $19.95.
 Dec 9 2026: Dr. Christopher's Respiratory Syrup 4 oz barcode changed 84783885368 -> 810217290534 (new bottle).
+Dec 9 2026: removed per Tylan: Starwest Chamomile Flowers 4 oz (767963147646), Frontier Horsetail Herb organic c/s 16 oz (89836009685).
 
 Dec 4 night batch 3: 15 more tables (Senna, Siliverin, Pantothenic 250, Peak ATP, Selenium YF 200, Total Cleanse Colon, SleepMag, Shilajit, Spectro w/ iron 360 + iron-free 360 & 250 (by servings), Spectro Energy (matched by lutein/greens panel; Vitamin E printed '130 mcg'), Super Bio C 100/250/360 (by servings; 100 assumed same panel)). Spectro Woman, Spectro Man, Total Cleanse Lymph (matched by red clover/cleavers panel) and Uric Acid (tart cherry/celery panel) added in batch 4 (19 tables: also St John's Wort, Super Bio D3, Turkey Tail, Triphala, Total Cleanse Kidneys & Liver, Thyroid Blend SP-26, Thyroid Caps, Tart Cherry, Super Digestaway 60 & 90, Triple Elderberry, C & Bioflavonoids 100 & 250, C chewables 500).
 
