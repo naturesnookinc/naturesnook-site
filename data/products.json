@@ -11959,18 +11959,6 @@
   "shelf_price": "11.52"
  },
  {
-  "name": "Chaste Tree",
-  "variant": "Reproductive, liquid herbal extract",
-  "form": "1 fl oz",
-  "brand": "Herb Pharm",
-  "dept": "Herbs & Tinctures",
-  "price": "17.98",
-  "shelf_price": "17.98",
-  "upc": "90700000387",
-  "pos": "CHASTE TREE",
-  "source": "single herbs A-D shelf photos 2026-10-16"
- },
- {
   "name": "Cheddar Sesame Sticks",
   "variant": "Bagged in store, priced per lb",
   "form": "Bulk \u00b7 per lb",
@@ -49101,32 +49089,6 @@
   "upc": "850064930016",
   "pos": "PROTEIN BAR PEANUT BUTTER CHOCOLATE CHIP, 15G PROTEIN",
   "source": "refrigerated case photos 2026-10-21"
- },
- {
-  "name": "Protein Chips",
-  "variant": "Chicken & Waffles, made with real chicken",
-  "form": "2.25 oz",
-  "brand": "Wilde",
-  "dept": "Grocery",
-  "price": "5.51",
-  "shelf_price": "5.51",
-  "upc": "856802008009",
-  "pos": "PROTEIN CHIPS CHICKEN & WAFFLES, MADE WITH REAL CHICKEN",
-  "source": "chips & juice shelf photos 2026-10-21",
-  "msrp": "6.49"
- },
- {
-  "name": "Protein Chips",
-  "variant": "Himalayan Pink Salt, made with real chicken",
-  "form": "2.25 oz",
-  "brand": "Wilde",
-  "dept": "Grocery",
-  "price": "5.51",
-  "shelf_price": "5.51",
-  "upc": "856802008016",
-  "pos": "PROTEIN CHIPS HIMALAYAN PINK SALT, MADE WITH REAL CHICKEN",
-  "source": "chips & juice shelf photos 2026-10-21",
-  "notice": "This one is being discontinued. Once our stock is gone, it won't be restocked"
  },
  {
   "name": "Protein Chips",
