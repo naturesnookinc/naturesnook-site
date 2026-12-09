@@ -24586,6 +24586,18 @@
   "msrp": "3.59"
  },
  {
+  "name": "Grindelia",
+  "variant": "Liquid herbal extract",
+  "form": "1 fl oz",
+  "brand": "Herb Pharm",
+  "dept": "Herbs & Tinctures",
+  "price": "18.98",
+  "shelf_price": "18.98",
+  "upc": "90700000653",
+  "pos": "GRINDELIA EXTRACT 1 OZ",
+  "source": "shelf tags 2026-12-09"
+ },
+ {
   "name": "Ground Turmeric",
   "variant": "",
   "form": "Spice \u00b7 1.92 oz",
@@ -28675,6 +28687,32 @@
   "upc": "97467820173",
   "pos": "KETOLIVING BHB DRINK MIX 7.41",
   "source": "metabolic support shelf photos 2026-10-15"
+ },
+ {
+  "name": "Kettle Cooked Potato Chips",
+  "variant": "Barbecue",
+  "form": "5 oz",
+  "brand": "Jackson's",
+  "dept": "Grocery",
+  "price": "4.72",
+  "shelf_price": "4.72",
+  "upc": "850036699866",
+  "pos": "BARBEQUE POTATO CHIPS",
+  "source": "shelf tags 2026-12-09",
+  "msrp": "5.55"
+ },
+ {
+  "name": "Kettle Cooked Potato Chips",
+  "variant": "Sea Salt & Vinegar",
+  "form": "5 oz",
+  "brand": "Jackson's",
+  "dept": "Grocery",
+  "price": "4.72",
+  "shelf_price": "4.72",
+  "upc": "850036699842",
+  "pos": "SEA SALT VINEGAR POTATO CHIPS",
+  "source": "shelf tags 2026-12-09",
+  "msrp": "5.55"
  },
  {
   "name": "Kettle Cooked Potato Chips",
@@ -58695,6 +58733,58 @@
  },
  {
   "name": "Sweet Potato Chips",
+  "variant": "Carolina BBQ",
+  "form": "5 oz",
+  "brand": "Jackson's",
+  "dept": "Grocery",
+  "price": "4.72",
+  "shelf_price": "4.72",
+  "upc": "856823004752",
+  "pos": "SWEETPOTATO CAROLINA BBQ CHIPS",
+  "source": "shelf tags 2026-12-09",
+  "msrp": "5.55"
+ },
+ {
+  "name": "Sweet Potato Chips",
+  "variant": "Cheddar & Sour Cream",
+  "form": "5 oz",
+  "brand": "Jackson's",
+  "dept": "Grocery",
+  "price": "4.72",
+  "shelf_price": "4.72",
+  "upc": "850052699116",
+  "pos": "SWEET POTATO CHEDDAR & SOUR CREA",
+  "source": "shelf tags 2026-12-09",
+  "msrp": "5.55"
+ },
+ {
+  "name": "Sweet Potato Chips",
+  "variant": "Farmhouse Ranch",
+  "form": "5 oz",
+  "brand": "Jackson's",
+  "dept": "Grocery",
+  "price": "4.72",
+  "shelf_price": "4.72",
+  "upc": "856823004974",
+  "pos": "SWEET POTATO FARMHOUSE RANCH",
+  "source": "shelf tags 2026-12-09",
+  "msrp": "5.55"
+ },
+ {
+  "name": "Sweet Potato Chips",
+  "variant": "Jalape\u00f1o",
+  "form": "5 oz",
+  "brand": "Jackson's",
+  "dept": "Grocery",
+  "price": "4.72",
+  "shelf_price": "4.72",
+  "upc": "850052699093",
+  "pos": "SWEETPOTATO CHIPS JALAPENO",
+  "source": "shelf tags 2026-12-09",
+  "msrp": "5.55"
+ },
+ {
+  "name": "Sweet Potato Chips",
   "variant": "Sea Salt, cooked in avocado oil",
   "form": "5 oz",
   "brand": "Jackson's",
@@ -58705,6 +58795,19 @@
   "pos": "SWEET POTATO CHIPS SEA SALT, COOKED IN AVOCADO OIL",
   "source": "chips & juice shelf photos 2026-10-21",
   "msrp": "5.45"
+ },
+ {
+  "name": "Sweet Potato Chips",
+  "variant": "Wavy Sea Salt",
+  "form": "5 oz",
+  "brand": "Jackson's",
+  "dept": "Grocery",
+  "price": "4.72",
+  "shelf_price": "4.72",
+  "upc": "850036699880",
+  "pos": "SWEETPOTATO WAVY SEA SALT",
+  "source": "shelf tags 2026-12-09",
+  "msrp": "5.55"
  },
  {
   "name": "Sweetened Dried Cranberries",
@@ -62705,6 +62808,45 @@
   "pos": "VEGGIE BOOST",
   "source": "Greens aisle photos 2026-10-15",
   "msrp": "34.99"
+ },
+ {
+  "name": "Veggie Straws",
+  "variant": "Cheddar Flavored",
+  "form": "5 oz",
+  "brand": "Jackson's",
+  "dept": "Grocery",
+  "price": "4.89",
+  "shelf_price": "4.89",
+  "upc": "810192260027",
+  "pos": "VEGGIE STRAW CHEDDAR",
+  "source": "shelf tags 2026-12-09",
+  "msrp": "5.75"
+ },
+ {
+  "name": "Veggie Straws",
+  "variant": "Ranch",
+  "form": "5 oz",
+  "brand": "Jackson's",
+  "dept": "Grocery",
+  "price": "4.89",
+  "shelf_price": "4.89",
+  "upc": "810192260034",
+  "pos": "VEGGIE STRAWS RANCH",
+  "source": "shelf tags 2026-12-09",
+  "msrp": "5.75"
+ },
+ {
+  "name": "Veggie Straws",
+  "variant": "Sea Salt",
+  "form": "5 oz",
+  "brand": "Jackson's",
+  "dept": "Grocery",
+  "price": "4.89",
+  "shelf_price": "4.89",
+  "upc": "810192260003",
+  "pos": "VEGGIE STRAWS SEA SALT",
+  "source": "shelf tags 2026-12-09",
+  "msrp": "5.75"
  },
  {
   "name": "Veggie Topping Mix",
