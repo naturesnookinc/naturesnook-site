@@ -51,6 +51,7 @@ Dec 9 2026: Dr. Christopher's Respiratory Syrup 4 oz barcode changed 84783885368
 Dec 9 2026: removed per Tylan: Starwest Chamomile Flowers 4 oz (767963147646), Frontier Horsetail Herb organic c/s 16 oz (89836009685).
 Dec 10 2026: new SEO page /mct-oil-rexburg/ (regex \bMCT\b on product name; 9 products, 4 brands), in sitemap.xml and linked from every department page. Ask Google/Bing to index it. Index request done.
 Dec 10 2026: removed per Tylan: Biochem 100% Whey Protein Isolate Vanilla 11.8 oz (15794020769).
+Dec 10 2026: pictures + tables for 16 products: NOW 7-Keto 25 mg 90, Gaia Adrenal Health Daily Support and Nightly Restore, Sunwarrior Active Liquid Light, Ancient Nutrition Adrenal Blend (variant fixed to 'adrenal & liver' per label), LifeSeasons Adrenal-T, NaturesPlus Adult's Chewable, Burt's Bees After Sun Soother, Hyalogic Pure HA / Dark Circle / Age Spot / Instant Facelift serums (tables); Nubian African Black Soap and Patchouli & Buriti bars (front only, box text only); Herb Lore Ease the Quease and After Birthing Ease (front only: the back-label pictures sent were unreadable, so no facts table yet; need clear back pictures).
 
 Dec 4 night batch 3: 15 more tables (Senna, Siliverin, Pantothenic 250, Peak ATP, Selenium YF 200, Total Cleanse Colon, SleepMag, Shilajit, Spectro w/ iron 360 + iron-free 360 & 250 (by servings), Spectro Energy (matched by lutein/greens panel; Vitamin E printed '130 mcg'), Super Bio C 100/250/360 (by servings; 100 assumed same panel)). Spectro Woman, Spectro Man, Total Cleanse Lymph (matched by red clover/cleavers panel) and Uric Acid (tart cherry/celery panel) added in batch 4 (19 tables: also St John's Wort, Super Bio D3, Turkey Tail, Triphala, Total Cleanse Kidneys & Liver, Thyroid Blend SP-26, Thyroid Caps, Tart Cherry, Super Digestaway 60 & 90, Triple Elderberry, C & Bioflavonoids 100 & 250, C chewables 500).
 
@@ -66,6 +67,8 @@ Batch 7 (fronts): 18 products got pictures (Mega B-Stress, Kids 60, Buffered C R
 Solaray Yellow Dock 500 mg (76280017007), Avena Sativa 350 mg (76280014181), Red Root 420 mg (76280015003), Sarsaparilla 450 mg (76280015409), Garlic 500 mg 100 ct, American Ginseng, Eleuthero, Glucomannan, Green Tea, Mushroom Immune Complex, Muira Puama, Chlorella, Damiana, Echinacea Purpurea, Fennel, Fenugreek & Thyme, Catuaba, Flaxseed Oil, DHA, Black Currant Seed Oil, Borage, Evening Primrose, CranActin, Crandophilus, Peppermint Oil w/ Rosemary & Thyme, Beta Glucan x2, Hormone Blend SP-1
 
 ## Questions waiting for Tylan
+- NOW 7-Keto 25 mg 90 is stored as UPC 7337390301087 (13 digits); the bottle UPC is likely 733739030108. Check the register.
+- Herb Lore Ease the Quease and After Birthing Ease: need readable back-label pictures for the facts tables.
 - Jackson's Sweet Potato Chips Sea Salt (856823004745) is still $4.63 on the site; the other Jackson's sweet potato flavors tagged Dec 9 are $4.72. Check its tag.
 - Life-flo Magnesium Flakes 645951312477: site says 8 oz, but this UPC is the 0.5 oz trial-size bag in the Life-flo folder. Check the shelf.
 - Zhou: Complete Protein site says 18 oz, current label is 19.9 oz (20 servings); Ashwagandha site says 1200 mg, label lists 600 mg KSM-66 per 2 caps (blend total not printed). Resveratrol is listed twice (859805006225 and 859805006294): remove one?
