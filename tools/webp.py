@@ -23,6 +23,8 @@ def small(src, stem):
         fo = _focus(stem)
         if fo != 0.55 and H > W:  # box with its name high up: cut the wide 16:9 window the card shows, top at fo of the free height
             ch = round(W * 9 / 16); top = round(fo * (H - ch)); t = im.crop((0, top, W, top + ch))
+        elif W > 1.6 * H:  # long lying-down item (homeopathic tube): pad to a 4:3 white tile so the card shows all of it
+            pad = Image.new('RGB', (W, round(W * 3 / 4)), (255, 255, 255)); pad.paste(im, (0, (pad.height - H) // 2)); t = pad
         elif H > W:  # cards show a square (object-fit: cover, 55% down), so keep only that part
             top = round(fo * (H - W)); t = im.crop((0, top, W, top + W))
         if t.width > 360: t = t.resize((360, round(t.height * 360 / t.width)), Image.LANCZOS)
