@@ -1053,7 +1053,8 @@
   "shelf_price": "4.09",
   "upc": "51497240820",
   "pos": "A2 RAW MILK",
-  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21"
+  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "A2 Raw Milk",
@@ -1065,7 +1066,8 @@
   "shelf_price": "7.39",
   "upc": "51497130428",
   "pos": "A2 RAW MILK",
-  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21"
+  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Absolute Panax Ginseng",
@@ -1738,7 +1740,8 @@
   "upc": "722430160078",
   "pos": "ALIVE MOOD + MIND MATCHA VANILLA, ADAPTOGENIC",
   "source": "drink cooler photos 2026-10-21",
-  "msrp": "4.69"
+  "msrp": "4.69",
+  "cold": "fridge"
  },
  {
   "name": "Alive! Adult Premium Gummy Multivitamin",
@@ -2353,7 +2356,8 @@
   "shelf_price": "8.99",
   "upc": "50031",
   "pos": "ALMONDS",
-  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21"
+  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Aloe Vera Gel",
@@ -4069,7 +4073,8 @@
   "upc": "855019004040",
   "pos": "ARRABBIATA SAUCE REFRIGERATE AFTER OPENING",
   "source": "pasta, canned goods & pasta sauce shelf photos 2026-10-21",
-  "msrp": "11.55"
+  "msrp": "11.55",
+  "cold": "fridge"
  },
  {
   "name": "Arrowroot (Tapioca) Powder",
@@ -4878,7 +4883,8 @@
   "upc": "38261857354",
   "pos": "BABY KOSHER DILL PICKLES NATURALLY FERMENTED, CLOUDY BRINE",
   "source": "refrigerated case photos 2026-10-21",
-  "msrp": "9.45"
+  "msrp": "9.45",
+  "cold": "fridge"
  },
  {
   "name": "Baby Oral Pain Relief",
@@ -5074,7 +5080,8 @@
   "upc": "72609061263",
   "pos": "BANANA COOKIE CRUMBLE ICE CREAM ORGANIC",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "16.39"
+  "msrp": "16.39",
+  "cold": "freezer"
  },
  {
   "name": "Bar Soap",
@@ -5402,7 +5409,8 @@
   "upc": "886263000021",
   "pos": "BEAT KRAUT ORGANIC RAW SAUERKRAUT WITH BEETS",
   "source": "refrigerated case photos 2026-10-21",
-  "msrp": "10.35"
+  "msrp": "10.35",
+  "cold": "fridge"
  },
  {
   "name": "Beau-T",
@@ -5636,7 +5644,8 @@
   "shelf_price": "37.29",
   "upc": "680147185459",
   "pos": "BEET KVASS FERMENTED BEET TONIC, NO SUGAR, NO VINEGAR",
-  "source": "refrigerated case photos 2026-10-21"
+  "source": "refrigerated case photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Beet Kvass",
@@ -5648,7 +5657,8 @@
   "shelf_price": "19.99",
   "upc": "680147185404",
   "pos": "BEET KVASS FERMENTED BEET TONIC, RAW, PROBIOTIC, VEGAN",
-  "source": "refrigerated case photos 2026-10-21"
+  "source": "refrigerated case photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Beet Kvass Wellness Shot",
@@ -5660,7 +5670,8 @@
   "shelf_price": "4.99",
   "upc": "680147185466",
   "pos": "BEET KVASS WELLNESS SHOT FERMENTED BEET TONIC, NO SUGAR, RAW",
-  "source": "refrigerated case photos 2026-10-21"
+  "source": "refrigerated case photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Beet Root Powder",
@@ -5991,7 +6002,8 @@
   "shelf_price": "6.67",
   "upc": "42563019129",
   "pos": "BERRY MEDLEY FRUIT BARS MADE WITH REAL FRUIT, 4 BARS",
-  "source": "freezer door photos 2026-10-21"
+  "source": "freezer door photos 2026-10-21",
+  "cold": "freezer"
  },
  {
   "name": "BerryDophilus",
@@ -6003,7 +6015,8 @@
   "shelf_price": "14.39",
   "upc": "733739029362",
   "pos": "BERRYDOPHILUS 2 BILLION, KIDS CHEWABLE",
-  "source": "refrigerated case photos 2026-10-21"
+  "source": "refrigerated case photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Best Bites",
@@ -7049,7 +7062,8 @@
   "shelf_price": "39.99",
   "upc": "707273998026",
   "pos": "BITTER APRICOT SEED B17 CAPSULES",
-  "source": "refrigerated case photos 2026-10-21"
+  "source": "refrigerated case photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Bitter Melon",
@@ -8226,7 +8240,8 @@
   "upc": "857886006042",
   "pos": "BRAIN BOOST MELON MAT\u00c9",
   "source": "drink cooler photos 2026-10-21",
-  "msrp": "3.99"
+  "msrp": "3.99",
+  "cold": "fridge"
  },
  {
   "name": "Brain Elevate Formula",
@@ -8289,7 +8304,8 @@
   "upc": "854934007488",
   "pos": "BREADED CHICKEN TENDERS NATURAL WHITE MEAT CHICKEN, GLUTEN FREE",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "14.49"
+  "msrp": "14.49",
+  "cold": "freezer"
  },
  {
   "name": "Breath Freshener",
@@ -10318,7 +10334,8 @@
   "shelf_price": "3.22",
   "upc": "70960000112",
   "pos": "CARBONATED SPRING WATER SPARKLING, GLASS BOTTLE",
-  "source": "drink cooler photos 2026-10-21"
+  "source": "drink cooler photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Cardamom",
@@ -11967,7 +11984,8 @@
   "upc": "850416002248",
   "pos": "CHEESY BEEF & BEAN BURRITO 14G PROTEIN",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "3.95"
+  "msrp": "3.95",
+  "cold": "freezer"
  },
  {
   "name": "Chelated Magnesium Bisglycinate",
@@ -12195,7 +12213,8 @@
   "upc": "17873017301",
   "pos": "CHICKEN POT PIE FAMILY SIZE, MADE FROM SCRATCH GRAVY",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "14.29"
+  "msrp": "14.29",
+  "cold": "freezer"
  },
  {
   "name": "Chicken Pot Pie",
@@ -12208,7 +12227,8 @@
   "upc": "17873705123",
   "pos": "CHICKEN POT PIE WHITE MEAT CHICKEN, FLAKY PASTRY CRUST",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "5.85"
+  "msrp": "5.85",
+  "cold": "freezer"
  },
  {
   "name": "Chicken Snack Sticks",
@@ -12531,7 +12551,8 @@
   "shelf_price": "8.41",
   "upc": "65776635504",
   "pos": "CHOCOLATE BROWNIE MUFFINS GLUTEN FREE, FLAX-BASED",
-  "source": "freezer door photos 2026-10-21"
+  "source": "freezer door photos 2026-10-21",
+  "cold": "freezer"
  },
  {
   "name": "Chocolate Chunk Cookies",
@@ -13189,7 +13210,8 @@
   "upc": "698997807445",
   "pos": "CLASSIC FRENCH DINNER ROLLS GLUTEN FREE, 6 ROLLS",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "8.89"
+  "msrp": "8.89",
+  "cold": "freezer"
  },
  {
   "name": "Classic Herbal Roast",
@@ -13866,7 +13888,8 @@
   "upc": "721332820073",
   "pos": "COCONUT WATER",
   "source": "drink tag close-ups 2026-10-21",
-  "msrp": "4.15"
+  "msrp": "4.15",
+  "cold": "fridge"
  },
  {
   "name": "Coconut Water",
@@ -13879,7 +13902,8 @@
   "upc": "853883003114",
   "pos": "COCONUT WATER THE ORIGINAL",
   "source": "drink cooler photos 2026-10-21",
-  "msrp": "6.49"
+  "msrp": "6.49",
+  "cold": "fridge"
  },
  {
   "name": "Coconut Water",
@@ -13892,7 +13916,8 @@
   "upc": "853883003008",
   "pos": "COCONUT WATER THE ORIGINAL",
   "source": "drink cooler photos 2026-10-21",
-  "msrp": "3.79"
+  "msrp": "3.79",
+  "cold": "fridge"
  },
  {
   "name": "Cod Liver Oil",
@@ -15808,7 +15833,8 @@
   "upc": "812475012309",
   "pos": "CRISP ALOE VERA JUICE DRINK APPLE + PEAR",
   "source": "drink cooler photos 2026-10-21",
-  "msrp": "2.95"
+  "msrp": "2.95",
+  "cold": "fridge"
  },
  {
   "name": "Crisps",
@@ -15897,7 +15923,8 @@
   "upc": "794376100142",
   "pos": "CRUSHED GINGER 16 FROZEN CUBES, GLUTEN FREE, VEGAN",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "4.79"
+  "msrp": "4.79",
+  "cold": "freezer"
  },
  {
   "name": "Crushed Turmeric",
@@ -15910,7 +15937,8 @@
   "upc": "794376100456",
   "pos": "CRUSHED TURMERIC 16 FROZEN CUBES, GLUTEN FREE, VEGAN",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "4.68"
+  "msrp": "4.68",
+  "cold": "freezer"
  },
  {
   "name": "Crystal Deodorant Mist",
@@ -15984,7 +16012,8 @@
   "upc": "850015096419",
   "pos": "CULTURE CUP PROBIOTIC ICE CREAM COOKIES & CREAM, A2/A2 DAIRY, 4 CUPS",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "10.95"
+  "msrp": "10.95",
+  "cold": "freezer"
  },
  {
   "name": "Culture Cup Probiotic Ice Cream",
@@ -15997,7 +16026,8 @@
   "upc": "850015096471",
   "pos": "CULTURE CUP PROBIOTIC ICE CREAM DARK CHOCOLATE HONEYCOMB CRUNCH, A2/A2 DAIRY, 4 CUPS",
   "source": "Alec tag close-up 2026-10-21",
-  "msrp": "10.95"
+  "msrp": "10.95",
+  "cold": "freezer"
  },
  {
   "name": "Culture Cup Probiotic Ice Cream",
@@ -16010,7 +16040,8 @@
   "upc": "850015096464",
   "pos": "CULTURE CUP PROBIOTIC ICE CREAM MADAGASCAR VANILLA BEAN, A2/A2 DAIRY, 4 CUPS",
   "source": "Alec tag close-up 2026-10-21",
-  "msrp": "10.95"
+  "msrp": "10.95",
+  "cold": "freezer"
  },
  {
   "name": "Cumin",
@@ -16685,7 +16716,8 @@
   "upc": "812827003085",
   "pos": "DAIRY FREE MANGO PINEAPPLE SORBETTO SMALL BATCH",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "8.75"
+  "msrp": "8.75",
+  "cold": "freezer"
  },
  {
   "name": "Dal Makhani",
@@ -17747,7 +17779,8 @@
   "upc": "38261857439",
   "pos": "DILL SAUERKRAUT NATURALLY FERMENTED, WITH DILL & GARLIC",
   "source": "refrigerated case photos 2026-10-21",
-  "msrp": "12.09"
+  "msrp": "12.09",
+  "cold": "fridge"
  },
  {
   "name": "Dill Seed",
@@ -17872,7 +17905,8 @@
   "upc": "42563019396",
   "pos": "DIPPED BITES MIXED BERRIES IN DARK & WHITE BELGIAN CHOCOLATE",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "11.12"
+  "msrp": "11.12",
+  "cold": "freezer"
  },
  {
   "name": "Dipped Bites",
@@ -17885,7 +17919,8 @@
   "upc": "42563019389",
   "pos": "DIPPED BITES RED RASPBERRIES IN DARK & WHITE BELGIAN CHOCOLATE",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "11.19"
+  "msrp": "11.19",
+  "cold": "freezer"
  },
  {
   "name": "Dipped Bites",
@@ -17898,7 +17933,8 @@
   "upc": "42563019372",
   "pos": "DIPPED BITES WHOLE STRAWBERRIES IN DARK & WHITE BELGIAN CHOCOLATE",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "11.19"
+  "msrp": "11.19",
+  "cold": "freezer"
  },
  {
   "name": "Dipped Salted Caramel Bars",
@@ -17911,7 +17947,8 @@
   "upc": "744473000302",
   "pos": "DIPPED SALTED CARAMEL BARS DAIRY FREE CASHEWMILK, 4 BARS",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "8.99"
+  "msrp": "8.99",
+  "cold": "freezer"
  },
  {
   "name": "Dish Liquid",
@@ -18635,7 +18672,8 @@
   "source": "refrigerated case photos 2026-10-21",
   "msrp": "34.99",
   "member_off": "3.00",
-  "member_until": "2026-12-29"
+  "member_until": "2026-12-29",
+  "cold": "fridge"
  },
  {
   "name": "Dr. Formulated Probiotics Once Daily Men's",
@@ -18678,7 +18716,8 @@
   "source": "GOL Once Daily Ultra tag close-up 2026-10-21",
   "msrp": "56.99",
   "member_off": "3.00",
-  "member_until": "2026-12-29"
+  "member_until": "2026-12-29",
+  "cold": "fridge"
  },
  {
   "name": "Dr. Formulated Probiotics Once Daily Women's",
@@ -18707,7 +18746,8 @@
   "source": "kids probiotic & multidophilus tag close-ups 2026-10-21",
   "msrp": "27.99",
   "member_off": "3.00",
-  "member_until": "2026-12-29"
+  "member_until": "2026-12-29",
+  "cold": "fridge"
  },
  {
   "name": "Dr. Formulated Probiotics Organic Kids+",
@@ -18722,7 +18762,8 @@
   "source": "kids probiotic & multidophilus tag close-ups 2026-10-21",
   "msrp": "27.99",
   "member_off": "3.00",
-  "member_until": "2026-12-29"
+  "member_until": "2026-12-29",
+  "cold": "fridge"
  },
  {
   "name": "Dr. Formulated Probiotics Organic Kids+",
@@ -18842,7 +18883,8 @@
   "shelf_price": "14.55",
   "upc": "50165",
   "pos": "DRIED BING CHERRIES",
-  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21"
+  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Dried Blueberries",
@@ -18854,7 +18896,8 @@
   "shelf_price": "20.99",
   "upc": "50012",
   "pos": "DRIED BLUEBERRIES",
-  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21"
+  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Drosera",
@@ -19502,7 +19545,8 @@
   "upc": "891627002542",
   "pos": "EGG & GREEN CHILE BURRITO CLEARANCE, WHILE SUPPLIES LAST",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "3.89"
+  "msrp": "3.89",
+  "cold": "freezer"
  },
  {
   "name": "Egg Fettuccine Noodles",
@@ -20165,7 +20209,8 @@
   "shelf_price": "2.94",
   "upc": "853585008400",
   "pos": "ENERGY SELTZER BLACKBERRY, ZERO CALORIES, UNSWEETENED",
-  "source": "drink cooler photos 2026-10-21"
+  "source": "drink cooler photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Energy Seltzer",
@@ -20177,7 +20222,8 @@
   "shelf_price": "2.94",
   "upc": "853585008417",
   "pos": "ENERGY SELTZER BLOOD ORANGE, ZERO CALORIES, UNSWEETENED",
-  "source": "drink cooler photos 2026-10-21"
+  "source": "drink cooler photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Energy Seltzer",
@@ -20189,7 +20235,8 @@
   "shelf_price": "2.94",
   "upc": "897351000427",
   "pos": "ENERGY SELTZER WILD BERRY, ZERO CALORIES, UNSWEETENED",
-  "source": "drink cooler photos 2026-10-21"
+  "source": "drink cooler photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Energy Supplement",
@@ -20215,7 +20262,8 @@
   "upc": "810047240587",
   "pos": "ENERGY+ MANGO SORBET, NATURAL CAFFEINE",
   "source": "drink cooler photos 2026-10-21",
-  "msrp": "3.59"
+  "msrp": "3.59",
+  "cold": "fridge"
  },
  {
   "name": "Energy+",
@@ -20228,7 +20276,8 @@
   "upc": "810047240891",
   "pos": "ENERGY+ PEACH MANDARIN, NATURAL CAFFEINE",
   "source": "drink cooler photos 2026-10-21",
-  "msrp": "3.59"
+  "msrp": "3.59",
+  "cold": "fridge"
  },
  {
   "name": "Enhanced Energy",
@@ -20695,7 +20744,8 @@
   "upc": "73472001530",
   "pos": "EZEKIEL 4:9 LOW SODIUM BREAD ORGANIC FLOURLESS SPROUTED GRAIN",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "9.26"
+  "msrp": "9.26",
+  "cold": "freezer"
  },
  {
   "name": "Ezekiel 4:9 Sesame Bread",
@@ -20708,7 +20758,8 @@
   "upc": "73472001233",
   "pos": "EZEKIEL 4:9 SESAME BREAD ORGANIC FLOURLESS SPROUTED GRAIN",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "9.39"
+  "msrp": "9.39",
+  "cold": "freezer"
  },
  {
   "name": "Ezekiel 4:9 Sprouted Grain Bread",
@@ -20721,7 +20772,8 @@
   "upc": "73472001202",
   "pos": "EZEKIEL 4:9 SPROUTED GRAIN BREAD ORGANIC FLOURLESS, ORIGINAL",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "9.39"
+  "msrp": "9.39",
+  "cold": "freezer"
  },
  {
   "name": "Ezekiel 4:9 Sprouted Grain Tortillas",
@@ -20734,7 +20786,8 @@
   "upc": "73472002001",
   "pos": "EZEKIEL 4:9 SPROUTED GRAIN TORTILLAS ORIGINAL, ORGANIC, 6 COUNT",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "6.15"
+  "msrp": "6.15",
+  "cold": "freezer"
  },
  {
   "name": "Fabric Softener Sheets",
@@ -20833,7 +20886,8 @@
   "shelf_price": "4.00",
   "upc": "50001",
   "pos": "FARM FRESH EGGS",
-  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21"
+  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Fast Food Enzymes",
@@ -21736,7 +21790,8 @@
   "upc": "76280048742",
   "pos": "MULTIDOPHILUS 3",
   "source": "kids probiotic & multidophilus tag close-ups 2026-10-21",
-  "msrp": "35.09"
+  "msrp": "35.09",
+  "cold": "fridge"
  },
  {
   "name": "French Press",
@@ -21810,7 +21865,8 @@
   "upc": "855312004037",
   "pos": "FRENCH-STYLE CASHEW CHEESE HERB GARLIC, CULTURED, VEGAN",
   "source": "refrigerated case photos 2026-10-21",
-  "msrp": "9.95"
+  "msrp": "9.95",
+  "cold": "fridge"
  },
  {
   "name": "Fresh Bee Pollen",
@@ -21822,7 +21878,8 @@
   "shelf_price": "15.86",
   "upc": "726635810813",
   "pos": "FRESH BEE POLLEN WHOLE GRANULES",
-  "source": "refrigerated case photos 2026-10-21"
+  "source": "refrigerated case photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Fresh Catch Fish Oil",
@@ -21885,7 +21942,8 @@
   "upc": "855019004019",
   "pos": "FRESH TOMATO & BASIL REFRIGERATE AFTER OPENING",
   "source": "pasta, canned goods & pasta sauce shelf photos 2026-10-21",
-  "msrp": "11.55"
+  "msrp": "11.55",
+  "cold": "fridge"
  },
  {
   "name": "Frizz Be Gone Hair Mask",
@@ -22580,7 +22638,8 @@
   "upc": "73472001417",
   "pos": "GENESIS 1:29 SPROUTED GRAIN & SEED BREAD ORGANIC FLOURLESS",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "10.79"
+  "msrp": "10.79",
+  "cold": "freezer"
  },
  {
   "name": "Georgia Peach Iced Tea",
@@ -22593,7 +22652,8 @@
   "upc": "855103006080",
   "pos": "GEORGIA PEACH ICED TEA ORGANIC",
   "source": "drink cooler photos 2026-10-21",
-  "msrp": "3.69"
+  "msrp": "3.69",
+  "cold": "fridge"
  },
  {
   "name": "Geranium",
@@ -23757,7 +23817,8 @@
   "upc": "17873705147",
   "pos": "GLUTEN-FREE CHICKEN POT PIE WHITE MEAT CHICKEN, MADE FROM SCRATCH GRAVY",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "5.85"
+  "msrp": "5.85",
+  "cold": "freezer"
  },
  {
   "name": "Glycerin Bar Soap",
@@ -23857,7 +23918,8 @@
   "upc": "855103006103",
   "pos": "GOLDEN HONEY GREEN TEA WITH GINSENG, ORGANIC",
   "source": "drink cooler photos 2026-10-21",
-  "msrp": "3.69"
+  "msrp": "3.69",
+  "cold": "fridge"
  },
  {
   "name": "Golden Milk",
@@ -23967,7 +24029,8 @@
   "upc": "897658001813",
   "pos": "GOOD ENERGY WILD BERRY, ZERO SUGAR",
   "source": "drink cooler photos 2026-10-21",
-  "msrp": "4.09"
+  "msrp": "4.09",
+  "cold": "fridge"
  },
  {
   "name": "Good Energy",
@@ -23980,7 +24043,8 @@
   "upc": "897658001776",
   "pos": "GOOD ENERGY WILD STRAWBERRY WATERMELON",
   "source": "drink cooler photos 2026-10-21",
-  "msrp": "4.09"
+  "msrp": "4.09",
+  "cold": "fridge"
  },
  {
   "name": "Good Mood Sleep PM",
@@ -24545,7 +24609,8 @@
   "upc": "850416002224",
   "pos": "GRILLED CHICKEN & CHEDDAR BURRITO 15G PROTEIN",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "3.59"
+  "msrp": "3.59",
+  "cold": "freezer"
  },
  {
   "name": "Grindelia",
@@ -25255,7 +25320,8 @@
   "upc": "856652006002",
   "pos": "HAWAIIAN VOLCANIC WATER NATURALLY ALKALINE",
   "source": "drink cooler photos 2026-10-21",
-  "msrp": "3.69"
+  "msrp": "3.69",
+  "cold": "fridge"
  },
  {
   "name": "Hawaiian Volcanic Water",
@@ -25267,7 +25333,8 @@
   "shelf_price": "1.79",
   "upc": "856652006019",
   "pos": "HAWAIIAN VOLCANIC WATER NATURALLY ALKALINE",
-  "source": "drink cooler photos 2026-10-21"
+  "source": "drink cooler photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Hawthorn",
@@ -26423,7 +26490,8 @@
   "upc": "855019004118",
   "pos": "HOME STYLE GRAVY REFRIGERATE AFTER OPENING",
   "source": "pasta, canned goods & pasta sauce shelf photos 2026-10-21",
-  "msrp": "11.55"
+  "msrp": "11.55",
+  "cold": "fridge"
  },
  {
   "name": "Homeopathy Home Kit",
@@ -27058,7 +27126,8 @@
   "shelf_price": "10.76",
   "upc": "886263000120",
   "pos": "I-BOOST HERBAL KRAUT ORGANIC, FERMENTED, PROBIOTIC",
-  "source": "refrigerated case photos 2026-10-21"
+  "source": "refrigerated case photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "IB Soothe-R",
@@ -27486,7 +27555,8 @@
   "upc": "860005695294",
   "pos": "INSTANT BOBA DRINK KIT STRAWBERRY, 4 DRINK PACKS, VEGAN, GLUTEN FREE",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "10.39"
+  "msrp": "10.39",
+  "cold": "freezer"
  },
  {
   "name": "Instant Coffee",
@@ -30366,7 +30436,8 @@
   "upc": "707415014010",
   "pos": "LAVASH FLATBREAD TRADITIONAL, 5 COUNT",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "5.29"
+  "msrp": "5.29",
+  "cold": "freezer"
  },
  {
   "name": "Lavash Flatbread",
@@ -30379,7 +30450,8 @@
   "upc": "707415014027",
   "pos": "LAVASH FLATBREAD WHOLE GRAIN & FLAX, 5 COUNT",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "5.29"
+  "msrp": "5.29",
+  "cold": "freezer"
  },
  {
   "name": "Lavender",
@@ -31273,7 +31345,8 @@
   "shelf_price": "12.32",
   "upc": "705875000048",
   "pos": "LIGNAN FLAX OIL ORGANIC, FRESH COLD PRESSED",
-  "source": "refrigerated case photos 2026-10-21"
+  "source": "refrigerated case photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Lignan Flax Oil",
@@ -31288,7 +31361,8 @@
   "source": "refrigerated case photos 2026-10-21",
   "msrp": "27.99",
   "member_off": "2.00",
-  "member_until": "2026-12-29"
+  "member_until": "2026-12-29",
+  "cold": "fridge"
  },
  {
   "name": "Lignan Flax Oil",
@@ -31303,7 +31377,8 @@
   "source": "refrigerated case photos 2026-10-21",
   "msrp": "52.99",
   "member_off": "2.00",
-  "member_until": "2026-12-29"
+  "member_until": "2026-12-29",
+  "cold": "fridge"
  },
  {
   "name": "Lime",
@@ -31955,7 +32030,8 @@
   "upc": "55991040863",
   "pos": "LITTLE BIG BREAD SPROUTED WHOLE GRAIN, THIN SLICED",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "6.49"
+  "msrp": "6.49",
+  "cold": "freezer"
  },
  {
   "name": "Liv-Gall Cleanse",
@@ -32374,7 +32450,8 @@
   "shelf_price": "9.89",
   "upc": "50020",
   "pos": "LOW SUGAR DRIED MANGO",
-  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21"
+  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Low Sugar Dried Papaya",
@@ -32386,7 +32463,8 @@
   "shelf_price": "9.95",
   "upc": "50022",
   "pos": "LOW SUGAR DRIED PAPAYA",
-  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21"
+  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Low Sugar Dried Pineapple",
@@ -32398,7 +32476,8 @@
   "shelf_price": "9.85",
   "upc": "50167",
   "pos": "LOW SUGAR DRIED PINEAPPLE",
-  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21"
+  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Low-Carb Classic Chili",
@@ -32906,7 +32985,8 @@
   "upc": "850034840017",
   "pos": "MADAGASCAN VANILLA BEAN ORGANIC PLANT-BASED FROZEN DESSERT",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "9.39"
+  "msrp": "9.39",
+  "cold": "freezer"
  },
  {
   "name": "Madagascar Vanilla",
@@ -34039,7 +34119,8 @@
   "upc": "860008379931",
   "pos": "MANGO 100% FRUIT POPS ORGANIC, 6 SERVINGS",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "12.35"
+  "msrp": "12.35",
+  "cold": "freezer"
  },
  {
   "name": "Mango Tango Fruit Bars",
@@ -34051,7 +34132,8 @@
   "shelf_price": "6.67",
   "upc": "42563019136",
   "pos": "MANGO TANGO FRUIT BARS MADE WITH REAL FRUIT, 4 BARS",
-  "source": "freezer door photos 2026-10-21"
+  "source": "freezer door photos 2026-10-21",
+  "cold": "freezer"
  },
  {
   "name": "Mangosteen",
@@ -34127,7 +34209,8 @@
   "upc": "862871000325",
   "pos": "MARGHERITA PIZZA STONE-FIRED CAULIFLOWER CRUST, GLUTEN FREE",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "12.09"
+  "msrp": "12.09",
+  "cold": "freezer"
  },
  {
   "name": "Margherita Pizza Sauce",
@@ -34153,7 +34236,8 @@
   "upc": "855019004002",
   "pos": "MARINARA SAUCE REFRIGERATE AFTER OPENING",
   "source": "pasta, canned goods & pasta sauce shelf photos 2026-10-21",
-  "msrp": "11.55"
+  "msrp": "11.55",
+  "cold": "fridge"
  },
  {
   "name": "Marine Collagen Peptides",
@@ -34285,7 +34369,8 @@
   "shelf_price": "14.94",
   "upc": "50004",
   "pos": "MARY'S TRAIL MIX",
-  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21"
+  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Masculini-T",
@@ -36491,7 +36576,8 @@
   "upc": "850019179767",
   "pos": "MOOD SPARKLING WATER GRAPEFRUIT TANGERINE, WITH MAGNESIUM & ADAPTOGENS",
   "source": "drink cooler photos 2026-10-21",
-  "msrp": "4.15"
+  "msrp": "4.15",
+  "cold": "fridge"
  },
  {
   "name": "Mood Sparkling Water",
@@ -36504,7 +36590,8 @@
   "upc": "850019179224",
   "pos": "MOOD SPARKLING WATER STRAWBERRY ROSE, WITH MAGNESIUM & ADAPTOGENS",
   "source": "drink cooler photos 2026-10-21",
-  "msrp": "4.15"
+  "msrp": "4.15",
+  "cold": "fridge"
  },
  {
   "name": "Mood Stabili-T",
@@ -36761,7 +36848,8 @@
   "shelf_price": "0.49",
   "upc": "71142000500",
   "pos": "MOUNTAIN SPRING WATER ",
-  "source": "drink cooler photos 2026-10-21"
+  "source": "drink cooler photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Mousse Air-Turbo Charged Hair Styling Foam",
@@ -37504,7 +37592,8 @@
   "pos": "MULTIDOPHILUS PROBIOTIC 12 STRAINS, 20 BILLION",
   "source": "refrigerated case photos 2026-10-21",
   "member_off": "2.00",
-  "member_until": "2026-12-29"
+  "member_until": "2026-12-29",
+  "cold": "fridge"
  },
  {
   "name": "Multidophilus Probiotic",
@@ -37519,7 +37608,8 @@
   "source": "refrigerated case photos 2026-10-21",
   "msrp": "38.99",
   "member_off": "2.00",
-  "member_until": "2026-12-29"
+  "member_until": "2026-12-29",
+  "cold": "fridge"
  },
  {
   "name": "Multigrain Bread",
@@ -37532,7 +37622,8 @@
   "upc": "620133000458",
   "pos": "MULTIGRAIN BREAD SOFT, GLUTEN FREE",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "6.79"
+  "msrp": "6.79",
+  "cold": "freezer"
  },
  {
   "name": "MultiSaurus",
@@ -37749,7 +37840,8 @@
   "source": "refrigerated case photos 2026-10-21",
   "msrp": "44.99",
   "member_off": "2.00",
-  "member_until": "2026-12-29"
+  "member_until": "2026-12-29",
+  "cold": "fridge"
  },
  {
   "name": "Mycrobiome Complete Probiotic",
@@ -37764,7 +37856,8 @@
   "source": "refrigerated case photos 2026-10-21",
   "msrp": "39.99",
   "member_off": "2.00",
-  "member_until": "2026-12-29"
+  "member_until": "2026-12-29",
+  "cold": "fridge"
  },
  {
   "name": "Mycrobiome Complete Probiotic",
@@ -37779,7 +37872,8 @@
   "source": "refrigerated case photos 2026-10-21",
   "msrp": "44.99",
   "member_off": "2.00",
-  "member_until": "2026-12-29"
+  "member_until": "2026-12-29",
+  "cold": "fridge"
  },
  {
   "name": "Mycrobiome Complete Probiotic",
@@ -37794,7 +37888,8 @@
   "source": "refrigerated case photos 2026-10-21",
   "msrp": "54.99",
   "member_off": "2.00",
-  "member_until": "2026-12-29"
+  "member_until": "2026-12-29",
+  "cold": "fridge"
  },
  {
   "name": "mykind Organics Ashwagandha",
@@ -38244,7 +38339,8 @@
   "upc": "707415025016",
   "pos": "NAAN FLATBREAD TRADITIONAL",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "5.79"
+  "msrp": "5.79",
+  "cold": "freezer"
  },
  {
   "name": "NAC",
@@ -38531,7 +38627,8 @@
   "shelf_price": "2.68",
   "upc": "747525200323",
   "pos": "NATURAL ARTESIAN WATER ALKALINE, PH 8.8-9.1",
-  "source": "drink cooler photos 2026-10-21"
+  "source": "drink cooler photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Natural Artesian Water",
@@ -38543,7 +38640,8 @@
   "shelf_price": "4.24",
   "upc": "747525200644",
   "pos": "NATURAL ARTESIAN WATER ALKALINE, PH 8.8-9.1",
-  "source": "drink cooler photos 2026-10-21"
+  "source": "drink cooler photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Natural Astaxanthin",
@@ -38799,7 +38897,8 @@
   "shelf_price": "3.47",
   "upc": "70960000129",
   "pos": "NATURAL SPRING WATER STILL, GLASS BOTTLE",
-  "source": "drink cooler photos 2026-10-21"
+  "source": "drink cooler photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "NaturAll Calm",
@@ -40374,7 +40473,8 @@
   "upc": "705875600132",
   "pos": "OMEGA-3 FISH OIL PI\u00d1A COLADA, 1,080 MG EPA/DHA",
   "source": "refrigerated case photos 2026-10-21",
-  "msrp": "39.99"
+  "msrp": "39.99",
+  "cold": "fridge"
  },
  {
   "name": "Omega-3 Fish Oil",
@@ -40387,7 +40487,8 @@
   "upc": "705875600040",
   "pos": "OMEGA-3 FISH OIL LEMON CREME, 1,240 MG",
   "source": "refrigerated case photos 2026-10-21",
-  "msrp": "39.99"
+  "msrp": "39.99",
+  "cold": "fridge"
  },
  {
   "name": "Omega-3 Fish Oil",
@@ -40400,7 +40501,8 @@
   "upc": "705875600101",
   "pos": "OMEGA-3 FISH OIL MANGO PEACH, 1,240 MG + VITAMIN D",
   "source": "refrigerated case photos 2026-10-21",
-  "msrp": "39.99"
+  "msrp": "39.99",
+  "cold": "fridge"
  },
  {
   "name": "Omega-3 Fish Oil",
@@ -40415,7 +40517,8 @@
   "source": "refrigerated case photos 2026-10-21",
   "msrp": "47.29",
   "member_off": "2.00",
-  "member_until": "2026-12-29"
+  "member_until": "2026-12-29",
+  "cold": "fridge"
  },
  {
   "name": "Omega-3 Fish Oil",
@@ -40430,7 +40533,8 @@
   "source": "refrigerated case photos 2026-10-21",
   "msrp": "47.29",
   "member_off": "2.00",
-  "member_until": "2026-12-29"
+  "member_until": "2026-12-29",
+  "cold": "fridge"
  },
  {
   "name": "Omega-3 Fish Oil",
@@ -40688,7 +40792,8 @@
   "upc": "33674157831",
   "pos": "OPTIMA FORTIFY PROBIOTIC ADVANCED CARE, GUT COMFORT",
   "source": "refrigerated case photos 2026-10-21",
-  "msrp": "39.99"
+  "msrp": "39.99",
+  "cold": "fridge"
  },
  {
   "name": "Optima Probiotic Ultra Potency",
@@ -40701,7 +40806,8 @@
   "upc": "33674157855",
   "pos": "OPTIMA PROBIOTIC ULTRA POTENCY FORTIFY 50+, 90 BILLION, COLON HEALTH",
   "source": "refrigerated case photos 2026-10-21",
-  "msrp": "52.49"
+  "msrp": "52.49",
+  "cold": "fridge"
  },
  {
   "name": "OptiZinc",
@@ -41255,7 +41361,8 @@
   "shelf_price": "27.29",
   "upc": "672299938854",
   "pos": "APRICOT SEEDS",
-  "source": "refrigerated case photos 2026-10-21"
+  "source": "refrigerated case photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Organic Apricots",
@@ -41267,7 +41374,8 @@
   "shelf_price": "8.93",
   "upc": "50009",
   "pos": "ORGANIC APRICOTS",
-  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21"
+  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Organic Apricots",
@@ -41279,7 +41387,8 @@
   "shelf_price": "14.75",
   "upc": "26938692001",
   "pos": "ORGANIC APRICOTS",
-  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21"
+  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Organic Arrabbiata Sauce",
@@ -41303,7 +41412,8 @@
   "shelf_price": "6.23",
   "upc": "50199",
   "pos": "ORGANIC BANANA COINS",
-  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21"
+  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Organic Banana Water",
@@ -41315,7 +41425,8 @@
   "shelf_price": "2.68",
   "upc": "42563019297",
   "pos": "ORGANIC BANANA WATER BLUEBERRY",
-  "source": "drink cooler photos 2026-10-21"
+  "source": "drink cooler photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Organic Banana Water",
@@ -41327,7 +41438,8 @@
   "shelf_price": "2.68",
   "upc": "42563019303",
   "pos": "ORGANIC BANANA WATER CHOCOLATE",
-  "source": "drink cooler photos 2026-10-21"
+  "source": "drink cooler photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Organic Banana Water",
@@ -41339,7 +41451,8 @@
   "shelf_price": "2.68",
   "upc": "42563019310",
   "pos": "ORGANIC BANANA WATER STRAWBERRY",
-  "source": "drink cooler photos 2026-10-21"
+  "source": "drink cooler photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Organic Basmati Rice",
@@ -41351,7 +41464,8 @@
   "shelf_price": "5.31",
   "upc": "860000472036",
   "pos": "ORGANIC BASMATI RICE 2 MICROWAVE POUCHES, READY IN 3 MINUTES",
-  "source": "freezer door photos 2026-10-21"
+  "source": "freezer door photos 2026-10-21",
+  "cold": "freezer"
  },
  {
   "name": "Organic Bean & Cheese Burrito",
@@ -41364,7 +41478,8 @@
   "upc": "850416002255",
   "pos": "ORGANIC BEAN & CHEESE BURRITO 12G PROTEIN, VEGETARIAN",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "3.95"
+  "msrp": "3.95",
+  "cold": "freezer"
  },
  {
   "name": "Organic Beef Bone Broth",
@@ -41390,7 +41505,8 @@
   "upc": "867624000218",
   "pos": "ORGANIC BEEF BONE BROTH GRASS-FED, TRADITIONAL RECIPE",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "11.85"
+  "msrp": "11.85",
+  "cold": "freezer"
  },
  {
   "name": "Organic Beef Bone Broth",
@@ -41416,7 +41532,8 @@
   "upc": "73490159015",
   "pos": "ORGANIC BEET JUICE BEET BERRY",
   "source": "drink cooler photos 2026-10-21",
-  "msrp": "4.69"
+  "msrp": "4.69",
+  "cold": "fridge"
  },
  {
   "name": "Organic Beet Juice",
@@ -41429,7 +41546,8 @@
   "upc": "73490159039",
   "pos": "ORGANIC BEET JUICE BEET LEMON GINGER",
   "source": "drink cooler photos 2026-10-21",
-  "msrp": "5.19"
+  "msrp": "5.19",
+  "cold": "fridge"
  },
  {
   "name": "Organic Beet Juice",
@@ -41442,7 +41560,8 @@
   "upc": "73490159022",
   "pos": "ORGANIC BEET JUICE BEET VEGGIE",
   "source": "drink cooler photos 2026-10-21",
-  "msrp": "5.19"
+  "msrp": "5.19",
+  "cold": "fridge"
  },
  {
   "name": "Organic Beet Powder",
@@ -41578,7 +41697,8 @@
   "shelf_price": "23.88",
   "upc": "50033",
   "pos": "ORGANIC BRAZIL NUTS",
-  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21"
+  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Organic Brown Jasmine Rice",
@@ -41604,7 +41724,8 @@
   "upc": "860000472029",
   "pos": "ORGANIC BROWN JASMINE RICE 2 MICROWAVE POUCHES, READY IN 3 MINUTES",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "6.25"
+  "msrp": "6.25",
+  "cold": "freezer"
  },
  {
   "name": "Organic Brown Rice Flour",
@@ -41666,7 +41787,8 @@
   "shelf_price": "8.22",
   "upc": "860004331575",
   "pos": "ORGANIC BUCKWHEAT SOURDOUGH BREAD LOAF MULTI-SEED, GLUTEN FREE",
-  "source": "freezer door photos 2026-10-21"
+  "source": "freezer door photos 2026-10-21",
+  "cold": "freezer"
  },
  {
   "name": "Organic Buckwheat Sourdough Bread Loaf",
@@ -41679,7 +41801,8 @@
   "upc": "860004331544",
   "pos": "ORGANIC BUCKWHEAT SOURDOUGH BREAD LOAF ORIGINAL, GLUTEN FREE, JUST 2 INGREDIENTS",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "10.85"
+  "msrp": "10.85",
+  "cold": "freezer"
  },
  {
   "name": "Organic Buckwheat Sourdough English Muffins",
@@ -41692,7 +41815,8 @@
   "upc": "860004331599",
   "pos": "ORGANIC BUCKWHEAT SOURDOUGH ENGLISH MUFFINS MULTI-SEED, GLUTEN FREE",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "10.85"
+  "msrp": "10.85",
+  "cold": "freezer"
  },
  {
   "name": "Organic Buckwheat Sourdough English Muffins",
@@ -41705,7 +41829,8 @@
   "upc": "860004331537",
   "pos": "ORGANIC BUCKWHEAT SOURDOUGH ENGLISH MUFFINS ORIGINAL, GLUTEN FREE, JUST 2 INGREDIENTS",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "10.85"
+  "msrp": "10.85",
+  "cold": "freezer"
  },
  {
   "name": "Organic Cacao",
@@ -41729,7 +41854,8 @@
   "shelf_price": "14.63",
   "upc": "50036",
   "pos": "ORGANIC CAJUN CASHEWS",
-  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21"
+  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Organic Capellini",
@@ -41754,7 +41880,8 @@
   "shelf_price": "13.59",
   "upc": "739446020067",
   "pos": "ORGANIC CASHEWS",
-  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21"
+  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Organic Castelvetrano Olives",
@@ -41861,7 +41988,8 @@
   "upc": "867624000201",
   "pos": "ORGANIC CHICKEN BONE BROTH FREE-RANGE, TRADITIONAL RECIPE",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "11.85"
+  "msrp": "11.85",
+  "cold": "freezer"
  },
  {
   "name": "Organic Chicken Cilantro & Lime Burrito",
@@ -41874,7 +42002,8 @@
   "upc": "850416002293",
   "pos": "ORGANIC CHICKEN CILANTRO & LIME BURRITO 12G PROTEIN",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "3.59"
+  "msrp": "3.59",
+  "cold": "freezer"
  },
  {
   "name": "Organic Chocolate Honey Patty",
@@ -41986,7 +42115,8 @@
   "shelf_price": "6.24",
   "upc": "850016249180",
   "pos": "ORGANIC COCONUT WATER THE ORIGINAL",
-  "source": "drink cooler photos 2026-10-21"
+  "source": "drink cooler photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Organic Coconut Water",
@@ -41998,7 +42128,8 @@
   "shelf_price": "6.50",
   "upc": "859078002153",
   "pos": "ORGANIC COCONUT WATER RAW, NO ADDED SUGAR",
-  "source": "drink cooler photos 2026-10-21"
+  "source": "drink cooler photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Organic Cordyceps",
@@ -42094,7 +42225,8 @@
   "shelf_price": "13.87",
   "upc": "50037",
   "pos": "ORGANIC CURRY CASHEWS",
-  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21"
+  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Organic Cut Green Beans",
@@ -42248,7 +42380,8 @@
   "shelf_price": "6.79",
   "upc": "50018",
   "pos": "ORGANIC DATE COCONUT ROLLS",
-  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21"
+  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Organic Date Pieces",
@@ -42260,7 +42393,8 @@
   "shelf_price": "8.09",
   "upc": "50017",
   "pos": "ORGANIC DATE PIECES",
-  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21"
+  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Organic Date Sugar",
@@ -42347,7 +42481,8 @@
   "shelf_price": "13.16",
   "upc": "50008",
   "pos": "ORGANIC DRIED APPLE RINGS",
-  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21"
+  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Organic Dried Mango",
@@ -42359,7 +42494,8 @@
   "shelf_price": "12.60",
   "upc": "50021",
   "pos": "ORGANIC DRIED MANGO",
-  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21"
+  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Organic Duopops",
@@ -42459,7 +42595,8 @@
   "shelf_price": "4.99",
   "upc": "733739062666",
   "pos": "FLAX SEED MEAL",
-  "source": "refrigerated case photos 2026-10-21"
+  "source": "refrigerated case photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Organic Flax Seeds",
@@ -42622,7 +42759,8 @@
   "shelf_price": "16.43",
   "upc": "50015",
   "pos": "ORGANIC GOJI BERRIES",
-  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21"
+  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Organic Golden Flax Seeds",
@@ -42658,7 +42796,8 @@
   "shelf_price": "11.99",
   "upc": "93966001600",
   "pos": "ORGANIC GROUND TURKEY FAMILY OF FARMS, HUMANELY RAISED",
-  "source": "freezer door photos 2026-10-21"
+  "source": "freezer door photos 2026-10-21",
+  "cold": "freezer"
  },
  {
   "name": "Organic Hair Cr\u00e8me",
@@ -42791,7 +42930,8 @@
   "shelf_price": "15.68",
   "upc": "50038",
   "pos": "ORGANIC HAZELNUTS",
-  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21"
+  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Organic Hemp Seed Hearts",
@@ -42828,7 +42968,8 @@
   "shelf_price": "5.31",
   "upc": "860000472012",
   "pos": "ORGANIC JASMINE RICE 2 MICROWAVE POUCHES, READY IN 3 MINUTES",
-  "source": "freezer door photos 2026-10-21"
+  "source": "freezer door photos 2026-10-21",
+  "cold": "freezer"
  },
  {
   "name": "Organic Jellybeans",
@@ -42865,7 +43006,8 @@
   "shelf_price": "5.93",
   "upc": "50027",
   "pos": "ORGANIC JUMBO THOMPSON RAISINS",
-  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21"
+  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Organic Just Cranberry Juice",
@@ -42915,7 +43057,8 @@
   "upc": "868138000442",
   "pos": "ORGANIC KOMBUCHA BLACKBERRY GRAPE",
   "source": "drink cooler photos 2026-10-21",
-  "msrp": "3.25"
+  "msrp": "3.25",
+  "cold": "fridge"
  },
  {
   "name": "Organic Kombucha",
@@ -42928,7 +43071,8 @@
   "upc": "868138000435",
   "pos": "ORGANIC KOMBUCHA PEACH",
   "source": "drink cooler photos 2026-10-21",
-  "msrp": "3.25"
+  "msrp": "3.25",
+  "cold": "fridge"
  },
  {
   "name": "Organic Kombucha",
@@ -42941,7 +43085,8 @@
   "upc": "868138000411",
   "pos": "ORGANIC KOMBUCHA RASPBERRY",
   "source": "drink cooler photos 2026-10-21",
-  "msrp": "3.25"
+  "msrp": "3.25",
+  "cold": "fridge"
  },
  {
   "name": "Organic Kombucha",
@@ -42954,7 +43099,8 @@
   "upc": "868138000428",
   "pos": "ORGANIC KOMBUCHA TROPICAL",
   "source": "drink cooler photos 2026-10-21",
-  "msrp": "3.25"
+  "msrp": "3.25",
+  "cold": "fridge"
  },
  {
   "name": "Organic Lemon Almonds",
@@ -42966,7 +43112,8 @@
   "shelf_price": "16.43",
   "upc": "50032",
   "pos": "ORGANIC LEMON ALMONDS",
-  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21"
+  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Organic Lion's Mane",
@@ -43248,7 +43395,8 @@
   "shelf_price": "16.43",
   "upc": "50007",
   "pos": "ORGANIC MIXED NUTS",
-  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21"
+  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Organic Moroccan Mint Green Tea",
@@ -43261,7 +43409,8 @@
   "upc": "855103006059",
   "pos": "ORGANIC MOROCCAN MINT GREEN TEA GLASS BOTTLE",
   "source": "drink cooler photos 2026-10-21",
-  "msrp": "4.15"
+  "msrp": "4.15",
+  "cold": "fridge"
  },
  {
   "name": "Organic Mung Beans",
@@ -43364,7 +43513,8 @@
   "upc": "853687004768",
   "pos": "ORGANIC PASSION FRUIT SORBETTER FUNCTIONAL SORBET",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "9.65"
+  "msrp": "9.65",
+  "cold": "freezer"
  },
  {
   "name": "Organic Pasta Sauce",
@@ -43414,7 +43564,8 @@
   "shelf_price": "16.28",
   "upc": "50039",
   "pos": "ORGANIC PECANS",
-  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21"
+  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Organic Penne Rigate",
@@ -43452,7 +43603,8 @@
   "shelf_price": "12.09",
   "upc": "50025",
   "pos": "ORGANIC PINEAPPLE RINGS",
-  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21"
+  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Organic Pinto Beans",
@@ -43477,7 +43629,8 @@
   "shelf_price": "6.69",
   "upc": "50016",
   "pos": "ORGANIC PITTED DATES",
-  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21"
+  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Organic Pitted Kalamata Olives",
@@ -43501,7 +43654,8 @@
   "shelf_price": "9.59",
   "upc": "50026",
   "pos": "ORGANIC PITTED PRUNES",
-  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21"
+  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Organic Pitted Prunes",
@@ -43713,7 +43867,8 @@
   "shelf_price": "13.43",
   "upc": "50193",
   "pos": "ORGANIC RAW ALMONDS",
-  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21"
+  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Organic Raw Cacao Powder",
@@ -43737,7 +43892,8 @@
   "shelf_price": "10.39",
   "upc": "50035",
   "pos": "ORGANIC RAW CASHEW PIECES",
-  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21"
+  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Organic Raw Pistachios",
@@ -43749,7 +43905,8 @@
   "shelf_price": "15.49",
   "upc": "50040",
   "pos": "ORGANIC RAW PISTACHIOS",
-  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21"
+  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Organic Raw Pumpkin Seeds",
@@ -43761,7 +43918,8 @@
   "shelf_price": "8.75",
   "upc": "50042",
   "pos": "ORGANIC RAW PUMPKIN SEEDS",
-  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21"
+  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Organic Raw Sesame Seeds",
@@ -43859,7 +44017,8 @@
   "shelf_price": "7.13",
   "upc": "31493317511",
   "pos": "ORGANIC ROCKY MOUNTAIN SOURDOUGH BREAD 0G SUGAR, VEGAN",
-  "source": "freezer door photos 2026-10-21"
+  "source": "freezer door photos 2026-10-21",
+  "cold": "freezer"
  },
  {
   "name": "Organic Rye Berries",
@@ -43896,7 +44055,8 @@
   "upc": "850036606109",
   "pos": "ORGANIC SKYR YOGURT PLAIN, ICELANDIC STYLE, LACTOSE FREE, 21G PROTEIN",
   "source": "refrigerated case photos 2026-10-21",
-  "msrp": "15.25"
+  "msrp": "15.25",
+  "cold": "fridge"
  },
  {
   "name": "Organic Snacking Pumpkin Seeds",
@@ -43974,7 +44134,8 @@
   "upc": "31493031592",
   "pos": "ORGANIC SPELT BREAD NON-GMO, VEGAN",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "9.29"
+  "msrp": "9.29",
+  "cold": "freezer"
  },
  {
   "name": "Organic Spot O' Honey Earl Grey Tea",
@@ -43987,7 +44148,8 @@
   "upc": "855103006066",
   "pos": "ORGANIC SPOT O' HONEY EARL GREY TEA GLASS BOTTLE",
   "source": "drink cooler photos 2026-10-21",
-  "msrp": "3.99"
+  "msrp": "3.99",
+  "cold": "fridge"
  },
  {
   "name": "Organic Sprouted Almonds",
@@ -43999,7 +44161,8 @@
   "shelf_price": "15.98",
   "upc": "50030",
   "pos": "ORGANIC SPROUTED ALMONDS",
-  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21"
+  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Organic Sprouted Pumpkin Seeds",
@@ -44011,7 +44174,8 @@
   "shelf_price": "10.43",
   "upc": "50182",
   "pos": "ORGANIC SPROUTED PUMPKIN SEEDS",
-  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21"
+  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Organic Sprouted Seed Mix",
@@ -44023,7 +44187,8 @@
   "shelf_price": "10.65",
   "upc": "50028",
   "pos": "ORGANIC SPROUTED SEED MIX",
-  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21"
+  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Organic Sprouted Sunflower Seeds",
@@ -44122,7 +44287,8 @@
   "shelf_price": "4.65",
   "upc": "50043",
   "pos": "ORGANIC SUNFLOWER SEEDS",
-  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21"
+  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Organic Super Greens",
@@ -44291,7 +44457,8 @@
   "shelf_price": "13.89",
   "upc": "51096",
   "pos": "ORGANIC TIERRA TRAIL MIX",
-  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21"
+  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Organic Tomato Basil Sauce",
@@ -44404,7 +44571,8 @@
   "shelf_price": "13.13",
   "upc": "50295",
   "pos": "ORGANIC TROPICAL PALEO TRAIL MIX",
-  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21"
+  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Organic Turkey Tail",
@@ -44428,7 +44596,8 @@
   "shelf_price": "6.24",
   "upc": "860000472098",
   "pos": "ORGANIC TURMERIC BASMATI RICE WITH CUMIN, 2 MICROWAVE POUCHES",
-  "source": "freezer door photos 2026-10-21"
+  "source": "freezer door photos 2026-10-21",
+  "cold": "freezer"
  },
  {
   "name": "Organic Vanilla Extract",
@@ -44507,7 +44676,8 @@
   "shelf_price": "11.93",
   "upc": "50005",
   "pos": "ORGANIC VERY BERRY MIX",
-  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21"
+  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Organic Virgin Coconut Oil",
@@ -44619,7 +44789,8 @@
   "shelf_price": "10.69",
   "upc": "50044",
   "pos": "ORGANIC WALNUTS",
-  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21"
+  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Organic Watermelon Juice",
@@ -44632,7 +44803,8 @@
   "upc": "73490158018",
   "pos": "ORGANIC WATERMELON JUICE CUCUMBER BASIL",
   "source": "drink cooler photos 2026-10-21",
-  "msrp": "5.19"
+  "msrp": "5.19",
+  "cold": "fridge"
  },
  {
   "name": "Organic Watermelon Juice",
@@ -44645,7 +44817,8 @@
   "upc": "73490158001",
   "pos": "ORGANIC WATERMELON JUICE LEMON CAYENNE",
   "source": "drink cooler photos 2026-10-21",
-  "msrp": "5.19"
+  "msrp": "5.19",
+  "cold": "fridge"
  },
  {
   "name": "Organic Whey Protein",
@@ -44672,7 +44845,8 @@
   "shelf_price": "5.31",
   "upc": "860000472005",
   "pos": "ORGANIC WHITE RICE 2 MICROWAVE POUCHES, READY IN 3 MINUTES",
-  "source": "freezer door photos 2026-10-21"
+  "source": "freezer door photos 2026-10-21",
+  "cold": "freezer"
  },
  {
   "name": "Organic White Rice Flour",
@@ -44696,7 +44870,8 @@
   "shelf_price": "10.98",
   "upc": "50019",
   "pos": "ORGANIC WHITE TURKISH FIGS",
-  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21"
+  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Organic Whole Flaxseed",
@@ -44756,7 +44931,8 @@
   "shelf_price": "13.13",
   "upc": "50034",
   "pos": "ORGANIC WHOLE RAW CASHEWS",
-  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21"
+  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Organic Wildflower Honey Matcha Tea",
@@ -44769,7 +44945,8 @@
   "upc": "855103006042",
   "pos": "ORGANIC WILDFLOWER HONEY MATCHA TEA GLASS BOTTLE",
   "source": "drink cooler photos 2026-10-21",
-  "msrp": "4.55"
+  "msrp": "4.55",
+  "cold": "fridge"
  },
  {
   "name": "Organic Yerba Mate",
@@ -44782,7 +44959,8 @@
   "upc": "850003797700",
   "pos": "ORGANIC YERBA MATE BLUEBERRY",
   "source": "drink cooler photos 2026-10-21",
-  "msrp": "3.85"
+  "msrp": "3.85",
+  "cold": "fridge"
  },
  {
   "name": "Organic Yerba Mate",
@@ -44795,7 +44973,8 @@
   "upc": "850003797724",
   "pos": "ORGANIC YERBA MATE LEMONADE",
   "source": "drink cooler photos 2026-10-21",
-  "msrp": "3.85"
+  "msrp": "3.85",
+  "cold": "fridge"
  },
  {
   "name": "Organic Yerba Mate",
@@ -44808,7 +44987,8 @@
   "upc": "850003797014",
   "pos": "ORGANIC YERBA MATE SPARKLING BLACKBERRY",
   "source": "drink cooler photos 2026-10-21",
-  "msrp": "3.85"
+  "msrp": "3.85",
+  "cold": "fridge"
  },
  {
   "name": "Organic Yerba Mate",
@@ -44820,7 +45000,8 @@
   "shelf_price": "3.27",
   "upc": "850003797281",
   "pos": "ORGANIC YERBA MATE SPARKLING CHERRY LIME, ZERO SUGAR",
-  "source": "drink cooler photos 2026-10-21"
+  "source": "drink cooler photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Organic Yerba Mate",
@@ -44833,7 +45014,8 @@
   "upc": "850003797304",
   "pos": "ORGANIC YERBA MATE SPARKLING ORANGE GINGER, ZERO SUGAR",
   "source": "drink cooler photos 2026-10-21",
-  "msrp": "3.49"
+  "msrp": "3.49",
+  "cold": "fridge"
  },
  {
   "name": "Organic Yerba Mate",
@@ -44846,7 +45028,8 @@
   "upc": "850003797007",
   "pos": "ORGANIC YERBA MATE SPARKLING RASPBERRY",
   "source": "drink cooler photos 2026-10-21",
-  "msrp": "3.49"
+  "msrp": "3.49",
+  "cold": "fridge"
  },
  {
   "name": "Organic Yerba Mate",
@@ -44859,7 +45042,8 @@
   "upc": "850003797267",
   "pos": "ORGANIC YERBA MATE SPARKLING WATERMELON MINT, ZERO SUGAR",
   "source": "drink cooler photos 2026-10-21",
-  "msrp": "3.49"
+  "msrp": "3.49",
+  "cold": "fridge"
  },
  {
   "name": "Organic Yerba Mate",
@@ -44872,7 +45056,8 @@
   "upc": "12000207846",
   "pos": "ORGANIC YERBA MATE BERRY BLUE",
   "source": "drink cooler photos 2026-10-21",
-  "msrp": "2.85"
+  "msrp": "2.85",
+  "cold": "fridge"
  },
  {
   "name": "Organic Yerba Mat\u00e9",
@@ -44995,7 +45180,8 @@
   "shelf_price": "14.99",
   "upc": "705875100274",
   "pos": "ORGANIC-FUEL OMEGA-3 FLAX CHIA COCONUT PROTEIN, ENERGY & FIBER",
-  "source": "refrigerated case photos 2026-10-21"
+  "source": "refrigerated case photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Organics Cough & Mucus Immune Syrup",
@@ -46737,7 +46923,8 @@
   "upc": "620133005996",
   "pos": "PIE CRUSTS GLUTEN FREE, VEGAN, 2 CRUSTS",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "7.29"
+  "msrp": "7.29",
+  "cold": "freezer"
  },
  {
   "name": "Pine Needle",
@@ -46798,7 +46985,8 @@
   "upc": "860008379924",
   "pos": "PINEAPPLE 100% FRUIT POPS ORGANIC, 6 SERVINGS",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "12.35"
+  "msrp": "12.35",
+  "cold": "freezer"
  },
  {
   "name": "Pita Bread",
@@ -46811,7 +46999,8 @@
   "upc": "707415035510",
   "pos": "PITA BREAD TRADITIONAL",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "5.79"
+  "msrp": "5.79",
+  "cold": "freezer"
  },
  {
   "name": "Pizza Sauce",
@@ -46934,7 +47123,8 @@
   "upc": "705875000390",
   "pos": "PLANT-BASED OMEGA-3 BLACKBERRY SMOOTHIE, 2,968 MG FROM FLAX OIL",
   "source": "refrigerated case photos 2026-10-21",
-  "msrp": "29.49"
+  "msrp": "29.49",
+  "cold": "fridge"
  },
  {
   "name": "Plant-Based Protein Shake",
@@ -46946,7 +47136,8 @@
   "shelf_price": "4.89",
   "upc": "859539007079",
   "pos": "PLANT-BASED PROTEIN SHAKE BERRY IMMUNITY, 20G PROTEIN, ORGANIC",
-  "source": "drink cooler photos 2026-10-21"
+  "source": "drink cooler photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Plant-Based Protein Shake",
@@ -46958,7 +47149,8 @@
   "shelf_price": "4.89",
   "upc": "859539007017",
   "pos": "PLANT-BASED PROTEIN SHAKE CACAO ESSENTIALS, 20G PROTEIN, ORGANIC",
-  "source": "drink cooler photos 2026-10-21"
+  "source": "drink cooler photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Plant-Based Protein Shake",
@@ -46970,7 +47162,8 @@
   "shelf_price": "4.89",
   "upc": "859539007130",
   "pos": "PLANT-BASED PROTEIN SHAKE CHOCOLATE FUDGE, 20G PROTEIN, ORGANIC",
-  "source": "drink cooler photos 2026-10-21"
+  "source": "drink cooler photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Plant-Based Protein Shake",
@@ -46982,7 +47175,8 @@
   "shelf_price": "4.89",
   "upc": "859539007048",
   "pos": "PLANT-BASED PROTEIN SHAKE MATCHA FUEL, 20G PROTEIN, ORGANIC",
-  "source": "drink cooler photos 2026-10-21"
+  "source": "drink cooler photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Plant-Based Protein Shake",
@@ -46994,7 +47188,8 @@
   "shelf_price": "4.89",
   "upc": "859539007000",
   "pos": "PLANT-BASED PROTEIN SHAKE SUPER CHAI FUEL, 20G PROTEIN, ORGANIC",
-  "source": "drink cooler photos 2026-10-21"
+  "source": "drink cooler photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Plant-Based Protein Shake",
@@ -47006,7 +47201,8 @@
   "shelf_price": "4.89",
   "upc": "859539007024",
   "pos": "PLANT-BASED PROTEIN SHAKE VANILLA DREAM, 20G PROTEIN, ORGANIC",
-  "source": "drink cooler photos 2026-10-21"
+  "source": "drink cooler photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Plant-Based Sprouted Barley Protein + Probiotics",
@@ -48076,7 +48272,8 @@
   "shelf_price": "2.49",
   "upc": "810063710293",
   "pos": "CLASSIC COLA 12OZ",
-  "source": "Coco Goods & Poppi shelf tag photos 2026-11-25"
+  "source": "Coco Goods & Poppi shelf tag photos 2026-11-25",
+  "cold": "fridge"
  },
  {
   "name": "Prebiotic Soda",
@@ -48088,7 +48285,8 @@
   "shelf_price": "2.49",
   "upc": "810063710309",
   "pos": "DOC POP PREBIOTIC SODA",
-  "source": "Coco Goods & Poppi shelf tag photos 2026-11-25"
+  "source": "Coco Goods & Poppi shelf tag photos 2026-11-25",
+  "cold": "fridge"
  },
  {
   "name": "Prebiotic Soda",
@@ -48101,7 +48299,8 @@
   "upc": "724190812877",
   "pos": "PREBIOTIC SODA ORANGE, 5G SUGAR",
   "source": "drink cooler photos 2026-10-21",
-  "msrp": "2.99"
+  "msrp": "2.99",
+  "cold": "fridge"
  },
  {
   "name": "Prebiotic Soda",
@@ -48114,7 +48313,8 @@
   "upc": "810063711931",
   "pos": "PREBIOTIC SODA PUNCH POP, 5G SUGAR",
   "source": "drink cooler photos 2026-10-21",
-  "msrp": "2.99"
+  "msrp": "2.99",
+  "cold": "fridge"
  },
  {
   "name": "Prebiotic Soda",
@@ -48127,7 +48327,8 @@
   "upc": "709586514894",
   "pos": "PREBIOTIC SODA RASPBERRY ROSE, 5G SUGAR",
   "source": "drink cooler photos 2026-10-21",
-  "msrp": "2.99"
+  "msrp": "2.99",
+  "cold": "fridge"
  },
  {
   "name": "Prebiotic Soda",
@@ -48140,7 +48341,8 @@
   "upc": "810063712471",
   "pos": "PREBIOTIC SODA SHIRLEY TEMPLE, 5G SUGAR",
   "source": "drink cooler photos 2026-10-21",
-  "msrp": "2.99"
+  "msrp": "2.99",
+  "cold": "fridge"
  },
  {
   "name": "Prebiotic Soda",
@@ -48153,7 +48355,8 @@
   "upc": "709586514856",
   "pos": "PREBIOTIC SODA STRAWBERRY LEMON, 5G SUGAR",
   "source": "drink cooler photos 2026-10-21",
-  "msrp": "2.99"
+  "msrp": "2.99",
+  "cold": "fridge"
  },
  {
   "name": "Prebiotic Soda",
@@ -48166,7 +48369,8 @@
   "upc": "709586514832",
   "pos": "PREBIOTIC SODA WATERMELON, 5G SUGAR",
   "source": "drink cooler photos 2026-10-21",
-  "msrp": "2.99"
+  "msrp": "2.99",
+  "cold": "fridge"
  },
  {
   "name": "Preggie Pop Drops",
@@ -48456,7 +48660,8 @@
   "shelf_price": "22.09",
   "upc": "33674068601",
   "pos": "PRIMADOPHILUS BIFIDUS PROBIOTIC",
-  "source": "refrigerated case photos 2026-10-21"
+  "source": "refrigerated case photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Primadophilus Probiotic",
@@ -48468,7 +48673,8 @@
   "shelf_price": "20.39",
   "upc": "33674068007",
   "pos": "PRIMADOPHILUS PROBIOTIC FOR HEALTHY DIGESTIVE FLORA",
-  "source": "refrigerated case photos 2026-10-21"
+  "source": "refrigerated case photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Primadophilus Probiotic",
@@ -48481,7 +48687,8 @@
   "upc": "33674068502",
   "pos": "PRIMADOPHILUS PROBIOTIC FOR HEALTHY DIGESTIVE FLORA",
   "source": "refrigerated case photos 2026-10-21",
-  "msrp": "40.99"
+  "msrp": "40.99",
+  "cold": "fridge"
  },
  {
   "name": "Primadophilus Reuteri",
@@ -48494,7 +48701,8 @@
   "upc": "33674142400",
   "pos": "PRIMADOPHILUS REUTERI PROBIOTIC, ONCE DAILY",
   "source": "refrigerated case photos 2026-10-21",
-  "msrp": "14.99"
+  "msrp": "14.99",
+  "cold": "fridge"
  },
  {
   "name": "Primadophilus Reuteri",
@@ -48506,7 +48714,8 @@
   "shelf_price": "29.74",
   "upc": "33674150245",
   "pos": "PRIMADOPHILUS REUTERI PROBIOTIC, ONCE DAILY",
-  "source": "refrigerated case photos 2026-10-21"
+  "source": "refrigerated case photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Primal Defense Ultra",
@@ -48573,7 +48782,8 @@
   "upc": "689481672106",
   "pos": "PROBIOTIC A2/A2 KEFIR PLAIN, ORGANIC, CLEARANCE WHILE SUPPLIES LAST",
   "source": "refrigerated case photos 2026-10-21",
-  "msrp": "7.65"
+  "msrp": "7.65",
+  "cold": "fridge"
  },
  {
   "name": "Probiotic Coconut Milk Kefir",
@@ -48586,7 +48796,8 @@
   "upc": "687408549838",
   "pos": "PROBIOTIC COCONUT MILK KEFIR ORIGINAL, ORGANIC, 100 TRILLION CFU",
   "source": "refrigerated case photos 2026-10-21",
-  "msrp": "7.65"
+  "msrp": "7.65",
+  "cold": "fridge"
  },
  {
   "name": "Probiotic Coconut Milk Kefir",
@@ -48598,7 +48809,8 @@
   "shelf_price": "6.50",
   "upc": "687408549845",
   "pos": "PROBIOTIC COCONUT MILK KEFIR VANILLA, ORGANIC, 100 TRILLION CFU",
-  "source": "refrigerated case photos 2026-10-21"
+  "source": "refrigerated case photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Probiotic Coconut Water",
@@ -48610,7 +48822,8 @@
   "shelf_price": "22.39",
   "upc": "897630002012",
   "pos": "PROBIOTIC COCONUT WATER SPARKLING BLUEBERRY BLACKBERRY, 100 BILLION CFU, 30 SERVINGS",
-  "source": "refrigerated case photos 2026-10-21"
+  "source": "refrigerated case photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Probiotic Coconut Water",
@@ -48623,7 +48836,8 @@
   "upc": "897630002029",
   "pos": "PROBIOTIC COCONUT WATER SPARKLING MANGO PINEAPPLE, 100 BILLION CFU, 30 SERVINGS",
   "source": "refrigerated case photos 2026-10-21",
-  "msrp": "26.95"
+  "msrp": "26.95",
+  "cold": "fridge"
  },
  {
   "name": "Probiotic Coconut Yogurt",
@@ -48636,7 +48850,8 @@
   "upc": "850007391058",
   "pos": "PROBIOTIC COCONUT YOGURT CHOCOLATE MOUSSE",
   "source": "refrigerated case photos 2026-10-21",
-  "msrp": "12.09"
+  "msrp": "12.09",
+  "cold": "fridge"
  },
  {
   "name": "Probiotic Coconut Yogurt",
@@ -48648,7 +48863,8 @@
   "shelf_price": "10.27",
   "upc": "850007391287",
   "pos": "PROBIOTIC COCONUT YOGURT HARVEST STRAWBERRY",
-  "source": "refrigerated case photos 2026-10-21"
+  "source": "refrigerated case photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Probiotic Defense",
@@ -48674,7 +48890,8 @@
   "upc": "855218008740",
   "pos": "PROBIOTIC KOMBUCHA BLACKBERRY, 0G ADDED SUGAR",
   "source": "drink cooler photos 2026-10-21",
-  "msrp": "3.35"
+  "msrp": "3.35",
+  "cold": "fridge"
  },
  {
   "name": "Probiotic Shot",
@@ -48687,7 +48904,8 @@
   "upc": "689481672175",
   "pos": "PROBIOTIC SHOT BERRY, CLEARANCE WHILE SUPPLIES LAST",
   "source": "refrigerated case photos 2026-10-21",
-  "msrp": "4.55"
+  "msrp": "4.55",
+  "cold": "fridge"
  },
  {
   "name": "Probiotic Shot",
@@ -48700,7 +48918,8 @@
   "upc": "689481672144",
   "pos": "PROBIOTIC SHOT CREAMY, CLEARANCE WHILE SUPPLIES LAST",
   "source": "refrigerated case photos 2026-10-21",
-  "msrp": "4.55"
+  "msrp": "4.55",
+  "cold": "fridge"
  },
  {
   "name": "Probiotic Shot",
@@ -48712,7 +48931,8 @@
   "shelf_price": "3.86",
   "upc": "689481672151",
   "pos": "PROBIOTIC SHOT VANILLA, 100 TRILLION CFU",
-  "source": "refrigerated case photos 2026-10-21"
+  "source": "refrigerated case photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Probiotic Soda",
@@ -48725,7 +48945,8 @@
   "upc": "850017346130",
   "pos": "PROBIOTIC SODA STRAWBERRY & RHUBARB",
   "source": "drink cooler photos 2026-10-21",
-  "msrp": "2.69"
+  "msrp": "2.69",
+  "cold": "fridge"
  },
  {
   "name": "Probiotic Soda",
@@ -48738,7 +48959,8 @@
   "upc": "850017346024",
   "pos": "PROBIOTIC SODA WATERMELON & LIME",
   "source": "drink cooler photos 2026-10-21",
-  "msrp": "2.69"
+  "msrp": "2.69",
+  "cold": "fridge"
  },
  {
   "name": "Probiotic Soda",
@@ -48751,7 +48973,8 @@
   "upc": "850017346031",
   "pos": "PROBIOTIC SODA WILD BERRIES & LIME",
   "source": "drink cooler photos 2026-10-21",
-  "msrp": "2.69"
+  "msrp": "2.69",
+  "cold": "fridge"
  },
  {
   "name": "Probiotic-10",
@@ -49050,7 +49273,8 @@
   "shelf_price": "2.68",
   "upc": "850064930016",
   "pos": "PROTEIN BAR PEANUT BUTTER CHOCOLATE CHIP, 15G PROTEIN",
-  "source": "refrigerated case photos 2026-10-21"
+  "source": "refrigerated case photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Protein Chips",
@@ -49113,7 +49337,8 @@
   "upc": "858148003144",
   "pos": "DARK CHOCOLATE PROTEIN",
   "source": "drink tag close-ups 2026-10-21",
-  "msrp": "5.95"
+  "msrp": "5.95",
+  "cold": "fridge"
  },
  {
   "name": "Protein Shake",
@@ -49126,7 +49351,8 @@
   "upc": "810088860478",
   "pos": "MATCHA LATTE PROTEIN",
   "source": "drink tag close-ups 2026-10-21",
-  "msrp": "5.95"
+  "msrp": "5.95",
+  "cold": "fridge"
  },
  {
   "name": "Protein Smoothie",
@@ -49597,7 +49823,8 @@
   "upc": "38261857361",
   "pos": "PURE KOSHER DILL PICKLES NATURALLY FERMENTED, CLOUDY BRINE",
   "source": "refrigerated case photos 2026-10-21",
-  "msrp": "13.25"
+  "msrp": "13.25",
+  "cold": "fridge"
  },
  {
   "name": "Pure Lemon Juice",
@@ -49723,7 +49950,8 @@
   "upc": "855019004033",
   "pos": "PUTTANESCA SAUCE REFRIGERATE AFTER OPENING",
   "source": "pasta, canned goods & pasta sauce shelf photos 2026-10-21",
-  "msrp": "11.55"
+  "msrp": "11.55",
+  "cold": "fridge"
  },
  {
   "name": "Pycnogenol",
@@ -50515,7 +50743,8 @@
   "upc": "658010116664",
   "pos": "5DAY MAX PRO BIOTIC",
   "source": "GOL 5-Day Max Care tag close-up 2026-10-21",
-  "msrp": "47.99"
+  "msrp": "47.99",
+  "cold": "fridge"
  },
  {
   "name": "RAW Probiotics Colon Care",
@@ -50541,7 +50770,8 @@
   "upc": "658010115650",
   "pos": "RAW PROBIOTICS MEN 85 BILLION, 31 STRAINS",
   "source": "refrigerated case photos 2026-10-21",
-  "msrp": "59.99"
+  "msrp": "59.99",
+  "cold": "fridge"
  },
  {
   "name": "RAW Probiotics Men 50 & Wiser",
@@ -50554,7 +50784,8 @@
   "upc": "658010115667",
   "pos": "RAW PROBIOTICS MEN 50 & WISER 85 BILLION, 32 STRAINS",
   "source": "refrigerated case photos 2026-10-21",
-  "msrp": "59.99"
+  "msrp": "59.99",
+  "cold": "fridge"
  },
  {
   "name": "RAW Probiotics Ultimate Care",
@@ -50593,7 +50824,8 @@
   "upc": "658010115674",
   "pos": "RAW PROBIOTICS WOMEN 85 BILLION, 32 STRAINS",
   "source": "refrigerated case photos 2026-10-21",
-  "msrp": "59.99"
+  "msrp": "59.99",
+  "cold": "fridge"
  },
  {
   "name": "RAW Probiotics Women 50 & Wiser",
@@ -50606,7 +50838,8 @@
   "upc": "658010115681",
   "pos": "RAW PROBIOTICS WOMEN 50 & WISER 85 BILLION, 33 STRAINS",
   "source": "refrigerated case photos 2026-10-21",
-  "msrp": "59.99"
+  "msrp": "59.99",
+  "cold": "fridge"
  },
  {
   "name": "Raw Shea Butter Body Lotion",
@@ -53029,7 +53262,8 @@
   "upc": "72609057006",
   "pos": "ROUND SAMMIES DAIRY FREE VANILLA BEAN, GLUTEN FREE, 4 SANDWICHES",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "10.89"
+  "msrp": "10.89",
+  "cold": "freezer"
  },
  {
   "name": "Royal Jelly",
@@ -53090,7 +53324,8 @@
   "upc": "857886006479",
   "pos": "RX FIT AID CREATINE SOUR GRAPE",
   "source": "drink tag close-ups 2026-10-21",
-  "msrp": "3.59"
+  "msrp": "3.59",
+  "cold": "fridge"
  },
  {
   "name": "RxOmega-3",
@@ -53391,7 +53626,8 @@
   "upc": "862315000263",
   "pos": "SALTED BUTTER 90% GRASS-FED, PASTURE-RAISED, 4 STICKS",
   "source": "refrigerated case photos 2026-10-21",
-  "msrp": "12.29"
+  "msrp": "12.29",
+  "cold": "fridge"
  },
  {
   "name": "Salted Caramel Extra Dark Chocolate Style Bar",
@@ -53731,7 +53967,8 @@
   "shelf_price": "10.75",
   "upc": "38261857477",
   "pos": "SAUERKRAUT NATURALLY FERMENTED, CABBAGE, WATER & SALT",
-  "source": "refrigerated case photos 2026-10-21"
+  "source": "refrigerated case photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Saw Palmetto",
@@ -55875,7 +56112,8 @@
   "upc": "855103006141",
   "pos": "SOUTHERN STRAWBERRY LEMONADE ORGANIC",
   "source": "drink cooler photos 2026-10-21",
-  "msrp": "3.49"
+  "msrp": "3.49",
+  "cold": "fridge"
  },
  {
   "name": "Sovereign Copper",
@@ -55914,7 +56152,8 @@
   "upc": "49568060323",
   "pos": "SOY-FREE VEGENAISE VEGAN, EGG FREE",
   "source": "refrigerated case photos 2026-10-21",
-  "msrp": "14.65"
+  "msrp": "14.65",
+  "cold": "fridge"
  },
  {
   "name": "Spaghetti",
@@ -55952,7 +56191,8 @@
   "upc": "850025765244",
   "pos": "SPARKLING FUNCTIONAL ENERGY BLACKBERRY LEMONADE",
   "source": "drink cooler photos 2026-10-21",
-  "msrp": "4.15"
+  "msrp": "4.15",
+  "cold": "fridge"
  },
  {
   "name": "Sparkling Water",
@@ -55964,7 +56204,8 @@
   "shelf_price": "1.74",
   "upc": "867139000260",
   "pos": "SPARKLING WATER GLASS BOTTLE, BUTTE FALLS, OR",
-  "source": "drink cooler photos 2026-10-21"
+  "source": "drink cooler photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Sparkling Water",
@@ -55976,7 +56217,8 @@
   "shelf_price": "2.85",
   "upc": "867139000253",
   "pos": "SPARKLING WATER GLASS BOTTLE, BUTTE FALLS, OR",
-  "source": "drink cooler photos 2026-10-21"
+  "source": "drink cooler photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Spearmint",
@@ -56541,7 +56783,8 @@
   "shelf_price": "1.74",
   "upc": "867139000222",
   "pos": "SPRING WATER GLASS BOTTLE, BUTTE FALLS, OR",
-  "source": "drink cooler photos 2026-10-21"
+  "source": "drink cooler photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Spring Water",
@@ -56553,7 +56796,8 @@
   "shelf_price": "2.99",
   "upc": "867139000215",
   "pos": "SPRING WATER GLASS BOTTLE, BUTTE FALLS, OR",
-  "source": "drink cooler photos 2026-10-21"
+  "source": "drink cooler photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Sprouted Quinoa Cacao Granola",
@@ -56605,7 +56849,8 @@
   "upc": "28833172503",
   "pos": "SPROUTED WHEAT FLAX & CHIA BREAD ORGANIC, THIN SLICED",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "8.55"
+  "msrp": "8.55",
+  "cold": "freezer"
  },
  {
   "name": "Sprouted Wheat Multigrain Bread",
@@ -56618,7 +56863,8 @@
   "upc": "28833120009",
   "pos": "SPROUTED WHEAT MULTIGRAIN BREAD ORGANIC",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "8.55"
+  "msrp": "8.55",
+  "cold": "freezer"
  },
  {
   "name": "Sprouted Wheat Sourdough Bread",
@@ -56631,7 +56877,8 @@
   "upc": "28833050306",
   "pos": "SPROUTED WHEAT SOURDOUGH BREAD ORGANIC",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "8.55"
+  "msrp": "8.55",
+  "cold": "freezer"
  },
  {
   "name": "Sprouting Jar",
@@ -56903,7 +57150,8 @@
   "upc": "850416002231",
   "pos": "STEAK & CHEDDAR BURRITO 15G PROTEIN",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "3.59"
+  "msrp": "3.59",
+  "cold": "freezer"
  },
  {
   "name": "Steel Cut Oats",
@@ -57162,7 +57410,8 @@
   "shelf_price": "2.99",
   "upc": "36192123548",
   "pos": "STRAWBERRY LEMONADE ORGANIC",
-  "source": "drink cooler photos 2026-10-21"
+  "source": "drink cooler photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Stress Ease Calm",
@@ -57942,7 +58191,8 @@
   "shelf_price": "3.61",
   "upc": "850021228118",
   "pos": "SUPER FRUIT WATER CACAO FRUIT, ELECTROLYTES, NO SUGAR ADDED",
-  "source": "drink cooler photos 2026-10-21"
+  "source": "drink cooler photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Super Fruit Water",
@@ -57954,7 +58204,8 @@
   "shelf_price": "3.61",
   "upc": "850021228910",
   "pos": "SUPER FRUIT WATER LIME, ELECTROLYTES, NO SUGAR ADDED",
-  "source": "drink cooler photos 2026-10-21"
+  "source": "drink cooler photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Super Fruit Water",
@@ -57966,7 +58217,8 @@
   "shelf_price": "3.61",
   "upc": "850021228095",
   "pos": "SUPER FRUIT WATER MANGO, ELECTROLYTES, NO SUGAR ADDED",
-  "source": "drink cooler photos 2026-10-21"
+  "source": "drink cooler photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Super Garlic Immune Formula",
@@ -58027,7 +58279,8 @@
   "shelf_price": "27.02",
   "upc": "76280905786",
   "pos": "SUPER MULTIDOPHILUS PROBIOTIC 24 STRAINS, 30 BILLION",
-  "source": "refrigerated case photos 2026-10-21"
+  "source": "refrigerated case photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Super Omega EPA",
@@ -58744,7 +58997,8 @@
   "shelf_price": "4.79",
   "upc": "50013",
   "pos": "SWEETENED DRIED CRANBERRIES",
-  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21"
+  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Symphytum officinale",
@@ -58841,7 +59095,8 @@
   "upc": "767532030089",
   "pos": "TANDOORI GARLIC NAAN 4 PIECES, BAKED IN CLAY OVEN",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "7.09"
+  "msrp": "7.09",
+  "cold": "freezer"
  },
  {
   "name": "Tandoori Naan",
@@ -58854,7 +59109,8 @@
   "upc": "767532030072",
   "pos": "TANDOORI NAAN 4 PIECES, BAKED IN CLAY OVEN",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "7.09"
+  "msrp": "7.09",
+  "cold": "freezer"
  },
  {
   "name": "Tangerine",
@@ -58903,7 +59159,8 @@
   "upc": "886263000076",
   "pos": "TAQUERIA MIX RAW FERMENTED PICKLES, PROBIOTIC",
   "source": "refrigerated case photos 2026-10-21",
-  "msrp": "10.49"
+  "msrp": "10.49",
+  "cold": "fridge"
  },
  {
   "name": "Target-Mins Calcium Magnesium Complex",
@@ -59482,7 +59739,8 @@
   "upc": "55991040160",
   "pos": "THE BIG 16 SPROUTED WHOLE GRAIN BREAD WITH 16 SEEDS & GRAINS",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "6.49"
+  "msrp": "6.49",
+  "cold": "freezer"
  },
  {
   "name": "The Capsule Machine",
@@ -60477,7 +60735,8 @@
   "upc": "705875000277",
   "pos": "TOTAL OMEGA ORANGE CREME, 2,400 MG OMEGA 3-6-9",
   "source": "refrigerated case photos 2026-10-21",
-  "msrp": "42.99"
+  "msrp": "42.99",
+  "cold": "fridge"
  },
  {
   "name": "Total Omega 3-6-9",
@@ -60527,7 +60786,8 @@
   "upc": "620133000540",
   "pos": "TRADITIONAL ENGLISH MUFFINS GLUTEN FREE, PEANUT, SOY & DAIRY FREE",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "8.49"
+  "msrp": "8.49",
+  "cold": "freezer"
  },
  {
   "name": "Traditional Pad Thai Rice Noodles",
@@ -60811,7 +61071,8 @@
   "upc": "855103006127",
   "pos": "TROPICAL MANGO GREEN TEA ORGANIC",
   "source": "drink cooler photos 2026-10-21",
-  "msrp": "3.69"
+  "msrp": "3.69",
+  "cold": "fridge"
  },
  {
   "name": "Tru H2 Molecular Hydrogen",
@@ -62212,7 +62473,8 @@
   "upc": "854934007204",
   "pos": "UNCURED PEPPERONI PIZZA STONE-FIRED CAULIFLOWER CRUST, GLUTEN FREE",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "12.15"
+  "msrp": "12.15",
+  "cold": "freezer"
  },
  {
   "name": "Underarm Deodorant Cream",
@@ -62262,7 +62524,8 @@
   "upc": "855103006134",
   "pos": "UPTOWN HALF & HALF ICED TEA + LEMONADE, ORGANIC",
   "source": "drink cooler photos 2026-10-21",
-  "msrp": "3.59"
+  "msrp": "3.59",
+  "cold": "fridge"
  },
  {
   "name": "Urgent Rescue Mega Vita-C",
@@ -62683,7 +62946,8 @@
   "upc": "873799008485",
   "pos": "VEGAN OAT BREAD GLUTEN, DAIRY, EGG, NUT & SOY FREE",
   "source": "freezer door photos 2026-10-21",
-  "msrp": "11.49"
+  "msrp": "11.49",
+  "cold": "freezer"
  },
  {
   "name": "Vegetable Glycerin",
@@ -65654,7 +65918,8 @@
   "shelf_price": "5.55",
   "upc": "39978023308",
   "pos": "FLAXSEED MEAL",
-  "source": "refrigerated case photos 2026-10-21"
+  "source": "refrigerated case photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Whole Ground Flaxseed Meal",
@@ -65666,7 +65931,8 @@
   "shelf_price": "8.35",
   "upc": "39978033307",
   "pos": "FLAXSEED MEAL",
-  "source": "refrigerated case photos 2026-10-21"
+  "source": "refrigerated case photos 2026-10-21",
+  "cold": "fridge"
  },
  {
   "name": "Whole Psyllium Husks",
@@ -65761,7 +66027,8 @@
   "upc": "859977005064",
   "pos": "WHOLE-MILK COTTAGE CHEESE CLASSIC",
   "source": "refrigerated case photos 2026-10-21",
-  "msrp": "9.29"
+  "msrp": "9.29",
+  "cold": "fridge"
  },
  {
   "name": "Wild Blend Gourmet Rice",
@@ -67241,7 +67508,8 @@
   "upc": "850014216320",
   "pos": "ZERO ENERGY DRINK BERRY, ZERO ARTIFICIAL SWEETENERS",
   "source": "drink cooler photos 2026-10-21",
-  "msrp": "2.95"
+  "msrp": "2.95",
+  "cold": "fridge"
  },
  {
   "name": "Zero Energy Drink",
@@ -67254,7 +67522,8 @@
   "upc": "850014216344",
   "pos": "ZERO ENERGY DRINK CHERRY WATERMELON, ZERO ARTIFICIAL SWEETENERS",
   "source": "drink cooler photos 2026-10-21",
-  "msrp": "2.95"
+  "msrp": "2.95",
+  "cold": "fridge"
  },
  {
   "name": "Zero Energy Drink",
@@ -67267,7 +67536,8 @@
   "upc": "850014216368",
   "pos": "ZERO ENERGY DRINK STRAWBERRY LEMONADE, ZERO ARTIFICIAL SWEETENERS",
   "source": "drink cooler photos 2026-10-21",
-  "msrp": "2.95"
+  "msrp": "2.95",
+  "cold": "fridge"
  },
  {
   "name": "Zero Sugar Extra Ginger Beer",

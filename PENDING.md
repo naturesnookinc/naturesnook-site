@@ -90,3 +90,4 @@ Larger YumEarth Vitamin C Pops picture; Country Prime snack sticks; Justin's 2-c
 - Add photos: `python3 tools/photo_lib.py UPC front file`; replaced pictures need a bump in data/photo_ver.json.
 - Build in background (foreground limit 120 s): `rm -f /tmp/done; (python3 tools/rebuild.py >/tmp/rb.log 2>&1 && python3 tools/seo.py >/tmp/seo.log 2>&1; echo $? >/tmp/done) & sleep 100; cat /tmp/done`
 - Commit with the Co-Authored-By and Claude-Session trailers, push `git push -q origin HEAD:main`, then check origin matches HEAD and the tree is clean.
+Dec 10 2026: product view now says "Kept cold: you'll find this in the refrigerator" on 203 refrigerated items (drink cooler, refrigerated case, refrigerated bulk, items labeled Refrigerated) and "in the freezer" on 67 freezer items (`cold` field).
