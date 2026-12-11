@@ -43,7 +43,8 @@ try: _ver=json.load(open(ROOT+'data/photo_ver.json'))
 except Exception: _ver={}
 def _fast(u,k,d): return f'photo_lib/{d}/{u}-{k}.webp'+(f'?v={_ver[u]}' if u in _ver else '')  # data/photo_ver.json {UPC: n}: bump n after REPLACING a picture so browsers fetch the new one
 onsite={x['upc'] for x in p}; n=0
-ph['_thumbs']={}; ph['_strip']={}; ph['_facts']={}  # rebuilt from the library each time so removed pictures don't linger
+ph['_thumbs']={}; ph['_strip']={}; ph['_facts']={}
+for _k in [k for k in ph if not k.startswith('_')]: del ph[_k]  # drop pictures of removed/renamed products  # rebuilt from the library each time so removed pictures don't linger
 for u in onsite:
     if f'{u}-front.webp' in lib:
         ks=[k for k in ('front','back','alt2','alt3','alt4','alt5') if f'{u}-{k}.webp' in lib]
@@ -63,7 +64,7 @@ print('photo library attached to',n,'products')
 if os.path.exists(ROOT+'data/facts.json'):
     h=open(ROOT+'index.html').read()
     m=re.search(r'(<script id="photo-data" type="application/json">)(.*?)(</script>)',h,re.S)
-    ph=json.loads(m.group(2)); fd=ph.setdefault('_factsData',{})
+    ph=json.loads(m.group(2)); fd=ph['_factsData']={}
     fx=json.load(open(ROOT+'data/facts.json')); fd.update({u:v for u,v in fx.items() if u in onsite})
     h=h[:m.start(2)]+json.dumps(ph,separators=(',',':'),ensure_ascii=False).replace('</','<\\/')+h[m.end(2):]
     open(ROOT+'index.html','w').write(h)

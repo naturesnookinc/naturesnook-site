@@ -1012,7 +1012,7 @@
   "dept": "Vitamins & Supplements",
   "price": "19.99",
   "shelf_price": "19.99",
-  "upc": "7337390301087",
+  "upc": "733739030108",
   "pos": "7-KETO 25MG 90 VCAPS",
   "source": "metabolic support shelf photos 2026-10-15",
   "msrp": "24.99"
@@ -6739,6 +6739,18 @@
   "upc": "371400702017",
   "pos": "BIOALLERS MOLD YEAST DUST",
   "source": "allergy, cold & respiratory shelf photos 2026-10-16"
+ },
+ {
+  "name": "bioAllers Tree Pollen",
+  "variant": "Homeopathic liquid drops",
+  "form": "1 fl oz",
+  "brand": "Natural Care",
+  "dept": "Homeopathic",
+  "price": "13.59",
+  "shelf_price": "13.59",
+  "upc": "371400707012",
+  "pos": "TREE POLLEN 1 OZ",
+  "source": "shelf tag photo 2026-12-11"
  },
  {
   "name": "BioCoenzymated 5-MTHF",

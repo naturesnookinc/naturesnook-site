@@ -99380,7 +99380,7 @@
   "other": "Certified organic cane alcohol (60-70%). Gluten-Free.",
   "notes": "Fresh (undried) herb. Extraction rate 467 mg fresh herb per 0.7 ml. Fresh herb / menstruum ratio: 1:1.5."
  },
- "7337390301087": {
+ "733739030108": {
   "title": "Supplement Facts",
   "by": "NOW Foods, Bloomingdale, IL",
   "serving": "4 Veg Capsules",
@@ -101890,7 +101890,7 @@
  },
  "306969306048": {
   "title": "Drug Facts",
-  "by": "Boiron Inc., Newtown Square, PA 19073.",
+  "by": "Made in France. Distributed by Boiron Inc., Newtown Square, PA 19073.",
   "serving": "",
   "servings": "",
   "rows": [
@@ -101973,7 +101973,19 @@
     0
    ],
    [
-    "Inactive ingredients are printed on the side of the box. *Claims based on traditional homeopathic practice, not accepted medical evidence. Not FDA evaluated.",
+    "<b>Other information</b> Do not use if glued carton end flaps are open or if the blister seal is broken. Store below 86°F (30°C).",
+    "",
+    "",
+    0
+   ],
+   [
+    "<b>Inactive ingredients</b> croscarmellose sodium, lactose, magnesium stearate.",
+    "",
+    "",
+    0
+   ],
+   [
+    "*Claims based on traditional homeopathic practice, not accepted medical evidence. Not FDA evaluated.",
     "",
     "",
     0
@@ -104331,5 +104343,126 @@
   "other": "Organic Glycerin, Distilled Water. Flower Essences: Aspen Flower, Cherry Plum Flower, Impatiens Flower, Mimulus Flower, Rock Rose Flower, Star of Bethlehem Flower, Vervain Flower.",
   "by": "Herb Lore",
   "notes": "Alcohol free."
+ },
+ "371400707012": {
+  "title": "Drug Facts",
+  "by": "NaturalCare, Park City, UT 84098 USA. Mfd. for Nutraceutical Corp.",
+  "serving": "",
+  "servings": "",
+  "rows": [
+   [
+    "<b>Active ingredients</b>",
+    "<b>Purpose</b>",
+    "",
+    0
+   ],
+   [
+    "Adrenalinum 6X",
+    "decongestant",
+    "",
+    0
+   ],
+   [
+    "Allium cepa 6X, Arsenicum iodatum 6X, Euphrasia officinalis 6X, Sabadilla 6X, Sanguinaria canadensis 6X",
+    "relieves allergy symptoms",
+    "",
+    0
+   ],
+   [
+    "Histaminum hydrochloricum 12X",
+    "antihistamine",
+    "",
+    0
+   ],
+   [
+    "Acer negundo (box elder), Acer rubrum (maple), Ailanthus altissima (tree of heaven), Alnus rhombifolia (alder), Betula nigra (birch), Cedar, Mountain, Carya tomentosa (hickory), Fraxinus americana (ash), Juniper, Utah, Juniper, Western, Juniper, Rocky Mountain, Juniper, Oneseed, Juniper, Pinchot, Juniperus virginiana, Ligustrum (privet), Liquidambar styraciflua (sweet gum), Morus alba (mulberry), Pinus strobus (pine), Populus deltoides (cottonwood), Quercus rubra (oak), Salix nigra (willow), each 12X",
+    "assist with the management of allergy symptoms",
+    "",
+    0
+   ],
+   [
+    "<b>Uses*</b> May help temporarily relieve allergy symptoms: congestion, headache, itchy, watery eyes, sneezing.",
+    "",
+    "",
+    0
+   ],
+   [
+    "<b>Stop use and ask a doctor if</b> symptoms do not improve in 5 days or new symptoms appear; you are an asthma sufferer with severe allergies.",
+    "",
+    "",
+    0
+   ],
+   [
+    "<b>If pregnant or breast-feeding,</b> ask a health professional before use.",
+    "",
+    "",
+    0
+   ],
+   [
+    "<b>Keep out of reach of children.</b> In case of overdose, get medical help or contact a Poison Control Center right away.",
+    "",
+    "",
+    0
+   ],
+   [
+    "<b></b> Directions and inactive ingredients continue on the side of the box. *Claims based on traditional homeopathic practice, not accepted medical evidence. Not FDA evaluated.",
+    "",
+    "",
+    0
+   ]
+  ]
+ },
+ "97467080287": {
+  "title": "Supplement Facts",
+  "serving": "3 Tablets",
+  "servings": "30",
+  "rows": [
+   [
+    "Vitamin C (as ascorbic acid)",
+    "45 mg",
+    "50%",
+    0
+   ],
+   [
+    "Calcium (as citrate)",
+    "100 mg",
+    "8%",
+    0
+   ],
+   [
+    "Magnesium (as citrate)",
+    "50 mg",
+    "12%",
+    0
+   ],
+   [
+    "Potassium (potassium citrate)",
+    "225 mg",
+    "5%",
+    0
+   ],
+   [
+    "Potassium-Rich Whole Food and Nutrient Blend (parsley, Algas calcareas‡, green tea, baobab [Adansonia digitata], banana, green pepper, carrot, acerola‡, rice protein‡)",
+    "1300 mg",
+    "†",
+    1
+   ],
+   [
+    "FIRST DAY™ Healthy Immune Response Blend: Green Tea (std. 95% [47.5 mg] polyphenols, 40% [20 mg] EGCG), Açai Fruit (std. concentrate), Turmeric (std. 95% [23.75 mg] curcuminoids), Rhodiola rosea Extract (std. 15% [3.75 mg] polyphenols, 3% [0.75 mg] rosavins, 1% [0.25 mg] salidroside), Grape Skin Extract (std. 40% [10 mg] polyphenols, 10% [2.5 mg] trans-resveratrol), Olive Fruit (std. 10% [1.7 mg] hydroxytyrosol), Coenzyme Q10 (ubiquinone), Thione Complex™ Proprietary Blend (L-Glutathione, Grape Seed Extract, Selenium [as selenomethionine]), Flamxyl™ Live Enzyme Matrix (Serrapeptase [fibrinolytic protease enzyme], bromelain)",
+    "210 mg",
+    "†",
+    1
+   ],
+   [
+    "PentaTrol® Brand 5-Tier Trans-Resveratrol (from Polygonum cuspidatum extract, grape juice [Vitis vinifera fruit])",
+    "100 mg",
+    "†",
+    1
+   ]
+  ],
+  "foot": "† Daily Value not established. ‡ Organic.",
+  "other": "",
+  "by": "Natural Organics, Inc., makers of NaturesPlus, 9500 New Horizons Blvd., Amityville, NY 11701",
+  "notes": "Other ingredients are printed on the back of the peel-back label. Keep tightly closed in a cool, dry place. Keep out of reach of children."
  }
 }
