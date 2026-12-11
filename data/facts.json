@@ -101448,5 +101448,46 @@
   "foot": "",
   "other": "Skipjack Tuna (<i>Katsuwonus pelamis</i>), Olive Oil, Water, Sea Salt.",
   "notes": "Solid light, in olive oil. Net wt 2.8 oz (80 g). Pole & line caught. Contains fish (tuna)."
+ },
+ "768990016066": {
+  "title": "Supplement Facts",
+  "serving": "2 Soft Gels",
+  "servings": "30",
+  "rows": [
+   [
+    "Calories",
+    "10",
+    "",
+    0
+   ],
+   [
+    "Total Fat",
+    "1 g",
+    "1%",
+    0
+   ],
+   [
+    "Total Omega-3s◊",
+    "715 mg",
+    "†",
+    1
+   ],
+   [
+    "EPA (Eicosapentaenoic Acid)",
+    "195 mg",
+    "†",
+    0
+   ],
+   [
+    "DHA (Docosahexaenoic Acid)",
+    "390 mg",
+    "†",
+    0
+   ]
+  ],
+  "foot": "** Percent Daily Values are based on a 2,000 calorie diet. † Daily Value not established. ◊ Includes EPA, DHA, and Other Omega-3s in triglyceride form (TG).",
+  "other": "Marine alga oil (Schizochytrium sp. extract, high-oleic sunflower oil), rosemary extract (a natural preservative), natural mixed tocopherols (antioxidants), ascorbyl palmitate, soft gel capsule (modified cornstarch, glycerin, carrageenan, sorbitol, water, carob color).",
+  "by": "Distributed by Nordic Naturals, Inc., Watsonville, CA 95076. Algae oil produced in the U.S. Manufactured in the U.S.",
+  "notes": "No gluten, milk derivatives, or synthetic dyes."
  }
 }
