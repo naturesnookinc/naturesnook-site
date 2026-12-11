@@ -2,6 +2,8 @@
 Called by tools/seo.py. Only products with a front photo get a page (no thin pages).
 Pages state what is on the label: name, brand, size, ingredients/facts, our shelf price. No health claims,
 no stock claims, no rating/review markup. Homeopathics and disease-implying names are skipped."""
+import re as _re
+def _strip(t): return _re.sub(r'<[^>]+>', '', t)
 import json, os, re, html, shutil, datetime
 
 e = html.escape
@@ -45,7 +47,7 @@ def build_all(root, site, P, CSS, FOOT, FDA, SKIP):
         f = facts.get(u)
         ft = ''
         if f:
-            rows = ''.join(f'<tr><td>{e(r[0])}</td><td>{e(r[1])}</td><td>{e(r[2])}</td></tr>' for r in f.get('rows', []))
+            rows = ''.join(f'<tr><td>{e(_strip(r[0]))}</td><td>{e(_strip(r[1]))}</td><td>{e(r[2])}</td></tr>' for r in f.get('rows', []))
             ft = f'<h2>{e(f.get("title","Label details"))}</h2>'
             if f.get('serving'):
                 ft += f'<p>Serving size: {e(f["serving"])}{(" &middot; Servings per container: " + e(f["servings"])) if f.get("servings") else ""}</p>'
