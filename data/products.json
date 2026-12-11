@@ -4228,7 +4228,7 @@
  },
  {
   "name": "Ashwagandha",
-  "variant": "Max strength adaptogen blend, 1200 mg",
+  "variant": "Adaptogen blend, 600 mg KSM-66 per 2 capsules",
   "form": "60 capsules",
   "brand": "Zhou",
   "dept": "Vitamins & Supplements",
@@ -4343,7 +4343,7 @@
  {
   "name": "Astaxanthin",
   "variant": "10 mg, healthy eyes & skin",
-  "form": "Dietary supplement \u00b7 60 softgels",
+  "form": "Dietary supplement \u00b7 60 VegCaps",
   "brand": "KAL",
   "dept": "Vitamins & Supplements",
   "price": "41.13",
@@ -14726,7 +14726,7 @@
  {
   "name": "Complete Protein",
   "variant": "Vanilla, 100% vegan protein",
-  "form": "18 oz",
+  "form": "19.9 oz",
   "brand": "Zhou",
   "dept": "Vitamins & Supplements",
   "price": "37.39",
@@ -16408,7 +16408,7 @@
  {
   "name": "D-3",
   "variant": "125 mcg (5000 IU)",
-  "form": "Dietary supplement \u00b7 60 softgels",
+  "form": "Dietary supplement \u00b7 60 tablets",
   "brand": "KAL",
   "dept": "Vitamins & Supplements",
   "price": "9.94",
@@ -52456,19 +52456,6 @@
   "msrp": "38.59",
   "member_off": "2.00",
   "member_until": "2026-12-29"
- },
- {
-  "name": "Resveratrol",
-  "variant": "Standardized to 50% trans-resveratrol",
-  "form": "Dietary supplement \u00b7 60 capsules",
-  "brand": "Zhou",
-  "dept": "Vitamins & Supplements",
-  "price": "27.28",
-  "shelf_price": "27.28",
-  "upc": "859805006225",
-  "pos": "",
-  "source": "Eye, antioxidant & CoQ10 aisle photos 2026-10-15",
-  "msrp": "32.09"
  },
  {
   "name": "Resveratrol",
