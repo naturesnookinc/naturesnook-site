@@ -16,7 +16,7 @@ def load_white(src):
 def whiten(a):
     h, w = a.shape[:2]; b = 6
     border = np.concatenate([a[:b].reshape(-1, 3), a[-b:].reshape(-1, 3), a[:, :b].reshape(-1, 3), a[:, -b:].reshape(-1, 3)])
-    bg = np.percentile(border, 60, axis=0)                      # backdrop colour
+    bg = np.percentile(border, 90, axis=0)                      # backdrop colour (brightest part of the edge, so a product touching the edge does not get washed out)
     out = np.clip(a * (255.0 / np.maximum(bg, 1)), 0, 255)      # levels: backdrop -> white, product kept whole
     near = (out.min(axis=2) >= 232).astype(np.uint8)            # leftover vignette, only where connected to the edge
     mask = np.zeros((h + 2, w + 2), np.uint8); reach = np.zeros((h, w), np.uint8)

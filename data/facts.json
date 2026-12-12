@@ -107215,5 +107215,28 @@
   "other": "Certified organic cane alcohol (61-71%) & distilled water.",
   "by": "Herb Pharm, Williams, OR 97544. Certified organic by Organic Certifiers.",
   "notes": "Gluten free. Extraction rate 175 mg herb per 0.7 ml. Dry herb / menstruum ratio 1:4."
+ },
+ "90700032265": {
+  "title": "Supplement Facts",
+  "serving": "0.7 ml",
+  "servings": "about 42",
+  "rows": [
+   [
+    "Total Carbohydrate",
+    "<1 g",
+    "<1%",
+    0
+   ],
+   [
+    "Ashwagandha root (Withania somnifera) extract, certified organic",
+    "833 mg",
+    "†",
+    0
+   ]
+  ],
+  "foot": "‡ Percent Daily Values are based on a 2,000 calorie diet. † Daily Value not established.",
+  "other": "Certified organic vegetable glycerin & distilled water.",
+  "by": "Herb Pharm, Williams, OR 97544. Certified organic by Organic Certifiers.",
+  "notes": "Contains no alcohol. Gluten free. Extraction rate 175 mg herb per 0.7 ml. Dry herb / menstruum ratio 1:4."
  }
 }
