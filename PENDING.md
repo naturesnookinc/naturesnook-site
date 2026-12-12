@@ -1,4 +1,5 @@
 # Pending work (updated 2026-12-07)
+- Dec 11 batch: added pictures + ingredient tables for Silver Biotics Toothpaste, Earthpaste Spearmint/Peppermint/Wintergreen, EO Centering Citrus and Rose Lemon deodorant sprays, Thai Crystal Deodorant Mist. Honey and Ashwagandha Glycerite in that upload were already live.
 
 Start a new session with: "read PENDING.md and continue". Update this file every time you push.
 
