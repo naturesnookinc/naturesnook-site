@@ -37,6 +37,18 @@ def whiten(a):
     soft = cv2.GaussianBlur(reach.astype(np.float32), (0, 0), 1.5)[..., None]
     return out * (1 - soft) + 255 * soft
 
+def gray_to_white(o, tol=10):
+    """Gray-backdrop pictures: turn only the backdrop white. Fixed-range fill from the picture edge that takes
+    pixels within +/-tol of the backdrop colour where it starts, so white caps, sprayers and labels (far brighter
+    than the gray) are never touched and nothing in the product is brightened. Soft 1px edge blend."""
+    a = o.round().astype(np.uint8); h, w = a.shape[:2]; src = cv2.GaussianBlur(a, (5, 5), 0)
+    mask = np.zeros((h + 2, w + 2), np.uint8); flags = 4 | (255 << 8) | cv2.FLOODFILL_MASK_ONLY | cv2.FLOODFILL_FIXED_RANGE
+    for x, y in [(x, y) for x in range(0, w, 5) for y in (0, h - 1)] + [(x, y) for y in range(0, h, 5) for x in (0, w - 1)]:
+        if mask[y + 1, x + 1] == 0: cv2.floodFill(src, mask, (x, y), 0, (tol,) * 3, (tol,) * 3, flags)
+    m = mask[1:-1, 1:-1].astype(np.float32) / 255
+    m = cv2.GaussianBlur(cv2.erode(m, np.ones((3, 3), np.uint8)), (0, 0), 1.2)[..., None]
+    return a * (1 - m) + 255 * m
+
 def segments(prof, n, minfrac=.05):
     segs = []; i = 0
     while i < n:
@@ -49,7 +61,8 @@ def segments(prof, n, minfrac=.05):
 
 def panels(src, prefix, rows=False, single=False, halves=None):
     raw = load_white(src); bg = backdrop(raw)
-    if bg.min() < GRAY:      # gray backdrop: keep every pixel as photographed, only crop; pad with the backdrop colour
+    gray = bg.min() < GRAY
+    if gray:      # gray backdrop: keep every pixel as photographed, only crop; pad with the backdrop colour
         a = raw; fill = np.median(np.concatenate([raw[:6].reshape(-1, 3), raw[-6:].reshape(-1, 3)]), axis=0)
         ink = cv2.medianBlur((np.abs(raw - fill).max(axis=2) > 28).astype(np.uint8), 5) > 0
     else:
@@ -72,6 +85,7 @@ def panels(src, prefix, rows=False, single=False, halves=None):
         Y0, Y1, X0, X1 = y0 + ys[0], y0 + ys[-1] + 1, x0 + xs[0], x0 + xs[-1] + 1
         c = a[Y0:Y1, X0:X1]; ch, cw = c.shape[:2]; p = int(max(ch, cw) * .03)
         o = np.empty((ch + 2 * p, cw + 2 * p, 3), np.float32); o[:] = fill; o[p:p + ch, p:p + cw] = c
+        if gray: o = gray_to_white(o)
         d = f'{prefix}-{k}.png'; Image.fromarray(o.round().astype(np.uint8)).save(d); outs.append(d)
     return outs
 
