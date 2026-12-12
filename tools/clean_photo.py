@@ -37,23 +37,59 @@ def whiten(a):
     soft = cv2.GaussianBlur(reach.astype(np.float32), (0, 0), 1.5)[..., None]
     return out * (1 - soft) + 255 * soft
 
-def gray_to_white(o, tol=10):
+def gray_to_white(o, tol=10, strict=False):
     """Gray-backdrop pictures: turn only the backdrop white. Fixed-range fill from the picture edge that takes
     pixels within +/-tol of the backdrop colour where it starts, and that can NOT cross any visible edge in the
     photo (Canny edges are walls), so it stops at the product outline and never reaches shaded label or glass
     inside the product. Nothing in the product is brightened. Soft 1px blend at the boundary."""
     a = o.round().astype(np.uint8); h, w = a.shape[:2]; src = cv2.GaussianBlur(a, (5, 5), 0)
-    edges = cv2.Canny(cv2.cvtColor(src, cv2.COLOR_RGB2GRAY), 12, 36)
+    edges = cv2.Canny(cv2.cvtColor(src, cv2.COLOR_RGB2GRAY), *((3, 9) if strict else (12, 36)))
     edges = cv2.dilate(edges, np.ones((3, 3), np.uint8))
+    if strict: tol = 4   # strict=True for containers almost the colour of the backdrop (e.g. translucent gallon jugs)
     mask = np.zeros((h + 2, w + 2), np.uint8); mask[1:-1, 1:-1][edges > 0] = 1      # walls
     flags = 4 | (255 << 8) | cv2.FLOODFILL_MASK_ONLY | cv2.FLOODFILL_FIXED_RANGE
     for x, y in [(x, y) for x in range(0, w, 5) for y in (0, h - 1)] + [(x, y) for y in range(0, h, 5) for x in (0, w - 1)]:
         if mask[y + 1, x + 1] == 0: cv2.floodFill(src, mask, (x, y), 0, (tol,) * 3, (tol,) * 3, flags)
+    # second pass: follow gradual backdrop shading (step-by-step range) from the filled backdrop; walls still block
+    fl2 = 4 | (255 << 8) | cv2.FLOODFILL_MASK_ONLY; step = 2 if strict else 3
+    done = mask[1:-1, 1:-1] == 255
+    first = mask.copy()
+    nb = cv2.dilate(done.astype(np.uint8), np.ones((3, 3), np.uint8)).astype(bool) & (mask[1:-1, 1:-1] == 0)
+    ys, xs = np.where(nb)
+    for y, x in zip(ys[::3], xs[::3]):
+        if mask[y + 1, x + 1] == 0: cv2.floodFill(src, mask, (int(x), int(y)), 0, (step,) * 3, (step,) * 3, fl2)
+    # backdrop is never brighter than its own gray: if the second pass reached clearly brighter pixels
+    # (white label paper, caps), it leaked into the product, so drop the whole second pass for this picture
+    f2 = (mask[1:-1, 1:-1] == 255); new2 = f2 & ~done
+    if new2.any():
+        lum = src.astype(np.float32).mean(axis=2); ref = np.percentile(lum[done], 90) if done.any() else 210
+        if (lum[new2] > ref + 15).sum() > 30: mask = first
     fill = (mask[1:-1, 1:-1] == 255).astype(np.uint8)
     # walls that sit only on backdrop (vignette/noise edges) are thin; close them so the backdrop is solid
     fill = cv2.morphologyEx(fill, cv2.MORPH_CLOSE, np.ones((5, 5), np.uint8))
     m = cv2.GaussianBlur(cv2.erode(fill.astype(np.float32), np.ones((3, 3), np.uint8)), (0, 0), 1.0)[..., None]
     return a * (1 - m) + 255 * m
+
+def clear_shadow(img, chroma=18):
+    """Clear the gray shadow under a product: in each column, only pixels BELOW the lowest sharp edge
+    (the base of the container) that are colourless gray get turned white."""
+    a = img.round().astype(np.uint8) if img.dtype != np.uint8 else img
+    h, w = a.shape[:2]; g = cv2.GaussianBlur(a, (3, 3), 0).astype(np.int16)
+    ch = g.max(axis=2) - g.min(axis=2); lum = g.mean(axis=2)
+    edges = cv2.Canny(cv2.cvtColor(a, cv2.COLOR_RGB2GRAY), 40, 110) > 0
+    white = g.min(axis=2) >= 248
+    m = np.zeros((h, w), np.float32)
+    for x in range(w):
+        col = edges[:, x]
+        ys = np.where(col)[0]
+        base = ys.max() + 3 if len(ys) else -1
+        if base >= h: continue
+        seg = (ch[base + 1:, x] <= chroma) & (lum[base + 1:, x] >= 110)
+        m[base + 1:, x] = seg
+    m = cv2.morphologyEx(m, cv2.MORPH_OPEN, np.ones((3, 3), np.uint8))
+    m = cv2.GaussianBlur(m, (0, 0), 1.5)[..., None]
+    return a * (1 - m) + 255 * m
+
 
 def segments(prof, n, minfrac=.05):
     segs = []; i = 0
@@ -65,7 +101,7 @@ def segments(prof, n, minfrac=.05):
         i += 1
     return segs
 
-def panels(src, prefix, rows=False, single=False, halves=None):
+def panels(src, prefix, rows=False, single=False, halves=None, strict=False):
     raw = load_white(src); bg = backdrop(raw)
     gray = bg.min() < GRAY
     if gray:      # gray backdrop: keep every pixel as photographed, only crop; pad with the backdrop colour
@@ -91,7 +127,7 @@ def panels(src, prefix, rows=False, single=False, halves=None):
         Y0, Y1, X0, X1 = y0 + ys[0], y0 + ys[-1] + 1, x0 + xs[0], x0 + xs[-1] + 1
         c = a[Y0:Y1, X0:X1]; ch, cw = c.shape[:2]; p = int(max(ch, cw) * .03)
         o = np.empty((ch + 2 * p, cw + 2 * p, 3), np.float32); o[:] = fill; o[p:p + ch, p:p + cw] = c
-        if gray: o = gray_to_white(o)
+        if gray: o = clear_shadow(gray_to_white(o, strict=strict))
         d = f'{prefix}-{k}.png'; Image.fromarray(o.round().astype(np.uint8)).save(d); outs.append(d)
     return outs
 
