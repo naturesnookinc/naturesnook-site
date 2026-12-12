@@ -1,0 +1,67 @@
+"""Turn an uploaded studio photo (one or more product panels on a plain light background)
+into clean product pictures on white WITHOUT cutting anything out of the product.
+The background is brightened to white (levels), never made transparent, so glass, clear
+plastic, white caps and labels can't get holes or bites taken out of them.
+Usage: python3 tools/clean_photo.py SRC OUTPREFIX [rows]   -> OUTPREFIX-0.png, -1.png ...
+"""
+import sys, numpy as np, cv2
+from PIL import Image
+
+def load_white(src):
+    im = Image.open(src)
+    if im.mode in ('RGBA', 'LA', 'P'):
+        im = im.convert('RGBA'); bg = Image.new('RGBA', im.size, (255, 255, 255, 255)); bg.alpha_composite(im); im = bg
+    return np.asarray(im.convert('RGB')).astype(np.float32)
+
+def whiten(a):
+    h, w = a.shape[:2]; b = 6
+    border = np.concatenate([a[:b].reshape(-1, 3), a[-b:].reshape(-1, 3), a[:, :b].reshape(-1, 3), a[:, -b:].reshape(-1, 3)])
+    bg = np.percentile(border, 60, axis=0)                      # backdrop colour
+    out = np.clip(a * (255.0 / np.maximum(bg, 1)), 0, 255)      # levels: backdrop -> white, product kept whole
+    near = (out.min(axis=2) >= 232).astype(np.uint8)            # leftover vignette, only where connected to the edge
+    mask = np.zeros((h + 2, w + 2), np.uint8); reach = np.zeros((h, w), np.uint8)
+    for x in range(0, w, 10):
+        for y in (0, h - 1):
+            if near[y, x] and not reach[y, x]:
+                t = near.copy(); m = np.zeros((h + 2, w + 2), np.uint8); cv2.floodFill(t, m, (x, y), 2); reach |= (t == 2)
+    for y in range(0, h, 10):
+        for x in (0, w - 1):
+            if near[y, x] and not reach[y, x]:
+                t = near.copy(); m = np.zeros((h + 2, w + 2), np.uint8); cv2.floodFill(t, m, (x, y), 2); reach |= (t == 2)
+    soft = cv2.GaussianBlur(reach.astype(np.float32), (0, 0), 1.5)[..., None]
+    return out * (1 - soft) + 255 * soft
+
+def segments(prof, n, minfrac=.05):
+    segs = []; i = 0
+    while i < n:
+        if prof[i]:
+            s = i
+            while i < n and prof[i]: i += 1
+            if i - s > n * minfrac: segs.append((s, i))
+        i += 1
+    return segs
+
+def panels(src, prefix, rows=False, single=False, halves=None):
+    a = whiten(load_white(src)); h, w = a.shape[:2]
+    ink = a.min(axis=2) < 238
+    if single:
+        segs = [(0, h, 0, w)]
+    elif halves == 'v':   # two panels stacked top/bottom: split at the emptiest row near the middle
+        prof = ink.sum(axis=1); m = int(h * .3) + int(np.argmin(prof[int(h * .3):int(h * .7)])); segs = [(0, m, 0, w), (m, h, 0, w)]
+    elif halves == 'h':   # two panels side by side that touch
+        prof = ink.sum(axis=0); m = int(w * .3) + int(np.argmin(prof[int(w * .3):int(w * .7)])); segs = [(0, h, 0, m), (0, h, m, w)]
+    elif rows:
+        prof = ink[:, int(w * .3):int(w * .7)].sum(axis=1) > 3; segs = [(s, e, 0, w) for s, e in segments(prof, h)]
+    else:
+        prof = ink[int(h * .3):int(h * .7)].sum(axis=0) > 3; segs = [(0, h, s, e) for s, e in segments(prof, w)]
+    outs = []
+    for k, (y0, y1, x0, x1) in enumerate(segs):
+        sub = ink[y0:y1, x0:x1]; ys = np.where(sub.any(axis=1))[0]; xs = np.where(sub.any(axis=0))[0]
+        Y0, Y1, X0, X1 = y0 + ys[0], y0 + ys[-1] + 1, x0 + xs[0], x0 + xs[-1] + 1
+        c = a[Y0:Y1, X0:X1]; ch, cw = c.shape[:2]; p = int(max(ch, cw) * .03)
+        o = np.full((ch + 2 * p, cw + 2 * p, 3), 255, np.float32); o[p:p + ch, p:p + cw] = c
+        d = f'{prefix}-{k}.png'; Image.fromarray(o.round().astype(np.uint8)).save(d); outs.append(d)
+    return outs
+
+if __name__ == '__main__':
+    print(panels(sys.argv[1], sys.argv[2], len(sys.argv) > 3))
