@@ -1,6 +1,6 @@
 """Turn an uploaded studio photo (one or more product panels on a plain light background)
 into clean product pictures on white WITHOUT cutting anything out of the product.
-The background is brightened to white (levels), never made transparent, so glass, clear
+The background is brightened to white (levels) only when it is already near-white; a gray backdrop is kept as photographed (cropped only), never made transparent, so glass, clear
 plastic, white caps and labels can't get holes or bites taken out of them.
 Usage: python3 tools/clean_photo.py SRC OUTPREFIX [rows]   -> OUTPREFIX-0.png, -1.png ...
 """
@@ -13,10 +13,16 @@ def load_white(src):
         im = im.convert('RGBA'); bg = Image.new('RGBA', im.size, (255, 255, 255, 255)); bg.alpha_composite(im); im = bg
     return np.asarray(im.convert('RGB')).astype(np.float32)
 
-def whiten(a):
-    h, w = a.shape[:2]; b = 6
+GRAY = 235   # backdrop darker than this: do NOT brighten (it washes white caps, sprayers and labels into the background, Dec 11 2026)
+
+def backdrop(a):
+    b = 6
     border = np.concatenate([a[:b].reshape(-1, 3), a[-b:].reshape(-1, 3), a[:, :b].reshape(-1, 3), a[:, -b:].reshape(-1, 3)])
-    bg = np.percentile(border, 90, axis=0)                      # backdrop colour (brightest part of the edge, so a product touching the edge does not get washed out)
+    return np.percentile(border, 90, axis=0)                     # brightest part of the edge, so a product touching the edge does not count
+
+def whiten(a):
+    h, w = a.shape[:2]
+    bg = backdrop(a)
     out = np.clip(a * (255.0 / np.maximum(bg, 1)), 0, 255)      # levels: backdrop -> white, product kept whole
     near = (out.min(axis=2) >= 232).astype(np.uint8)            # leftover vignette, only where connected to the edge
     mask = np.zeros((h + 2, w + 2), np.uint8); reach = np.zeros((h, w), np.uint8)
@@ -42,8 +48,14 @@ def segments(prof, n, minfrac=.05):
     return segs
 
 def panels(src, prefix, rows=False, single=False, halves=None):
-    a = whiten(load_white(src)); h, w = a.shape[:2]
-    ink = a.min(axis=2) < 238
+    raw = load_white(src); bg = backdrop(raw)
+    if bg.min() < GRAY:      # gray backdrop: keep every pixel as photographed, only crop; pad with the backdrop colour
+        a = raw; fill = np.median(np.concatenate([raw[:6].reshape(-1, 3), raw[-6:].reshape(-1, 3)]), axis=0)
+        ink = cv2.medianBlur((np.abs(raw - fill).max(axis=2) > 28).astype(np.uint8), 5) > 0
+    else:
+        a = whiten(raw); fill = np.array([255, 255, 255], np.float32)
+        ink = a.min(axis=2) < 238
+    h, w = a.shape[:2]
     if single:
         segs = [(0, h, 0, w)]
     elif halves == 'v':   # two panels stacked top/bottom: split at the emptiest row near the middle
@@ -59,7 +71,7 @@ def panels(src, prefix, rows=False, single=False, halves=None):
         sub = ink[y0:y1, x0:x1]; ys = np.where(sub.any(axis=1))[0]; xs = np.where(sub.any(axis=0))[0]
         Y0, Y1, X0, X1 = y0 + ys[0], y0 + ys[-1] + 1, x0 + xs[0], x0 + xs[-1] + 1
         c = a[Y0:Y1, X0:X1]; ch, cw = c.shape[:2]; p = int(max(ch, cw) * .03)
-        o = np.full((ch + 2 * p, cw + 2 * p, 3), 255, np.float32); o[p:p + ch, p:p + cw] = c
+        o = np.empty((ch + 2 * p, cw + 2 * p, 3), np.float32); o[:] = fill; o[p:p + ch, p:p + cw] = c
         d = f'{prefix}-{k}.png'; Image.fromarray(o.round().astype(np.uint8)).save(d); outs.append(d)
     return outs
 
