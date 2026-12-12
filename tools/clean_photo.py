@@ -39,14 +39,20 @@ def whiten(a):
 
 def gray_to_white(o, tol=10):
     """Gray-backdrop pictures: turn only the backdrop white. Fixed-range fill from the picture edge that takes
-    pixels within +/-tol of the backdrop colour where it starts, so white caps, sprayers and labels (far brighter
-    than the gray) are never touched and nothing in the product is brightened. Soft 1px edge blend."""
+    pixels within +/-tol of the backdrop colour where it starts, and that can NOT cross any visible edge in the
+    photo (Canny edges are walls), so it stops at the product outline and never reaches shaded label or glass
+    inside the product. Nothing in the product is brightened. Soft 1px blend at the boundary."""
     a = o.round().astype(np.uint8); h, w = a.shape[:2]; src = cv2.GaussianBlur(a, (5, 5), 0)
-    mask = np.zeros((h + 2, w + 2), np.uint8); flags = 4 | (255 << 8) | cv2.FLOODFILL_MASK_ONLY | cv2.FLOODFILL_FIXED_RANGE
+    edges = cv2.Canny(cv2.cvtColor(src, cv2.COLOR_RGB2GRAY), 12, 36)
+    edges = cv2.dilate(edges, np.ones((3, 3), np.uint8))
+    mask = np.zeros((h + 2, w + 2), np.uint8); mask[1:-1, 1:-1][edges > 0] = 1      # walls
+    flags = 4 | (255 << 8) | cv2.FLOODFILL_MASK_ONLY | cv2.FLOODFILL_FIXED_RANGE
     for x, y in [(x, y) for x in range(0, w, 5) for y in (0, h - 1)] + [(x, y) for y in range(0, h, 5) for x in (0, w - 1)]:
         if mask[y + 1, x + 1] == 0: cv2.floodFill(src, mask, (x, y), 0, (tol,) * 3, (tol,) * 3, flags)
-    m = mask[1:-1, 1:-1].astype(np.float32) / 255
-    m = cv2.GaussianBlur(cv2.erode(m, np.ones((3, 3), np.uint8)), (0, 0), 1.2)[..., None]
+    fill = (mask[1:-1, 1:-1] == 255).astype(np.uint8)
+    # walls that sit only on backdrop (vignette/noise edges) are thin; close them so the backdrop is solid
+    fill = cv2.morphologyEx(fill, cv2.MORPH_CLOSE, np.ones((5, 5), np.uint8))
+    m = cv2.GaussianBlur(cv2.erode(fill.astype(np.float32), np.ones((3, 3), np.uint8)), (0, 0), 1.0)[..., None]
     return a * (1 - m) + 255 * m
 
 def segments(prof, n, minfrac=.05):
