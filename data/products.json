@@ -41415,19 +41415,6 @@
   "source": "pasta, canned goods & pasta sauce shelf photos 2026-10-21"
  },
  {
-  "name": "Organic Banana Coins",
-  "variant": "Bagged in store, priced per lb",
-  "form": "Bulk \u00b7 per lb",
-  "brand": "Nature's Nook",
-  "dept": "Grocery",
-  "price": "6.23",
-  "shelf_price": "6.23",
-  "upc": "50199",
-  "pos": "ORGANIC BANANA COINS",
-  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21",
-  "cold": "fridge"
- },
- {
   "name": "Organic Banana Water",
   "variant": "Blueberry",
   "form": "Refrigerated \u00b7 11.2 fl oz can",
@@ -41464,6 +41451,19 @@
   "upc": "42563019310",
   "pos": "ORGANIC BANANA WATER STRAWBERRY",
   "source": "drink cooler photos 2026-10-21",
+  "cold": "fridge"
+ },
+ {
+  "name": "Organic Bananas",
+  "variant": "Bagged in store, priced per lb",
+  "form": "Bulk \u00b7 per lb",
+  "brand": "Nature's Nook",
+  "dept": "Grocery",
+  "price": "6.23",
+  "shelf_price": "6.23",
+  "upc": "50199",
+  "pos": "ORGANIC BANANA COINS",
+  "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21",
   "cold": "fridge"
  },
  {

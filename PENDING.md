@@ -1,6 +1,6 @@
 # Pending work (updated 2026-12-07)
 - Dec 11 batch 4: pictures for 10 more bulk bags (date coconut rolls, low sugar mango and pineapple, goji, prunes, pineapple rings, Thompson raisins, Mary's, Very Berry, Tierra trail mixes).
-- Dec 11 batch 3: pictures for 15 more bulk nut/fruit bags. Asked Tylan: "Organic Bananas" bag (whole dried bananas) vs site "Organic Banana Coins" 50199 — same item or a new one (needs price)? Picture held until he answers.
+- Dec 11 batch 3: pictures for 15 more bulk nut/fruit bags. Renamed "Organic Banana Coins" 50199 to "Organic Bananas" and added its picture (Tylan, Dec 11).
 - Dec 11 batch 2: pictures for Humble Sensitivity Toothpaste, EO Lavender spray, Lavilin cream (with ingredient tables) and 13 bulk nut/seed bags (front picture only; bags have no ingredient label, so no table). Duplicates in the upload skipped.
 - Dec 11 batch: added pictures + ingredient tables for Silver Biotics Toothpaste, Earthpaste Spearmint/Peppermint/Wintergreen, EO Centering Citrus and Rose Lemon deodorant sprays, Thai Crystal Deodorant Mist. Honey and Ashwagandha Glycerite in that upload were already live.
 
