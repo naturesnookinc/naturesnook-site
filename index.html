@@ -888,6 +888,8 @@ section{padding-block:clamp(3.75rem,9vw,7rem)}
 }
 
 :root{color-scheme:light}
+.search-btn{display:none;align-items:center;justify-content:center;width:46px;height:46px;border:1px solid rgba(255,255,255,.35);border-radius:12px;background:rgba(255,255,255,.08);color:#fff;margin-left:auto;text-decoration:none}
+@media (max-width:760px){.search-btn{display:inline-flex}.search-btn+.menu-btn{margin-left:.5rem}}
 
 /* ---- Dark top bar ---- */
 header{background:#1d4a31;border-bottom:0;--logo-main:#ffffff;--logo-sub:#cfe8d6;backdrop-filter:none}
@@ -1298,6 +1300,7 @@ header.scrolled{box-shadow:0 10px 24px -20px rgba(27,31,28,.5)}
 <path fill-rule="nonzero" style="fill:var(--logo-main)" fill-opacity="1" d="M 515.921875 159.53125 C 525.4375 168.917969 540.988281 171.367188 551.210938 161.5625 C 556.035156 156.9375 558.765625 149.949219 557.859375 143.121094 C 556.753906 134.8125 550.695312 129.613281 544.558594 124.636719 C 538.136719 119.433594 532.3125 113.8125 532.496094 104.9375 C 532.527344 103.46875 532.894531 102.035156 533.597656 100.648438 C 534.296875 99.253906 535.296875 98.082031 536.601562 97.128906 C 537.90625 96.179688 539.417969 95.660156 541.132812 95.574219 C 541.253906 95.578125 541.4375 95.582031 541.683594 95.585938 C 543.636719 95.628906 545.152344 96.363281 546.222656 97.789062 C 547.296875 99.21875 547.808594 100.851562 547.769531 102.6875 C 547.714844 105.257812 552.097656 106.199219 552.171875 102.78125 C 552.234375 99.722656 551.320312 97.042969 549.40625 94.738281 C 543.507812 87.640625 529.53125 89.839844 524.519531 97.925781 C 521.269531 103.175781 520.519531 109.867188 522.023438 115.921875 C 523.660156 122.503906 528.855469 127.582031 533.761719 131.933594 C 538.335938 135.984375 544.207031 141.460938 544.066406 148.113281 C 544.007812 150.800781 542.636719 153.496094 539.949219 156.191406 C 535.210938 160.941406 528 160.75 522.484375 157.484375 C 520.414062 156.261719 518.730469 154.558594 517.097656 152.8125 C 516.875 152.574219 516.679688 152.289062 516.398438 152.109375 C 516.042969 151.882812 515.652344 151.964844 515.265625 152.082031 C 514.101562 152.441406 513.066406 153.203125 512.632812 154.371094 C 512.539062 154.632812 512.417969 154.941406 512.472656 155.214844 C 512.675781 156.246094 514.871094 158.492188 515.921875 159.53125 "/>
 </svg>
     </a>
+    <a href="#find" class="search-btn" aria-label="Search products"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></a>
     <button type="button" class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="main-nav"><span></span></button>
     <nav aria-label="Main" id="main-nav">
       <ul>
@@ -2169,6 +2172,13 @@ header.scrolled{box-shadow:0 10px 24px -20px rgba(27,31,28,.5)}
 })();
 </script>
 
+<script>
+(function(){var a=document.querySelector('.search-btn'); if(!a) return;
+  a.addEventListener('click',function(e){e.preventDefault(); var B=document.body; B.classList.add('search-mode');
+    if(location.hash!=='#find'){try{history.pushState(null,'','#find')}catch(_){location.hash='find'}} window.scrollTo(0,0);
+    var q=document.getElementById('q'); if(q) try{q.focus({preventScroll:true})}catch(_){q.focus()} });
+})();
+</script>
 <script>
 (function(){var hd=document.querySelector('header'); if(!hd) return; function s(){document.documentElement.style.setProperty('--hdr',hd.offsetHeight+'px')} s(); addEventListener('resize',s); if(window.ResizeObserver) new ResizeObserver(s).observe(hd);})();
 </script>
