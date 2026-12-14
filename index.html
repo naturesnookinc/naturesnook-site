@@ -890,6 +890,7 @@ section{padding-block:clamp(3.75rem,9vw,7rem)}
 :root{color-scheme:light}
 .search-btn{display:none;align-items:center;justify-content:center;width:46px;height:46px;border:1px solid rgba(255,255,255,.35);border-radius:12px;background:rgba(255,255,255,.08);color:#fff;margin-left:auto;text-decoration:none}
 @media (max-width:760px){.search-btn{display:inline-flex}.search-btn+.menu-btn{margin-left:.5rem}}
+@media (min-width:761px){.search-btn{display:inline-flex;order:3;margin-left:.25rem;width:42px;height:42px}header .bar>nav{order:2;margin-left:auto}header nav li:has(>a[href="#find"]){display:none}}
 
 /* ---- Dark top bar ---- */
 header{background:#1d4a31;border-bottom:0;--logo-main:#ffffff;--logo-sub:#cfe8d6;backdrop-filter:none}
