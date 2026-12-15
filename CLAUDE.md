@@ -74,3 +74,10 @@ The site is light-only: keep `<html lang="en" data-theme="light">` and `<meta na
 
 ## Store questions: search deeply (Dec 14 2026)
 When Tylan asks "do we have X" or "is X in anything", never answer from product names and `data/facts.json` alone: about 3,100 of ~5,400 products have no typed label. Also list every likely product without a facts table (by category: gut, stomach, brain, eye, anti-aging, etc.), look up each one's real label online, and only then answer. Say which ones could not be confirmed. Missed products lose customers (a carnosine search missed Solaray GutShield and Barlean's Intestinal Repair).
+
+## Ask a question (AI, Dec 15 2026)
+- Built and **dormant** until go-live: `tools/ask/` (README has the owner steps). Front end is inside `index.html` (`window.NN_ASK`, `nnAskHook`, `#pd-ask`, `.ak-*` CSS); `window.nnCat` exposes the catalog to it. Backend `tools/ask/Code.gs` (Apps Script) holds the Anthropic key in Script Properties, never in the repo.
+- `python3 tools/ask/golive.py <Apps Script /exec URL>` sets the endpoint and updates privacy, cookie and terms pages together.
+- Caps: per visitor 15 questions / $0.02 a day, site $2 a day / $30 a month (Script Properties). Questions are not stored.
+- The model's rules (`SYSTEM` in Code.gs) follow the no-health-claims rule: label facts only, pregnancy/meds questions get the label's own warning plus "ask your doctor or pharmacist", never "safe".
+

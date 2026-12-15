@@ -1,0 +1,25 @@
+/* ===== Ask a question (dormant until NN_ASK.endpoint is set by tools/ask/golive.py); dialog shell reuses .pk-back/.pk ===== */
+.ak-back{z-index:90}
+.ak h2{padding-right:2.2rem}
+.ak .ak-warn{background:var(--honey-soft);border-left:4px solid var(--honey);padding:.8rem .9rem;margin:.6rem 0 1rem;font-size:.95rem}
+.ak .ak-ok{display:grid;grid-template-columns:auto 1fr;gap:.6rem;align-items:start;margin:0 0 .6rem}
+.ak .ak-ok input{width:20px;height:20px;margin-top:.2rem}
+.ak .ak-about{font-weight:700;margin:.1rem 0 .3rem}
+.ak .ak-mini{font-size:.84rem;color:var(--muted);margin:.4rem 0 .8rem}
+.ak form{display:grid;gap:.6rem}
+.ak textarea{font:inherit;font-size:1rem;padding:.65rem .8rem;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);width:100%;border-radius:3px;resize:vertical}
+.ak textarea:focus-visible,.ak button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.ak #ak-send{justify-self:start}
+.ak #ak-send[disabled]{opacity:.6;cursor:wait}
+.ak .ak-wait{color:var(--muted);font-style:italic}
+.ak .ak-q{margin:1rem 0 .4rem;font-weight:700}
+.ak .ak-a{border-left:3px solid var(--pine);padding:.1rem 0 .1rem .9rem}
+.ak .ak-a p{margin:.4rem 0}
+.ak .ak-prods{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center;margin:.8rem 0 .2rem}
+.ak .ak-prods span{font-size:.84rem;color:var(--muted);width:100%}
+.ak .ak-p{font:inherit;font-size:.9rem;text-align:left;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);padding:.4rem .7rem;border-radius:3px;cursor:pointer}
+.ak .ak-p b{color:var(--pine);margin-left:.3rem}
+.ak .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ak-entry{display:inline-flex;align-items:center;gap:.45rem;margin:.7rem 0 0;font:inherit;font-weight:600;font-size:.95rem;color:var(--pine);background:none;border:0;padding:.35rem 0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.ak-pd{font:inherit;font-weight:600;font-size:.95rem;color:var(--pine);background:none;border:1.5px solid var(--line);border-radius:3px;padding:.5rem .8rem;margin:.7rem 0 .1rem;cursor:pointer}
+.ak-pd:hover,.ak-entry:hover{color:var(--ink)}
