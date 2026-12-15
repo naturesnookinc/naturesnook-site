@@ -7511,7 +7511,7 @@
  },
  {
   "name": "Blessed Thistle",
-  "variant": "Organic, cut & sifted",
+  "variant": "Organic, cut",
   "form": "Bulk \u00b7 16 oz",
   "brand": "Best Botanicals",
   "dept": "Herbs & Tinctures",
@@ -8433,10 +8433,10 @@
   "msrp": "18.99"
  },
  {
-  "name": "Brigham Tea",
+  "name": "Brigham Tea Herb",
   "variant": "Cut",
   "form": "Bulk \u00b7 16 oz",
-  "brand": "Dr. Christopher's",
+  "brand": "Best Botanicals",
   "dept": "Herbs & Tinctures",
   "price": "39.99",
   "shelf_price": "39.99",
@@ -9927,7 +9927,7 @@
   "source": "bulk herbs A-C shelf photos 2026-10-16"
  },
  {
-  "name": "Calendula Flower Powder",
+  "name": "Calendula Flowers Powder",
   "variant": "Organic",
   "form": "Bulk \u00b7 1 lb",
   "brand": "Starwest Botanicals",
@@ -10301,8 +10301,8 @@
   "source": "metabolic support shelf photos 2026-10-15"
  },
  {
-  "name": "Caraway Seeds",
-  "variant": "Whole",
+  "name": "Caraway Seed",
+  "variant": "Organic, whole",
   "form": "Bulk \u00b7 16 oz",
   "brand": "Starwest Botanicals",
   "dept": "Grocery",
@@ -10362,8 +10362,8 @@
   "shelf_price": "12.79"
  },
  {
-  "name": "Cardamom Seed Powder",
-  "variant": "Ground",
+  "name": "Cardamom Seed",
+  "variant": "Decorticated, ground",
   "form": "Bulk \u00b7 16 oz",
   "brand": "Frontier Co-op",
   "dept": "Grocery",
@@ -10753,7 +10753,7 @@
  },
  {
   "name": "Catnip Leaf",
-  "variant": "Cut",
+  "variant": "Cut & sifted",
   "form": "Bulk \u00b7 4 oz",
   "brand": "Starwest Botanicals",
   "dept": "Herbs & Tinctures",
@@ -10765,7 +10765,7 @@
  },
  {
   "name": "Catnip Leaf",
-  "variant": "Cut",
+  "variant": "Cut & sifted",
   "form": "Bulk \u00b7 16 oz",
   "brand": "Starwest Botanicals",
   "dept": "Herbs & Tinctures",
@@ -10960,7 +10960,7 @@
  },
  {
   "name": "Cayenne Pepper",
-  "variant": "Ground, 35,000 HU",
+  "variant": "Ground, 25,000-35,000 HU",
   "form": "Bulk \u00b7 16 oz",
   "brand": "Frontier Co-op",
   "dept": "Grocery",
