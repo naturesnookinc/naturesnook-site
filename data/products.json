@@ -4292,6 +4292,18 @@
   "member_until": "2026-12-29"
  },
  {
+  "name": "Ashwagandha Powder",
+  "variant": "",
+  "form": "Bulk \u00b7 16 oz",
+  "brand": "Frontier Co-op",
+  "dept": "Herbs & Tinctures",
+  "price": "32.69",
+  "shelf_price": "32.69",
+  "upc": "89836013293",
+  "pos": "ASHWAGANDHA ROOT POWDER",
+  "source": "bulk herbs A-C shelf photos 2026-10-16"
+ },
+ {
   "name": "Ashwagandha Root Extract",
   "variant": "900 mg",
   "form": "Dietary supplement \u00b7 60 veggie caps",
@@ -4303,18 +4315,6 @@
   "pos": "ASHWAGANDHA",
   "source": "LifeSeasons endcap photos 2026-10-14",
   "msrp": "18.99"
- },
- {
-  "name": "Ashwagandha Root Powder",
-  "variant": "",
-  "form": "Bulk \u00b7 16 oz",
-  "brand": "Frontier Co-op",
-  "dept": "Herbs & Tinctures",
-  "price": "32.69",
-  "shelf_price": "32.69",
-  "upc": "89836013293",
-  "pos": "ASHWAGANDHA ROOT POWDER",
-  "source": "bulk herbs A-C shelf photos 2026-10-16"
  },
  {
   "name": "Ashwagandha Root Powder",
@@ -5240,7 +5240,7 @@
   "source": "deodorant, bar soap, hand soap & bath shelf photos 2026-10-16"
  },
  {
-  "name": "Barberry Root",
+  "name": "Barberry Root Bark",
   "variant": "Cut",
   "form": "Bulk \u00b7 1 lb",
   "brand": "Best Botanicals",
@@ -5327,7 +5327,7 @@
  },
  {
   "name": "Bay Leaf",
-  "variant": "Organic",
+  "variant": "Organic, whole",
   "form": "Spice \u00b7 1 oz",
   "brand": "Nature's Nook",
   "dept": "Grocery",
@@ -5674,7 +5674,7 @@
   "cold": "fridge"
  },
  {
-  "name": "Beet Root Powder",
+  "name": "Beet Powder",
   "variant": "Organic",
   "form": "Bulk \u00b7 16 oz",
   "brand": "Frontier Co-op",
@@ -7242,18 +7242,6 @@
   "msrp": "36.49"
  },
  {
-  "name": "Black Nigella Seeds",
-  "variant": "Organic",
-  "form": "Bulk \u00b7 1 lb",
-  "brand": "Starwest Botanicals",
-  "dept": "Grocery",
-  "price": "17.50",
-  "shelf_price": "17.50",
-  "upc": "767963109880",
-  "pos": "BLACK NIGELLA SEEDS ORG",
-  "source": "bulk herbs A-C shelf photos 2026-10-16"
- },
- {
   "name": "Black Ointment",
   "variant": "",
   "form": "Ointment \u00b7 2 fl oz (59 ml)",
@@ -7437,7 +7425,7 @@
   "source": "single herbs A-D shelf photos 2026-10-16"
  },
  {
-  "name": "Black Walnut Hull Powder",
+  "name": "Black Walnut Hulls Powder",
   "variant": "Organic",
   "form": "Bulk \u00b7 1 lb",
   "brand": "Starwest Botanicals",
@@ -7449,7 +7437,7 @@
   "source": "bulk herbs A-C shelf photos 2026-10-16"
  },
  {
-  "name": "Black Walnut Hull Powder",
+  "name": "Black Walnut Hulls Powder",
   "variant": "Organic",
   "form": "Bulk \u00b7 4 oz",
   "brand": "Starwest Botanicals",
@@ -39559,6 +39547,18 @@
   "upc": "850048480643",
   "pos": "CRIO BRU NICARAGUA MEDIUM ROAST",
   "source": "brewed cacao shelf photos 2026-10-15"
+ },
+ {
+  "name": "Nigella Seeds",
+  "variant": "Organic, black seed",
+  "form": "Bulk \u00b7 1 lb",
+  "brand": "Starwest Botanicals",
+  "dept": "Grocery",
+  "price": "17.50",
+  "shelf_price": "17.50",
+  "upc": "767963109880",
+  "pos": "BLACK NIGELLA SEEDS ORG",
+  "source": "bulk herbs A-C shelf photos 2026-10-16"
  },
  {
   "name": "Night Nervine",
