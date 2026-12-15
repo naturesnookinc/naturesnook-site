@@ -11879,18 +11879,6 @@
  },
  {
   "name": "Chaparral Leaf Powder",
-  "variant": "Organic",
-  "form": "Bulk \u00b7 16 oz",
-  "brand": "Starwest Botanicals",
-  "dept": "Herbs & Tinctures",
-  "price": "33.62",
-  "shelf_price": "33.62",
-  "upc": "767963010698",
-  "pos": "CHAPARRAL LEAF POWDER 16 OZ",
-  "source": "bulk herbs C shelf photos 2026-10-16"
- },
- {
-  "name": "Chaparral Leaf Powder",
   "variant": "Wildcrafted",
   "form": "Bulk \u00b7 4 oz",
   "brand": "Starwest Botanicals",
@@ -11899,6 +11887,18 @@
   "shelf_price": "12.10",
   "upc": "767963105240",
   "pos": "CHAPARRAL LEAF POWDER 4 OZ",
+  "source": "bulk herbs C shelf photos 2026-10-16"
+ },
+ {
+  "name": "Chaparral Leaf Powder",
+  "variant": "Wildcrafted",
+  "form": "Bulk \u00b7 16 oz",
+  "brand": "Starwest Botanicals",
+  "dept": "Herbs & Tinctures",
+  "price": "33.62",
+  "shelf_price": "33.62",
+  "upc": "767963010698",
+  "pos": "CHAPARRAL LEAF POWDER 16 OZ",
   "source": "bulk herbs C shelf photos 2026-10-16"
  },
  {
@@ -12269,18 +12269,6 @@
  },
  {
   "name": "Chickweed",
-  "variant": "Cut & sifted",
-  "form": "Bulk \u00b7 16 oz",
-  "brand": "Frontier Co-op",
-  "dept": "Herbs & Tinctures",
-  "price": "26.89",
-  "shelf_price": "26.89",
-  "upc": "89836005359",
-  "pos": "CHICKWEED 16 OZ",
-  "source": "bulk herbs C shelf photos 2026-10-16"
- },
- {
-  "name": "Chickweed",
   "variant": "True Herbs, 385 mg",
   "form": "100 veg capsules",
   "brand": "Solaray",
@@ -12293,8 +12281,20 @@
   "msrp": "12.59"
  },
  {
+  "name": "Chickweed Herb",
+  "variant": "Cut & sifted",
+  "form": "Bulk \u00b7 16 oz",
+  "brand": "Frontier Co-op",
+  "dept": "Herbs & Tinctures",
+  "price": "26.89",
+  "shelf_price": "26.89",
+  "upc": "89836005359",
+  "pos": "CHICKWEED 16 OZ",
+  "source": "bulk herbs C shelf photos 2026-10-16"
+ },
+ {
   "name": "Chicory Root",
-  "variant": "Roasted granules, organic",
+  "variant": "Roasted granules",
   "form": "Bulk \u00b7 16 oz",
   "brand": "Frontier Co-op",
   "dept": "Grocery",
@@ -12302,6 +12302,18 @@
   "shelf_price": "15.86",
   "upc": "89836005373",
   "pos": "CHICORY ROOT 16 OZ",
+  "source": "bulk herbs C shelf photos 2026-10-16"
+ },
+ {
+  "name": "Chicory Root",
+  "variant": "Roasted granules, organic",
+  "form": "Bulk \u00b7 16 oz",
+  "brand": "Frontier Co-op",
+  "dept": "Grocery",
+  "price": "19.20",
+  "shelf_price": "19.20",
+  "upc": "89836027313",
+  "pos": "ROASTED CHICORY 16 OZ",
   "source": "bulk herbs C shelf photos 2026-10-16"
  },
  {
@@ -52692,18 +52704,6 @@
   "pos": "ROASTED & SEASONED WALNUTS BUTTER TOFFEE, GLUTEN FREE",
   "source": "ginger candy, meat snacks, seeds & nuts shelf photos 2026-10-20",
   "msrp": "6.19"
- },
- {
-  "name": "Roasted Chicory",
-  "variant": "Organic",
-  "form": "Bulk \u00b7 16 oz",
-  "brand": "Frontier Co-op",
-  "dept": "Grocery",
-  "price": "19.20",
-  "shelf_price": "19.20",
-  "upc": "89836027313",
-  "pos": "ROASTED CHICORY 16 OZ",
-  "source": "bulk herbs C shelf photos 2026-10-16"
  },
  {
   "name": "Roasted Dandelion Root",
