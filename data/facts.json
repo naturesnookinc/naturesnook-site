@@ -107855,7 +107855,7 @@
    ],
    [
     "Total Fat",
-    "0.5 g",
+    "<1 g",
     "<1%†",
     0
    ],
@@ -107960,5 +107960,229 @@
   "foot": "",
   "other": "Vegetable Cellulose Capsule, Rice Flour, Organic Rice Blend Extract and Silica.",
   "notes": "Dry form. Directions: Take 1 VegCap daily with a meal or glass of water. Warning: Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed health care practitioner informed when using this product."
+ },
+ "76280044959": {
+  "title": "Supplement Facts",
+  "by": "Solaray (Nutraceutical Corp.)",
+  "serving": "1 Heaping Teaspoon (5 g)",
+  "servings": "45",
+  "rows": [
+   [
+    "Vitamin C (as Ascorbic Acid)",
+    "5,000 mg",
+    "5,556%",
+    0
+   ]
+  ],
+  "foot": "",
+  "other": "None.",
+  "notes": "Directions: Mix 1 heaping teaspoon (5 g) into water or juice and drink with meals. Packaged by weight, not volume; some settling may occur. Warning: Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed health care practitioner informed when using this product."
+ },
+ "76280278774": {
+  "title": "Supplement Facts",
+  "by": "Solaray (Nutraceutical Corp.)",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "Vitamin K (as Menaquinone-7 from Chickpea) (K-2)",
+    "150 mcg",
+    "125%",
+    0
+   ]
+  ],
+  "foot": "",
+  "other": "Cellulose, Vegetable Cellulose Capsule, Glycerol Monostearate, Magnesium Stearate, Fermented Defatted Chickpea Flour Extract and Silica.",
+  "notes": "Directions: Take 1 VegCap daily with a meal or glass of water. Warning: Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed health care practitioner informed when using this product."
+ },
+ "76280016604": {
+  "title": "Supplement Facts",
+  "by": "Solaray (Nutraceutical Corp.)",
+  "serving": "1 VegCap",
+  "servings": "",
+  "rows": [
+   [
+    "White Willow (<i>Salix alba</i>) (bark)",
+    "400 mg",
+    "*",
+    0
+   ]
+  ],
+  "foot": "* Daily Value not established.",
+  "other": "Vegetable Cellulose Capsule, Magnesium Stearate, and Rice Extract Blend.",
+  "notes": "Directions: Take 1 VegCap three times daily with a meal or glass of water. Warning: Do not use if safety seal is broken or missing. Keep out of reach of children. Keep your licensed health care practitioner informed when using this product."
+ },
+ "76280047929": {
+  "title": "Supplement Facts",
+  "by": "Solaray (Nutraceutical Corp.)",
+  "serving": "3 Capsules",
+  "servings": "30",
+  "rows": [
+   [
+    "Vitamin A (as Beta Carotene, Retinyl Palmitate)",
+    "3,500 mcg",
+    "389%",
+    0
+   ],
+   [
+    "Vitamin C (as Ascorbic Acid)",
+    "400 mg",
+    "444%",
+    0
+   ],
+   [
+    "Vitamin D (as Cholecalciferol) (D-3)",
+    "10 mcg",
+    "50%",
+    0
+   ],
+   [
+    "Vitamin E (as d-Alpha Tocopheryl Succinate)",
+    "268 mg",
+    "1,787%",
+    0
+   ],
+   [
+    "Thiamine (as Thiamine Mononitrate) (B-1)",
+    "25 mg",
+    "2,083%",
+    0
+   ],
+   [
+    "Riboflavin (B-2)",
+    "25 mg",
+    "",
+    0
+   ],
+   [
+    "Niacin (as Niacinamide) (B-3)",
+    "40 mg",
+    "250%",
+    0
+   ],
+   [
+    "Folate",
+    "680 mcg DFE<br>(400 mcg Folic Acid)",
+    "170%",
+    0
+   ],
+   [
+    "Vitamin B-12 (as Cyanocobalamin)",
+    "192 mcg",
+    "8,000%",
+    0
+   ],
+   [
+    "Biotin",
+    "300 mcg",
+    "1,000%",
+    0
+   ],
+   [
+    "Pantothenic Acid (from Calcium d-Pantothenate)",
+    "25 mg",
+    "500%",
+    0
+   ],
+   [
+    "Calcium (from Calcium Citrate, Calcium Malate, Calcium Carbonate)",
+    "75 mg",
+    "6%",
+    0
+   ],
+   [
+    "Iodine (from Potassium Iodide and from Kelp [<i>Laminaria spp.</i>])",
+    "150 mcg",
+    "100%",
+    0
+   ],
+   [
+    "Magnesium (from Magnesium Oxide, Magnesium Citrate)",
+    "40 mg",
+    "10%",
+    0
+   ],
+   [
+    "Zinc (from Zinc Citrate)",
+    "12 mg",
+    "109%",
+    0
+   ],
+   [
+    "Selenium (as L-Selenomethionine)",
+    "200 mcg",
+    "364%",
+    0
+   ],
+   [
+    "Copper (from Copper Gluconate)",
+    "2 mg",
+    "222%",
+    0
+   ],
+   [
+    "Manganese (from Manganese Gluconate)",
+    "5 mg",
+    "217%",
+    0
+   ],
+   [
+    "Chromium (from Chromium Arginate)",
+    "188 mcg",
+    "537%",
+    0
+   ],
+   [
+    "Potassium (from Potassium Chloride)",
+    "15 mg",
+    "<1%",
+    0
+   ],
+   [
+    "Carotenoid Complex",
+    "20 mg",
+    "*",
+    1
+   ],
+   [
+    "&nbsp;&nbsp;Tomato Powder, Carrot Powder, Spinach Powder and Broccoli Powder",
+    "",
+    "",
+    0
+   ],
+   [
+    "Boron (from Boric Acid)",
+    "6 mg",
+    "*",
+    0
+   ],
+   [
+    "Bioflavonoids Concentrate (<i>Citrus limonium</i>)",
+    "5 mg",
+    "*",
+    0
+   ],
+   [
+    "Horsetail (aerial extract)",
+    "10 mg",
+    "*",
+    0
+   ],
+   [
+    "Women's Herbal Support Complex",
+    "65 mg",
+    "*",
+    1
+   ],
+   [
+    "&nbsp;&nbsp;Includes Dong Quai (<i>Angelica sinensis</i>) (root); full herb list printed on the label photo",
+    "",
+    "",
+    0
+   ]
+  ],
+  "foot": "* Daily Value not established.",
+  "other": "Printed on the label photo.",
+  "notes": "Riboflavin % Daily Value and the full herbal complex list are too small to read in the photo; see the label."
  }
 }
