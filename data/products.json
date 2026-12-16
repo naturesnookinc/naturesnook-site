@@ -14665,6 +14665,32 @@
  {
   "name": "Comfrey Root",
   "variant": "Organic, cut & sifted",
+  "form": "Bulk \u00b7 1 lb (454 g)",
+  "brand": "Monterey Bay Herb Co",
+  "dept": "Herbs & Tinctures",
+  "price": "31.94",
+  "shelf_price": "31.94",
+  "upc": "747-1",
+  "pos": "COMFREY ROOT ORGANIC C/S",
+  "source": "shelf tags 2026-12-16",
+  "notice": "Label: not for food use"
+ },
+ {
+  "name": "Comfrey Root",
+  "variant": "Organic, cut & sifted",
+  "form": "Bulk \u00b7 4 oz (1/4 lb)",
+  "brand": "Monterey Bay Herb Co",
+  "dept": "Herbs & Tinctures",
+  "price": "14.38",
+  "shelf_price": "14.38",
+  "upc": "747-25",
+  "pos": "COMFREY ROOT ORGANIC C/S",
+  "source": "shelf tags 2026-12-16",
+  "notice": "Label: not for food use"
+ },
+ {
+  "name": "Comfrey Root",
+  "variant": "Organic, cut & sifted",
   "form": "Bulk \u00b7 1 lb",
   "brand": "Starwest Botanicals",
   "dept": "Herbs & Tinctures",
@@ -53105,6 +53131,18 @@
   "source": "bulk herbs R-Y shelf photos 2026-10-16"
  },
  {
+  "name": "Rose Petals",
+  "variant": "Red",
+  "form": "Bulk \u00b7 4 oz (1/4 lb)",
+  "brand": "Monterey Bay Herb Co",
+  "dept": "Herbs & Tinctures",
+  "price": "9.80",
+  "shelf_price": "9.80",
+  "upc": "850046908132",
+  "pos": "ROSE PETALS",
+  "source": "shelf tags 2026-12-16"
+ },
+ {
   "name": "Rosehip Seed Oil",
   "variant": "Organic, cold pressed",
   "form": "Skin oil \u00b7 1 fl oz (30 ml)",
@@ -57178,6 +57216,18 @@
   "upc": "90800000256",
   "pos": "ST. JOHN'S WORT",
   "source": "single herbs & Dr. Christopher shelf photos 2026-10-16"
+ },
+ {
+  "name": "St. John's Wort",
+  "variant": "Organic, cut & sifted",
+  "form": "Bulk \u00b7 1 lb (454 g)",
+  "brand": "Monterey Bay Herb Co",
+  "dept": "Herbs & Tinctures",
+  "price": "23.74",
+  "shelf_price": "23.74",
+  "upc": "5022-1",
+  "pos": "ST JOHNS WORT ORGANIC C/S",
+  "source": "shelf tags 2026-12-16"
  },
  {
   "name": "St. John's Wort",
