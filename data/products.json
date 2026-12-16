@@ -5688,6 +5688,18 @@
  {
   "name": "Beet Root Powder",
   "variant": "Organic",
+  "form": "Bulk \u00b7 4 oz (1/4 lb)",
+  "brand": "Monterey Bay Herb Co",
+  "dept": "Herbs & Tinctures",
+  "price": "22.92",
+  "shelf_price": "22.92",
+  "upc": "1478-25",
+  "pos": "BEET ROOT ORGANIC POWDER",
+  "source": "shelf tags 2026-12-16"
+ },
+ {
+  "name": "Beet Root Powder",
+  "variant": "Organic",
   "form": "Bulk \u00b7 4 oz",
   "brand": "Starwest Botanicals",
   "dept": "Herbs & Tinctures",
@@ -37273,6 +37285,18 @@
   "source": "bulk herbs M-R shelf photos 2026-10-16"
  },
  {
+  "name": "Mullein Leaf",
+  "variant": "Organic, cut & sifted",
+  "form": "Bulk \u00b7 4 oz (1/4 lb)",
+  "brand": "Monterey Bay Herb Co",
+  "dept": "Herbs & Tinctures",
+  "price": "13.68",
+  "shelf_price": "13.68",
+  "upc": "850058867748",
+  "pos": "MULLEIN LEAF ORGANIC C/S",
+  "source": "shelf tags 2026-12-16"
+ },
+ {
   "name": "Mullein Leaf Powder",
   "variant": "",
   "form": "Bulk \u00b7 16 oz",
@@ -39297,6 +39321,18 @@
   "upc": "89836009616",
   "pos": "NETTLE LEAF 16 OZ",
   "source": "bulk herbs M-R shelf photos 2026-10-16"
+ },
+ {
+  "name": "Nettle Leaf",
+  "variant": "Organic, cut & sifted",
+  "form": "Bulk \u00b7 1 lb (454 g)",
+  "brand": "Monterey Bay Herb Co",
+  "dept": "Herbs & Tinctures",
+  "price": "33.00",
+  "shelf_price": "33.00",
+  "upc": "850064730876",
+  "pos": "NETTLE LEAF ORGANIC C/S",
+  "source": "shelf tags 2026-12-16"
  },
  {
   "name": "Nettle Leaf",
@@ -55611,6 +55647,30 @@
   "upc": "89836028204",
   "pos": "SLIPPERY ELM BARK POWDER 16 OZ",
   "source": "bulk herbs R-Y shelf photos 2026-10-16"
+ },
+ {
+  "name": "Slippery Elm Bark Powder",
+  "variant": "Organic",
+  "form": "Bulk \u00b7 1 lb (454 g)",
+  "brand": "Monterey Bay Herb Co",
+  "dept": "Herbs & Tinctures",
+  "price": "70.87",
+  "shelf_price": "70.87",
+  "upc": "3394-1",
+  "pos": "SLIPPERY ELM BARK ORGANIC POWDER",
+  "source": "shelf tags 2026-12-16"
+ },
+ {
+  "name": "Slippery Elm Bark Powder",
+  "variant": "Organic",
+  "form": "Bulk \u00b7 4 oz (1/4 lb)",
+  "brand": "Monterey Bay Herb Co",
+  "dept": "Herbs & Tinctures",
+  "price": "36.32",
+  "shelf_price": "36.32",
+  "upc": "3394-25",
+  "pos": "SLIPPER ELM BARK ORGANIC POWDER",
+  "source": "shelf tags 2026-12-16"
  },
  {
   "name": "Slippery Elm Bark Powder",
