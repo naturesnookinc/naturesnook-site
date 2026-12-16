@@ -9915,6 +9915,18 @@
   "source": "single herbs A-D shelf photos 2026-10-16"
  },
  {
+  "name": "Calendula (Marigold) Flowers",
+  "variant": "Organic, whole",
+  "form": "Bulk \u00b7 4 oz (1/4 lb)",
+  "brand": "Monterey Bay Herb Co",
+  "dept": "Herbs & Tinctures",
+  "price": "15.04",
+  "shelf_price": "15.04",
+  "upc": "850046908088",
+  "pos": "CALENDULA WHOLE ORGANIC 4 OZ",
+  "source": "shelf tags 2026-12-16"
+ },
+ {
   "name": "Calendula Cream",
   "variant": "",
   "form": "Cream \u00b7 2.5 oz (70 g)",
@@ -27179,6 +27191,18 @@
   "source": "bulk herbs H-M shelf photos 2026-10-16"
  },
  {
+  "name": "Hyssop Herb",
+  "variant": "Organic, cut & sifted",
+  "form": "Bulk \u00b7 4 oz (1/4 lb)",
+  "brand": "Monterey Bay Herb Co",
+  "dept": "Herbs & Tinctures",
+  "price": "16.84",
+  "shelf_price": "16.84",
+  "upc": "1053-25",
+  "pos": "HYSSOP HERB ORGANIC C/S",
+  "source": "shelf tags 2026-12-16"
+ },
+ {
   "name": "i-Boost Herbal Kraut",
   "variant": "Organic, fermented, probiotic",
   "form": "Refrigerated \u00b7 16 oz",
@@ -39406,6 +39430,18 @@
   "shelf_price": "33.00",
   "upc": "850064730876",
   "pos": "NETTLE LEAF ORGANIC C/S",
+  "source": "shelf tags 2026-12-16"
+ },
+ {
+  "name": "Nettle Leaf",
+  "variant": "Organic, cut & sifted",
+  "form": "Bulk \u00b7 4 oz (1/4 lb)",
+  "brand": "Monterey Bay Herb Co",
+  "dept": "Herbs & Tinctures",
+  "price": "14.86",
+  "shelf_price": "14.86",
+  "upc": "1465-25",
+  "pos": "NETTLE LEAF ORGANIC C/S 4 OZ",
   "source": "shelf tags 2026-12-16"
  },
  {
@@ -53240,6 +53276,18 @@
  },
  {
   "name": "Rosemary",
+  "variant": "Organic, whole",
+  "form": "Bulk \u00b7 4 oz (1/4 lb)",
+  "brand": "Monterey Bay Herb Co",
+  "dept": "Herbs & Tinctures",
+  "price": "7.80",
+  "shelf_price": "7.80",
+  "upc": "850046908149",
+  "pos": "ROSEMARY WHOLE ORGANIC 4 OZ",
+  "source": "shelf tags 2026-12-16"
+ },
+ {
+  "name": "Rosemary",
   "variant": "Certified organic",
   "form": "Essential oil \u00b7 1 fl oz",
   "brand": "NOW Essential Oils",
@@ -56496,6 +56544,18 @@
   "upc": "32917001634",
   "pos": "TRADITIONAL MEDICINALS ORGANIC SPEARMINT HERBAL TEA",
   "source": "tea aisle photos 2026-10-15"
+ },
+ {
+  "name": "Spearmint Leaf",
+  "variant": "Organic, domestic, cut & sifted",
+  "form": "Bulk \u00b7 4 oz (1/4 lb)",
+  "brand": "Monterey Bay Herb Co",
+  "dept": "Herbs & Tinctures",
+  "price": "14.78",
+  "shelf_price": "14.78",
+  "upc": "1032-25",
+  "pos": "SPEARMINT LEAF ORGANIC C/S 4OZ",
+  "source": "shelf tags 2026-12-16"
  },
  {
   "name": "Spearmint Leaf",
@@ -63065,6 +63125,18 @@
   "upc": "89836025494",
   "pos": "VALERIAN ROOT POWDER 16 OZ",
   "source": "bulk herbs R-Y shelf photos 2026-10-16"
+ },
+ {
+  "name": "Valerian Root Powder",
+  "variant": "Organic",
+  "form": "Bulk \u00b7 4 oz (1/4 lb)",
+  "brand": "Monterey Bay Herb Co",
+  "dept": "Herbs & Tinctures",
+  "price": "28.18",
+  "shelf_price": "28.18",
+  "upc": "508-25",
+  "pos": "VALERIAN ROOT ORGANIC POWDER",
+  "source": "shelf tags 2026-12-16"
  },
  {
   "name": "Valerian Super Calm",
