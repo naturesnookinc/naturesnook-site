@@ -32937,6 +32937,78 @@
   "source": "bulk herbs H-M shelf photos 2026-10-16"
  },
  {
+  "name": "Macadamia Milk",
+  "variant": "Artisan, organic",
+  "form": "32 fl oz (1 qt)",
+  "brand": "Milkadamia",
+  "dept": "Grocery",
+  "price": "7.18",
+  "shelf_price": "7.18",
+  "upc": "850029134329",
+  "pos": "MILK MACADAMIA ARTISN ORGANIC",
+  "source": "shelf tags 2026-12-16"
+ },
+ {
+  "name": "Macadamia Milk",
+  "variant": "Barista",
+  "form": "32 fl oz (1 qt)",
+  "brand": "Milkadamia",
+  "dept": "Grocery",
+  "price": "5.74",
+  "shelf_price": "5.74",
+  "upc": "858045004442",
+  "pos": "MACADAMIA MILK BARISTA",
+  "source": "shelf tags 2026-12-16"
+ },
+ {
+  "name": "Macadamia Milk",
+  "variant": "Creamy (original)",
+  "form": "32 fl oz (1 qt)",
+  "brand": "Milkadamia",
+  "dept": "Grocery",
+  "price": "7.18",
+  "shelf_price": "7.18",
+  "upc": "858045004282",
+  "pos": "MACADAMIA MILK CREAMY",
+  "source": "shelf tags 2026-12-16"
+ },
+ {
+  "name": "Macadamia Milk",
+  "variant": "Unsweetened",
+  "form": "32 fl oz (1 qt)",
+  "brand": "Milkadamia",
+  "dept": "Grocery",
+  "price": "5.74",
+  "shelf_price": "5.74",
+  "upc": "858045004299",
+  "pos": "MACADAMIA MILK UNSWEETENED",
+  "source": "shelf tags 2026-12-16"
+ },
+ {
+  "name": "Macadamia Milk",
+  "variant": "Unsweetened barista",
+  "form": "32 fl oz (1 qt)",
+  "brand": "Milkadamia",
+  "dept": "Grocery",
+  "price": "5.74",
+  "shelf_price": "5.74",
+  "upc": "858045004923",
+  "pos": "UNSWTND BARISTA MICADAMIA MILK",
+  "source": "shelf tags 2026-12-16"
+ },
+ {
+  "name": "Macadamia Milk",
+  "variant": "Unsweetened vanilla",
+  "form": "32 fl oz (1 qt)",
+  "brand": "Milkadamia",
+  "dept": "Grocery",
+  "price": "5.73",
+  "shelf_price": "5.73",
+  "upc": "858045004510",
+  "pos": "MACADAMIA MILK UNSWEETENED VANIL",
+  "source": "shelf tags 2026-12-16"
+ },
+ {
   "name": "MacaRich Super Strength Maca Concentrate",
   "variant": "Gelatinized 4:1, 500 mg, with Korean ginseng",
   "form": "Dietary supplement \u00b7 90 vegetarian capsules",
@@ -43032,6 +43104,18 @@
   "pos": "ORGANIC JUMBO THOMPSON RAISINS",
   "source": "refrigerated bulk dried fruit, nuts, milk & eggs photos 2026-10-21",
   "cold": "fridge"
+ },
+ {
+  "name": "Organic Just Concord Grape Juice",
+  "variant": "100% juice, not from concentrate",
+  "form": "32 fl oz",
+  "brand": "R.W. Knudsen",
+  "dept": "Grocery",
+  "price": "7.86",
+  "shelf_price": "7.86",
+  "upc": "74682107838",
+  "pos": "ORGANIC JUST CONCORD GRAPE JUICE",
+  "source": "shelf tags 2026-12-16"
  },
  {
   "name": "Organic Just Cranberry Juice",
