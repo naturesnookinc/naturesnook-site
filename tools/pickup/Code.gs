@@ -10,6 +10,7 @@
 // Paste the ID of the "NN Mailing List" Google Sheet here (the long code in its web address between /d/ and /edit).
 var SPREADSHEET_ID = 'PASTE_SHEET_ID_HERE';
 var HEADERS = ['Received', 'Order #', 'Status', 'Name', 'Phone', 'Items', 'Estimated total', 'Note', 'Text OK'];
+var SENDER_NAME = "Nature's Nook Pickup Orders";
 var MAX_LINES = 30, MAX_QTY = 10, KEEP_DAYS = 90;
 
 function doGet() {
@@ -52,11 +53,17 @@ function doPost(e) {
 
     var to = PropertiesService.getScriptProperties().getProperty('STORE_EMAIL');
     if (to) {
-      MailApp.sendEmail(to, 'Pickup order #' + id + ' - ' + name,
-        'New pickup order #' + id + '\n\nName: ' + name + '\nPhone: ' + formatPhone_(phone) +
-        '\nCustomer agreed to a text about this order: yes\n\n' + lines.join('\n') +
-        '\n\nEstimated total: $' + total.toFixed(2) + (note ? '\nNote: ' + note : '') +
-        '\n\nOpen the sheet: ' + SpreadsheetApp.openById(SPREADSHEET_ID).getUrl());
+      // Shows as "Nature's Nook Pickup Orders" in the inbox. The address underneath is still the Google account that
+      // deployed this script; to change that too, deploy the script from a store Google account (see README).
+      MailApp.sendEmail({
+        to: to,
+        name: SENDER_NAME,
+        subject: 'Pickup order #' + id + ' - ' + name,
+        body: 'New pickup order #' + id + '\n\nName: ' + name + '\nPhone: ' + formatPhone_(phone) +
+          '\nCustomer agreed to a text about this order: yes\n\n' + lines.join('\n') +
+          '\n\nEstimated total: $' + total.toFixed(2) + (note ? '\nNote: ' + note : '') +
+          '\n\nOpen the sheet: ' + SpreadsheetApp.openById(SPREADSHEET_ID).getUrl()
+      });
     }
     return json_({ ok: true, id: id });
   } catch (err) {

@@ -29,3 +29,9 @@ Check that the number is registered for business texting (carrier 10DLC rules) b
 - Policy pages must say what the form collects before it is live; `golive.py` does that edit together with the switch.
 - Keep the order list in page memory only (no cookies, no localStorage).
 - Never add payments here without updating the policies and terms first.
+
+## Sender name (Dec 16 2026)
+Order emails show as "Nature's Nook Pickup Orders" (`SENDER_NAME` in Code.gs, `name:` option of `MailApp.sendEmail`).
+The address underneath is always the Google account that deployed the script. To hide the personal Gmail address entirely,
+create the Apps Script project while signed in to a store Google account, paste Code.gs, set Script Properties, deploy, and
+send Claude the new /exec URL (golive.py sets it). Updating the live script: Deploy > Manage deployments > pencil > Version: New version > Deploy (the URL stays the same).
