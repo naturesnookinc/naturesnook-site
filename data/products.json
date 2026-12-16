@@ -32314,6 +32314,30 @@
   "source": "bulk herbs H-M shelf photos 2026-10-16"
  },
  {
+  "name": "Lobelia Herb",
+  "variant": "Wildcrafted, cut & sifted",
+  "form": "Bulk \u00b7 1 lb (454 g)",
+  "brand": "Monterey Bay Herb Co",
+  "dept": "Herbs & Tinctures",
+  "price": "32.94",
+  "shelf_price": "32.94",
+  "upc": "484-1",
+  "pos": "LOBELIA HERB WILD CRAFTED C/S",
+  "source": "shelf tags 2026-12-16"
+ },
+ {
+  "name": "Lobelia Herb",
+  "variant": "Wildcrafted, cut & sifted",
+  "form": "Bulk \u00b7 4 oz (1/4 lb)",
+  "brand": "Monterey Bay Herb Co",
+  "dept": "Herbs & Tinctures",
+  "price": "14.82",
+  "shelf_price": "14.82",
+  "upc": "484-25",
+  "pos": "LOBELIA HERB WILD CRAFTED C/S",
+  "source": "shelf tags 2026-12-16"
+ },
+ {
   "name": "Lobelia Herb & Seed Powder",
   "variant": "",
   "form": "Bulk \u00b7 16 oz",
@@ -32336,6 +32360,30 @@
   "upc": "83000003882",
   "pos": "LOBELIA HERB EXTRACT",
   "source": "single herbs K-S shelf photos 2026-10-16"
+ },
+ {
+  "name": "Lobelia Herb Powder",
+  "variant": "Wildcrafted",
+  "form": "Bulk \u00b7 1 lb (454 g)",
+  "brand": "Monterey Bay Herb Co",
+  "dept": "Herbs & Tinctures",
+  "price": "31.78",
+  "shelf_price": "31.78",
+  "upc": "1009-1",
+  "pos": "LOBELIA HERB WILD CRAFT POWDER",
+  "source": "shelf tags 2026-12-16"
+ },
+ {
+  "name": "Lobelia Herb Powder",
+  "variant": "Wildcrafted",
+  "form": "Bulk \u00b7 4 oz (1/4 lb)",
+  "brand": "Monterey Bay Herb Co",
+  "dept": "Herbs & Tinctures",
+  "price": "14.30",
+  "shelf_price": "14.30",
+  "upc": "1009.25",
+  "pos": "LOBELIA HERB WILD CRAFT POWDER",
+  "source": "shelf tags 2026-12-16"
  },
  {
   "name": "Lobelia inflata",

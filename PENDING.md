@@ -134,3 +134,4 @@ AI 'Ask a question': BUILT, dormant (tools/ask/). Waiting on Tylan: Anthropic co
 - Dec 16: added Monterey Bay Herb Co Blessed Thistle c/s 4 oz (store code 1464-25, $11.44) from its tag. No picture yet (tag photo only); waiting on a clean picture.
 - Dec 16: added 5 Monterey Bay Herb Co bulk bags from tags (Nettle Leaf org c/s 1 lb, Mullein Leaf org c/s 4 oz, Slippery Elm Bark Powder org 4 oz + 1 lb, Beet Root Powder org 4 oz). No pictures yet (tag photos only).
 - Dec 16: added 4 more Herb Co bags from tags (St. John's Wort org c/s 1 lb, Rose Petals red 4 oz, Comfrey Root org c/s 4 oz + 1 lb; comfrey shows the label's NOT FOR FOOD USE line). No pictures yet.
+- Dec 16: added 4 Herb Co Lobelia bags from tags (powder 4 oz code '1009.25' as printed on tag, powder 1 lb 1009-1, c/s 4 oz 484-25, c/s 1 lb 484-1). No pictures yet.
