@@ -118095,5 +118095,34 @@
   "foot": "*The % Daily Value (DV) tells you how much a nutrient in a serving of food contributes to a daily diet. 2,000 calories a day is used for general nutrition advice.",
   "other": "Ingredients: Organic concord grape juice.",
   "notes": "Contains 100% juice. Not a significant source of saturated fat, trans fat, cholesterol, vitamin D, calcium and iron. Certified organic by Quality Assurance International."
+ },
+ "1464-25": {
+  "title": "Label Details",
+  "by": "Monterey Bay Herb Co, Watsonville, CA",
+  "serving": "",
+  "servings": "",
+  "rows": [
+   [
+    "Blessed thistle, cut & sifted",
+    "",
+    "",
+    0
+   ],
+   [
+    "Botanical name: <i>Cnicus benedictus</i>",
+    "",
+    "",
+    0
+   ],
+   [
+    "Size: 1/4 lb (113.5 grams)",
+    "",
+    "",
+    0
+   ]
+  ],
+  "foot": "",
+  "other": "",
+  "notes": ""
  }
 }

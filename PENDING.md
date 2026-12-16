@@ -131,3 +131,4 @@ AI 'Ask a question': BUILT, dormant (tools/ask/). Waiting on Tylan: Anthropic co
 - Older-barcode matches used: Gluten Defense 763948039524, Mega-Zyme 763948042500, Chlorofresh softgels 358008035501, Chlorofresh liquid unflavored 358008035020, mint 358008035013.
 - Sambucus Immune 4 oz (33674069745) renamed from "Kids Immune Syrup" to match the label (ages 7+, vitamin C & zinc).
 - Dec 16: added R.W. Knudsen Organic Just Concord Grape 32 oz and 6 Milkadamia Macadamia Milks (shelf tags + pictures + Nutrition Facts). Milkadamia Artisan fiber: uploaded pictures disagree (3 g vs 2 g); used 2 g, which matches its 7% DV. Milkadamia Creamy tag is $7.18 (others $5.73-5.74), entered as tagged.
+- Dec 16: added Monterey Bay Herb Co Blessed Thistle c/s 4 oz (store code 1464-25, $11.44) from its tag. No picture yet (tag photo only); waiting on a clean picture.
