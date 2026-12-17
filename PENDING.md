@@ -159,3 +159,4 @@ Dec 16 2026: container pictures (owner's renders) added as fronts for 17 Bottles
 - Dec 17 (8): clear bottle with white disc cap picture moved to 2 oz Plastic Bottle with Lid 50115; 8 oz white-lid bottle NB-8OZ-WHITE now shows the squeeze bottle with white twist top (Tylan).
 - Dec 17 (9): Sample Vial 50127 picture now has a 1½ in length marker; size line says 1 1/2 in long.
 - Dec 17 (10): amber bottles 1-32 oz and blue 2 oz show pictures of the bottle with each top that fits (data/fits.json, tools/fit_views.py). Dram vials renamed Amber Glass Vial and 10 ml renamed Amber Glass Bottle with Orifice Reducer so they no longer group with the 1-32 oz bottles (empty Type button).
+- Dec 17 (11): lid-on-bottle pictures redone: lids a bit narrower and seated down on the glass ring (no gap).

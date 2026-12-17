@@ -30,14 +30,15 @@ def att_geom(a):
     band = range(max(0, skirt - H // 20), skirt + 1)
     capw = m if tube > 0.5 * m else np.median([w[y] for y in band])  # a plain lid: use its full width
     xs = [np.where(al[y])[0] for y in band]; cx = np.median([(x.min() + x.max()) / 2 for x in xs if len(x)])
-    return capw, skirt, cx
+    return capw, skirt, cx, tube > 0.5 * m
 
 def compose(bu, au):
     b = Image.open(ROOT + f'photo_lib/layers/{bu}.webp').convert('RGBA')
     a = Image.open(ROOT + f'photo_lib/layers/{au}.webp').convert('RGBA')
-    neck, finish = bottle_geom(b); capw, skirt, cx = att_geom(a)
-    s = neck * 1.03 / capw
+    neck, finish = bottle_geom(b); capw, skirt, cx, plain = att_geom(a)
+    s = neck * (0.97 if plain else 1.03) / capw
     a = a.resize((max(1, round(a.width * s)), max(1, round(a.height * s))), Image.LANCZOS); skirt = round(skirt * s); cx = cx * s
+    if plain: skirt -= round(b.height * 0.012)  # plain lids: seat the skirt down on the bead, no gap
     a = a.crop((0, 0, a.width, min(a.height, skirt + (b.height - finish) - 2)))  # dip tubes stay inside the bottle
     bx = max(0, (a.width - b.width) // 2); bal = np.asarray(b)[..., 3][finish] > 100; bxs = np.where(bal)[0]; bcx = (bxs.min() + bxs.max()) / 2
     bx = int(max(0, cx - bcx)) + 400; ax = int(round(bx + bcx - cx))
