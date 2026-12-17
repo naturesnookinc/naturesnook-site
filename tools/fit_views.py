@@ -32,17 +32,18 @@ def att_geom(a):
     xs = [np.where(al[y])[0] for y in band]; cx = np.median([(x.min() + x.max()) / 2 for x in xs if len(x)])
     return capw, skirt, cx, tube > 0.5 * m
 
+BAND = {'50096': (0.40, 0.87), '50097': (0.44, 0.84), '50098': (0.47, 0.84)}
+LIDSCALE = {'50097': 1.04, '50098': 1.1}  # top/bottom of each lid's side band (fraction of render height)
+
 def compose(bu, au):
     b = Image.open(ROOT + f'photo_lib/layers/{bu}.webp').convert('RGBA')
     a = Image.open(ROOT + f'photo_lib/layers/{au}.webp').convert('RGBA')
     neck, finish = bottle_geom(b); capw, skirt, cx, plain = att_geom(a)
-    if plain:  # lid renders are seen from above; flatten the top face so it looks eye-level like the bottle
-        cut = int(a.height * 0.36); top = a.crop((0, 0, a.width, cut)); top = top.resize((a.width, max(1, int(cut * 0.32))), Image.LANCZOS)
-        rest = a.crop((0, cut, a.width, a.height)); n = Image.new('RGBA', (a.width, top.height + rest.height), (0, 0, 0, 0))
-        n.alpha_composite(rest, (0, top.height)); n.alpha_composite(top, (0, 0)); skirt = skirt - cut + top.height; a = n
-    s = neck * (0.97 if plain else 1.03) / capw
+    if plain:  # lid renders are seen from above: keep only the straight ribbed side band (no top face), so it reads eye-level like the bottle
+        t, btm = BAND.get(au, (0.4, 0.86)); a = a.crop((0, int(a.height * t), a.width, int(a.height * btm))); skirt = a.height - 1
+    s = neck * (LIDSCALE.get(au, 0.97) if plain else 1.03) / capw
     a = a.resize((max(1, round(a.width * s)), max(1, round(a.height * s))), Image.LANCZOS); skirt = round(skirt * s); cx = cx * s
-    if plain: skirt -= round(b.height * 0.012)  # plain lids: seat the skirt down on the bead, no gap
+    if plain: skirt -= round(b.height * 0.006)
     a = a.crop((0, 0, a.width, min(a.height, skirt + (b.height - finish) - 2)))  # dip tubes stay inside the bottle
     if plain:  # the flattened lid is shorter than the glass threads on some bottles: hide any glass above the lid
         hide = finish - skirt + int(a.height * 0.15)

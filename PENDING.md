@@ -163,3 +163,4 @@ Dec 16 2026: container pictures (owner's renders) added as fronts for 17 Bottles
 - Dec 17 (12): amber dropper pictures swapped (Tylan): 1 dram 50124 and 2 dram 50126.
 - Dec 17 (13): lids 50096/50097/50098 show only the side view (top views removed, Tylan).
 - Dec 17 (14): lid-on-bottle pictures: lid top flattened to an eye-level angle so it matches the bottle.
+- Dec 17 (15): lid-on-bottle pictures show only the lid's straight side (no top face), per Tylan. Band sizes per lid in BAND/LIDSCALE in tools/fit_views.py.
