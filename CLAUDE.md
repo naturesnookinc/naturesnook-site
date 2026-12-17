@@ -84,3 +84,6 @@ When Tylan asks "do we have X" or "is X in anything", never answer from product 
 
 ## Brand searches (Dec 16 2026)
 Searching a brand name (e.g. "solaray", "dr bronners", "garden of life") shows only that brand's products, plus other products whose own name contains that brand phrase. A brand's first word ("now", "nordic") does the same when no other product name uses that word; otherwise those brands just come first. Code: the "Brand searches" block in `render()` in `index.html` (not touched by `rebuild.py`).
+
+## Bottles with tops that fit (Dec 17 2026)
+`data/fits.json` `{bottleUPC: [attachmentUPC]}` lists the lids, droppers, pumps and sprayers to show on each bottle. `python3 tools/fit_views.py [UPC]` puts each attachment on the bottle (from the owner's transparent renders in `photo_lib/layers/UPC.webp`, nothing cut out) and writes `photo_lib/w|t|s/BOTTLE-fit-ATT.webp`; `rebuild.py` adds them to the picture row under the main picture with a "Shown with: <attachment> $price" line. New bottle or attachment: save its transparent render to `photo_lib/layers/`, add it to `fits.json`, run `fit_views.py`, rebuild, and check the pictures.

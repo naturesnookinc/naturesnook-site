@@ -51,6 +51,10 @@ for u in onsite:
         ph[u]=[_fast(u,k,'w') for k in ks]; ph['_thumbs'][u]=[_fast(u,k,'t') for k in ks]; ph['_strip'][u]=[_fast(u,k,'s') for k in ks]
         if f'{u}-facts.webp' in lib: ph['_facts'][u]=_fast(u,'facts','w'); ph['_thumbs'][u].append(_fast(u,'facts','t')); ph['_strip'][u].append(_fast(u,'facts','s'))
         n+=1
+try:  # data/fits.json {bottleUPC: [attachmentUPC]} -> pictures of the bottle with each attachment (tools/fit_views.py), shown in the picture row
+    _ft=json.load(open(ROOT+'data/fits.json')); _nm={str(p['upc']):p for p in json.load(open(ROOT+'data/products.json'))}
+    ph['_fits']={b:[[x,_nm[x]['name'],_fast(b,'fit-'+x,'w'),_fast(b,'fit-'+x,'s')] for x in xs if x in _nm and f'{b}-fit-{x}.webp' in lib] for b,xs in _ft.items() if b in onsite}
+except FileNotFoundError: pass
 try:  # data/colors.json: {UPC: {"cup": kind, "colors": [[name, hex, kind]]}} -> bottle stays put, lid swipes through colors (photo_lib/w/UPC-<kind>.webp, transparent layers)
     _cl=json.load(open(ROOT+'data/colors.json')); ph['_colors']={u:{'cup':_fast(u,v['cup'],'w'),'c':[[n,hx,_fast(u,k,'w')] for n,hx,k in v['colors'] if f'{u}-{k}.webp' in lib]} for u,v in _cl.items() if u in onsite and f"{u}-{v['cup']}.webp" in lib}
 except Exception as e: print('colors skipped',e)

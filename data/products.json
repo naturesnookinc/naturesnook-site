@@ -2922,66 +2922,6 @@
   "source": "bottles & supplies shelf photos 2026-10-14"
  },
  {
-  "name": "Amber Glass Bottle",
-  "variant": "With lid & orifice reducer",
-  "form": "Bottle \u00b7 1/3 dram",
-  "brand": "Nature's Nook",
-  "dept": "Bottles & Supplies",
-  "price": "0.79",
-  "shelf_price": "0.79",
-  "upc": "50120",
-  "pos": "AMBER 1/3 DRAM W/ ORIFICE REDU",
-  "source": "aromatherapy, ear care & home shelf photos 2026-10-14"
- },
- {
-  "name": "Amber Glass Bottle",
-  "variant": "With lid & orifice reducer",
-  "form": "Bottle \u00b7 1/2 dram",
-  "brand": "Nature's Nook",
-  "dept": "Bottles & Supplies",
-  "price": "0.85",
-  "shelf_price": "0.85",
-  "upc": "50121",
-  "pos": "AMBER 1/2 DRAM W/ ORIFICE REDU",
-  "source": "aromatherapy, ear care & home shelf photos 2026-10-14"
- },
- {
-  "name": "Amber Glass Bottle",
-  "variant": "With lid & orifice reducer",
-  "form": "Bottle \u00b7 1 dram",
-  "brand": "Nature's Nook",
-  "dept": "Bottles & Supplies",
-  "price": "0.89",
-  "shelf_price": "0.89",
-  "upc": "50123",
-  "pos": "AMBER 1 DRAM W/ ORIFICE REDUCE",
-  "source": "aromatherapy, ear care & home shelf photos 2026-10-14"
- },
- {
-  "name": "Amber Glass Bottle",
-  "variant": "With lid & orifice reducer",
-  "form": "Bottle \u00b7 5/8 dram",
-  "brand": "Nature's Nook",
-  "dept": "Bottles & Supplies",
-  "price": "0.85",
-  "shelf_price": "0.85",
-  "upc": "50122",
-  "pos": "AMBER 5/8 DRAM W/ ORIFICE REDU",
-  "source": "aromatherapy, ear care & home shelf photos 2026-10-14"
- },
- {
-  "name": "Amber Glass Bottle",
-  "variant": "With orifice reducer",
-  "form": "Bottle \u00b7 10 ml",
-  "brand": "Nature's Nook",
-  "dept": "Bottles & Supplies",
-  "price": "0.79",
-  "shelf_price": "0.79",
-  "upc": "50129",
-  "pos": "10 ML AMBER GLASS BOTTLE W/ OR",
-  "source": "aromatherapy, ear care & home shelf photos 2026-10-14"
- },
- {
   "name": "Amber Glass Bottle with Dropper",
   "variant": "",
   "form": "Bottle \u00b7 1 dram",
@@ -3006,6 +2946,18 @@
   "source": "aromatherapy, ear care & home shelf photos 2026-10-14"
  },
  {
+  "name": "Amber Glass Bottle with Orifice Reducer",
+  "variant": "",
+  "form": "Bottle \u00b7 10 ml",
+  "brand": "Nature's Nook",
+  "dept": "Bottles & Supplies",
+  "price": "0.79",
+  "shelf_price": "0.79",
+  "upc": "50129",
+  "pos": "10 ML AMBER GLASS BOTTLE W/ OR",
+  "source": "aromatherapy, ear care & home shelf photos 2026-10-14"
+ },
+ {
   "name": "Amber Glass Roll-on Bottle",
   "variant": "Steel roller",
   "form": "Bottle \u00b7 0.35 oz",
@@ -3015,6 +2967,54 @@
   "shelf_price": "1.19",
   "upc": "50132",
   "pos": "AMBER GLASS ROLLER W/ STEEL AP",
+  "source": "aromatherapy, ear care & home shelf photos 2026-10-14"
+ },
+ {
+  "name": "Amber Glass Vial",
+  "variant": "With lid & orifice reducer",
+  "form": "Bottle \u00b7 1/3 dram",
+  "brand": "Nature's Nook",
+  "dept": "Bottles & Supplies",
+  "price": "0.79",
+  "shelf_price": "0.79",
+  "upc": "50120",
+  "pos": "AMBER 1/3 DRAM W/ ORIFICE REDU",
+  "source": "aromatherapy, ear care & home shelf photos 2026-10-14"
+ },
+ {
+  "name": "Amber Glass Vial",
+  "variant": "With lid & orifice reducer",
+  "form": "Bottle \u00b7 1/2 dram",
+  "brand": "Nature's Nook",
+  "dept": "Bottles & Supplies",
+  "price": "0.85",
+  "shelf_price": "0.85",
+  "upc": "50121",
+  "pos": "AMBER 1/2 DRAM W/ ORIFICE REDU",
+  "source": "aromatherapy, ear care & home shelf photos 2026-10-14"
+ },
+ {
+  "name": "Amber Glass Vial",
+  "variant": "With lid & orifice reducer",
+  "form": "Bottle \u00b7 1 dram",
+  "brand": "Nature's Nook",
+  "dept": "Bottles & Supplies",
+  "price": "0.89",
+  "shelf_price": "0.89",
+  "upc": "50123",
+  "pos": "AMBER 1 DRAM W/ ORIFICE REDUCE",
+  "source": "aromatherapy, ear care & home shelf photos 2026-10-14"
+ },
+ {
+  "name": "Amber Glass Vial",
+  "variant": "With lid & orifice reducer",
+  "form": "Bottle \u00b7 5/8 dram",
+  "brand": "Nature's Nook",
+  "dept": "Bottles & Supplies",
+  "price": "0.85",
+  "shelf_price": "0.85",
+  "upc": "50122",
+  "pos": "AMBER 5/8 DRAM W/ ORIFICE REDU",
   "source": "aromatherapy, ear care & home shelf photos 2026-10-14"
  },
  {
