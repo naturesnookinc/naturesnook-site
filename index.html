@@ -1977,6 +1977,11 @@ header.scrolled{box-shadow:0 10px 24px -20px rgba(27,31,28,.5)}
       var isCont=function(x){return x[0]==='Bottles & Supplies'&&/bottle|jar\b|jug|vial|tube|lid\b|dropper|sprayer|pump/i.test(x[2])};
       current=items.filter(isCont).concat(current.filter(function(x){return !isCont(x)}));
     }
+    // Bulk herb searches: bulk herbs and herbal teas, then bulk spices from the herb companies. Not the bulk nuts, dried fruit and candy we bag in the store.
+    if(state.dept==='All'&&/^(organic |loose )?bulk (herbs?|botanicals?|teas?|herbs? (and|&) spices?)$|^(loose|dried) herbs?$|^herbs? (in )?bulk$/.test(raw)){
+      var isBulk=function(x){return /^bulk\b/i.test(x[4])}, HB=/^(Starwest Botanicals|Frontier Co-op|Best Botanicals|Monterey Bay Herb Co)$/;
+      current=items.filter(function(x){return isBulk(x)&&(x[0]==='Herbs & Tinctures'||x[0]==='Teas')}).concat(items.filter(function(x){return isBulk(x)&&x[0]==='Grocery'&&HB.test(x[1])}));
+    }
     // Electrolyte / hydration searches: always lead with Superieur, then every Re-Lyte product
     if(state.dept==='All'&&/\belectrolytes?\b|\bhydrat/.test(raw)){
       var isSup=function(x){return x[1]==='Superieur'}, isRe=function(x){return /^re-lyte/i.test(x[2])};
