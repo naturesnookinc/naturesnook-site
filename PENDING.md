@@ -161,3 +161,4 @@ Dec 16 2026: container pictures (owner's renders) added as fronts for 17 Bottles
 - Dec 17 (10): amber bottles 1-32 oz and blue 2 oz show pictures of the bottle with each top that fits (data/fits.json, tools/fit_views.py). Dram vials renamed Amber Glass Vial and 10 ml renamed Amber Glass Bottle with Orifice Reducer so they no longer group with the 1-32 oz bottles (empty Type button).
 - Dec 17 (11): lid-on-bottle pictures redone: lids a bit narrower and seated down on the glass ring (no gap).
 - Dec 17 (12): amber dropper pictures swapped (Tylan): 1 dram 50124 and 2 dram 50126.
+- Dec 17 (13): lids 50096/50097/50098 show only the side view (top views removed, Tylan).
