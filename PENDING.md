@@ -157,3 +157,4 @@ Dec 16 2026: container pictures (owner's renders) added as fronts for 17 Bottles
 - Dec 17 (6): Congestion Tea .25 lb (600000-25, $9.00) and .5 lb (600000-50, $18.00) added, priced by weight from the $35.99/lb tag, with bag pictures.
 - Dec 17 (7): one top view per lid (alt2): smallest top view on Small 50096, underside-looking view on Medium 50097, largest top view on Large 50098 (matched by size); squeeze bottle with white twist top added as 2nd picture on NB-8OZ-WHITE; extra pump picture removed (pumps have one picture each).
 - Dec 17 (8): clear bottle with white disc cap picture moved to 2 oz Plastic Bottle with Lid 50115; 8 oz white-lid bottle NB-8OZ-WHITE now shows the squeeze bottle with white twist top (Tylan).
+- Dec 17 (9): Sample Vial 50127 picture now has a 1½ in length marker; size line says 1 1/2 in long.
