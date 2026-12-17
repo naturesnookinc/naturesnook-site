@@ -7365,18 +7365,6 @@
   "source": "Omega & oils aisle photos 2026-10-15"
  },
  {
-  "name": "Black Trigger Sprayer",
-  "variant": "Spray/stream nozzle, fits 8, 16 & 32 oz",
-  "form": "Sprayer \u00b7 1 each",
-  "brand": "Nature's Nook",
-  "dept": "Bottles & Supplies",
-  "price": "1.99",
-  "shelf_price": "1.99",
-  "upc": "50106",
-  "pos": "BLACK TRIGGER SPRAYER",
-  "source": "bottles & supplies shelf photos 2026-10-14"
- },
- {
   "name": "Black Walnut",
   "variant": "",
   "form": "Herbal supplement \u00b7 1 fl oz (30 ml)",
@@ -13074,6 +13062,18 @@
   "upc": "767963020956",
   "pos": "CINNAMON POWDER 16 OZ",
   "source": "bulk herbs C shelf photos 2026-10-16"
+ },
+ {
+  "name": "Cinnamon Sticks",
+  "variant": "6\"",
+  "form": "Bulk \u00b7 4 oz",
+  "brand": "Nature's Nook",
+  "dept": "Herbs & Tinctures",
+  "price": "12.40",
+  "shelf_price": "12.40",
+  "upc": "767963127136",
+  "pos": "STARWEST CINNAMON STICKS 4OZ",
+  "source": "shelf tags 2026-12-17"
  },
  {
   "name": "Cinnamon Sticks",
@@ -23233,7 +23233,7 @@
  {
   "name": "Ginger Root Powder",
   "variant": "Organic",
-  "form": "Bulk \u00b7 4 oz",
+  "form": "Bulk \u00b7 4.09 oz (116 g)",
   "brand": "Frontier Co-op",
   "dept": "Grocery",
   "price": "12.19",
@@ -26329,6 +26329,18 @@
   "source": "shelf tags 2026-12-16"
  },
  {
+  "name": "Hibiscus Flowers",
+  "variant": "Organic, cut & sifted",
+  "form": "Bulk \u00b7 4 oz",
+  "brand": "Starwest Botanicals",
+  "dept": "Herbs & Tinctures",
+  "price": "7.89",
+  "shelf_price": "7.89",
+  "upc": "767963105684",
+  "pos": "STARWEST BOTANICALS HIBISCUS FLOWER C/S 4 OZ",
+  "source": "shelf tags 2026-12-17"
+ },
+ {
   "name": "Hibiscus Tea",
   "variant": "Organic",
   "form": "Tea \u00b7 18 tea bags",
@@ -26872,8 +26884,8 @@
   "source": "single herbs E-K & Kyolic shelf photos 2026-10-16"
  },
  {
-  "name": "Horsetail Herb Powder",
-  "variant": "",
+  "name": "Horsetail Herb",
+  "variant": "Organic, cut & sifted (shavegrass)",
   "form": "Bulk \u00b7 16 oz",
   "brand": "Starwest Botanicals",
   "dept": "Herbs & Tinctures",
@@ -27273,6 +27285,18 @@
   "upc": "767963125170",
   "pos": "HYSSOP 4 OZ",
   "source": "bulk herbs H-M shelf photos 2026-10-16"
+ },
+ {
+  "name": "Hyssop Herb",
+  "variant": "Organic, cut & sifted",
+  "form": "Bulk \u00b7 16 oz",
+  "brand": "Frontier Co-op",
+  "dept": "Herbs & Tinctures",
+  "price": "36.59",
+  "shelf_price": "36.59",
+  "upc": "89836009883",
+  "pos": "FRONTIER HYSSOP ORGANIC C/S 16 OZ",
+  "source": "shelf tags 2026-12-17"
  },
  {
   "name": "Hyssop Herb",
@@ -40418,6 +40442,18 @@
  {
   "name": "Oatstraw",
   "variant": "Organic, cut & sifted",
+  "form": "Bulk \u00b7 1 lb",
+  "brand": "Starwest Botanicals",
+  "dept": "Herbs & Tinctures",
+  "price": "31.38",
+  "shelf_price": "31.38",
+  "upc": "767963024695",
+  "pos": "STARWEST OAT STRAW ORGANIC",
+  "source": "shelf tags 2026-12-17"
+ },
+ {
+  "name": "Oatstraw",
+  "variant": "Organic, cut & sifted",
   "form": "Bulk \u00b7 4 oz",
   "brand": "Starwest Botanicals",
   "dept": "Herbs & Tinctures",
@@ -46311,7 +46347,7 @@
   "name": "Passion Flower Herb Powder",
   "variant": "",
   "form": "Bulk \u00b7 4 oz",
-  "brand": "Starwest Botanicals",
+  "brand": "Nature's Nook",
   "dept": "Herbs & Tinctures",
   "price": "14.35",
   "shelf_price": "14.35",
@@ -61426,6 +61462,18 @@
   "pos": "BT TRIFLORA",
   "source": "topicals aisle photos 2026-10-14",
   "msrp": "17.49"
+ },
+ {
+  "name": "Trigger Sprayer",
+  "variant": "White or black, spray/stream nozzle, fits 8, 16 & 32 oz",
+  "form": "Sprayer \u00b7 1 each",
+  "brand": "Nature's Nook",
+  "dept": "Bottles & Supplies",
+  "price": "1.99",
+  "shelf_price": "1.99",
+  "upc": "50106",
+  "pos": "BLACK TRIGGER SPRAYER",
+  "source": "bottles & supplies shelf photos 2026-10-14"
  },
  {
   "name": "TriGuard Plus Immune",
