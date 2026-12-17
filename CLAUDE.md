@@ -81,3 +81,6 @@ When Tylan asks "do we have X" or "is X in anything", never answer from product 
 - Caps: per visitor 15 questions / $0.02 a day, site $2 a day / $30 a month (Script Properties). Questions are not stored.
 - The model's rules (`SYSTEM` in Code.gs) follow the no-health-claims rule: label facts only, pregnancy/meds questions get the label's own warning plus "ask your doctor or pharmacist", never "safe".
 
+
+## Brand searches (Dec 16 2026)
+Searching a brand name (e.g. "solaray", "dr bronners", "garden of life") shows only that brand's products, plus other products whose own name contains that brand phrase. A brand's first word ("now", "nordic") does the same when no other product name uses that word; otherwise those brands just come first. Code: the "Brand searches" block in `render()` in `index.html` (not touched by `rebuild.py`).
