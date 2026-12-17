@@ -11019,6 +11019,18 @@
   "source": "Spice aisle photos 2026-10-15"
  },
  {
+  "name": "Cayenne Pepper 40M HU",
+  "variant": "Organic, ground",
+  "form": "Bulk \u00b7 1 lb (454 g)",
+  "brand": "Monterey Bay Herb Co",
+  "dept": "Herbs & Tinctures",
+  "price": "28.80",
+  "shelf_price": "28.80",
+  "upc": "21812-1",
+  "pos": "CAYENNE 40 HU ORGANIC POWDER",
+  "source": "shelf tags 2026-12-16"
+ },
+ {
   "name": "Cayenne Pepper Powder",
   "variant": "90,000 H.U.",
   "form": "Bulk \u00b7 4 oz",
@@ -11815,6 +11827,18 @@
   "upc": "819005010149",
   "pos": "ORGANIC CHAMOMILE TEA",
   "source": "tea aisle photos 2026-10-15"
+ },
+ {
+  "name": "Chamomile Flowers",
+  "variant": "Organic, whole",
+  "form": "Bulk \u00b7 4 oz (1/4 lb)",
+  "brand": "Monterey Bay Herb Co",
+  "dept": "Herbs & Tinctures",
+  "price": "20.80",
+  "shelf_price": "20.80",
+  "upc": "101-25",
+  "pos": "CHAMOMILE WHOLE ORGANIC 4OZ",
+  "source": "shelf tags 2026-12-16"
  },
  {
   "name": "Chamomile Flowers",
@@ -13761,6 +13785,30 @@
   "upc": "89836184160",
   "pos": "CLOVES HAND SELECT WHOLE",
   "source": "Spice aisle photos 2026-10-15"
+ },
+ {
+  "name": "Cloves",
+  "variant": "Organic, whole",
+  "form": "Bulk \u00b7 1 lb (454 g)",
+  "brand": "Monterey Bay Herb Co",
+  "dept": "Herbs & Tinctures",
+  "price": "52.38",
+  "shelf_price": "52.38",
+  "upc": "762-1",
+  "pos": "CLOVES WHOLE ORGANIC 1LB",
+  "source": "shelf tags 2026-12-16"
+ },
+ {
+  "name": "Cloves",
+  "variant": "Organic, whole",
+  "form": "Bulk \u00b7 4 oz (1/4 lb)",
+  "brand": "Monterey Bay Herb Co",
+  "dept": "Herbs & Tinctures",
+  "price": "23.58",
+  "shelf_price": "23.58",
+  "upc": "762-25",
+  "pos": "CLOVES WHOLE ORGANIC 4OZ",
+  "source": "shelf tags 2026-12-16"
  },
  {
   "name": "Cobra",
@@ -21272,6 +21320,18 @@
  {
   "name": "Fenugreek Seed Powder",
   "variant": "Organic",
+  "form": "Bulk \u00b7 4 oz (1/4 lb)",
+  "brand": "Monterey Bay Herb Co",
+  "dept": "Herbs & Tinctures",
+  "price": "7.16",
+  "shelf_price": "7.16",
+  "upc": "3426-25",
+  "pos": "FENUGREEK SEED ORGANIC POWD 4OZ",
+  "source": "shelf tags 2026-12-16"
+ },
+ {
+  "name": "Fenugreek Seed Powder",
+  "variant": "Organic",
   "form": "Bulk \u00b7 16 oz",
   "brand": "Starwest Botanicals",
   "dept": "Herbs & Tinctures",
@@ -26245,6 +26305,30 @@
   "source": "bulk herbs C-H shelf photos 2026-10-16"
  },
  {
+  "name": "Hibiscus Flowers",
+  "variant": "Organic, whole",
+  "form": "Bulk \u00b7 1 lb (454 g)",
+  "brand": "Monterey Bay Herb Co",
+  "dept": "Herbs & Tinctures",
+  "price": "22.38",
+  "shelf_price": "22.38",
+  "upc": "1414-1",
+  "pos": "HIBISCUS FLOWER WHOLE ORGANIC1LB",
+  "source": "shelf tags 2026-12-16"
+ },
+ {
+  "name": "Hibiscus Flowers",
+  "variant": "Organic, whole",
+  "form": "Bulk \u00b7 4 oz (1/4 lb)",
+  "brand": "Monterey Bay Herb Co",
+  "dept": "Herbs & Tinctures",
+  "price": "10.19",
+  "shelf_price": "10.19",
+  "upc": "1414-25",
+  "pos": "HIBISCUS FLOWER WHOLE ORGANIC 4O",
+  "source": "shelf tags 2026-12-16"
+ },
+ {
   "name": "Hibiscus Tea",
   "variant": "Organic",
   "form": "Tea \u00b7 18 tea bags",
@@ -30914,6 +30998,18 @@
   "upc": "90700015046",
   "pos": "LEMON BALM",
   "source": "single herbs K-S shelf photos 2026-10-16"
+ },
+ {
+  "name": "Lemon Balm",
+  "variant": "Organic, cut & sifted",
+  "form": "Bulk \u00b7 1 lb (454 g)",
+  "brand": "Monterey Bay Herb Co",
+  "dept": "Herbs & Tinctures",
+  "price": "36.94",
+  "shelf_price": "36.94",
+  "upc": "1805-1",
+  "pos": "LEMON BALM ORGANIC C/S 1LB",
+  "source": "shelf tags 2026-12-16"
  },
  {
   "name": "Lemon Balm",
@@ -40334,6 +40430,18 @@
  {
   "name": "Oatstraw Powder",
   "variant": "Organic",
+  "form": "Bulk \u00b7 4 oz (1/4 lb)",
+  "brand": "Monterey Bay Herb Co",
+  "dept": "Herbs & Tinctures",
+  "price": "13.72",
+  "shelf_price": "13.72",
+  "upc": "1358-25",
+  "pos": "OATSTRAW ORGANIC POWDER",
+  "source": "shelf tags 2026-12-16"
+ },
+ {
+  "name": "Oatstraw Powder",
+  "variant": "Organic",
   "form": "Bulk \u00b7 4 oz",
   "brand": "Starwest Botanicals",
   "dept": "Herbs & Tinctures",
@@ -46381,6 +46489,18 @@
   "upc": "89836009548",
   "pos": "PAU D'ARCO POWDER 16 OZ",
   "source": "bulk herbs M-R shelf photos 2026-10-16"
+ },
+ {
+  "name": "Pau d'Arco Powder",
+  "variant": "Ipe roxo",
+  "form": "Bulk \u00b7 4 oz (1/4 lb)",
+  "brand": "Monterey Bay Herb Co",
+  "dept": "Herbs & Tinctures",
+  "price": "12.92",
+  "shelf_price": "12.92",
+  "upc": "1521-25",
+  "pos": "PAU D'ARCO POWDER 4OZ",
+  "source": "shelf tags 2026-12-16"
  },
  {
   "name": "Pausitivi-T",
@@ -53217,6 +53337,18 @@
  {
   "name": "Rose Petals",
   "variant": "Red",
+  "form": "Bulk \u00b7 1 lb (454 g)",
+  "brand": "Monterey Bay Herb Co",
+  "dept": "Herbs & Tinctures",
+  "price": "20.56",
+  "shelf_price": "20.56",
+  "upc": "131-1",
+  "pos": "ROSE PETALS 1LB",
+  "source": "shelf tags 2026-12-16"
+ },
+ {
+  "name": "Rose Petals",
+  "variant": "Red",
   "form": "Bulk \u00b7 4 oz (1/4 lb)",
   "brand": "Monterey Bay Herb Co",
   "dept": "Herbs & Tinctures",
@@ -56843,6 +56975,18 @@
   "pos": "ORG SPIRULINA 1000 MG 120 TABS",
   "source": "Greens aisle photos 2026-10-15",
   "msrp": "21.99"
+ },
+ {
+  "name": "Spirulina Powder",
+  "variant": "Organic",
+  "form": "Bulk \u00b7 4 oz (1/4 lb)",
+  "brand": "Monterey Bay Herb Co",
+  "dept": "Herbs & Tinctures",
+  "price": "19.96",
+  "shelf_price": "19.96",
+  "upc": "1476-25",
+  "pos": "SPIRULINA ORGANIC POWDER 4 OZ",
+  "source": "shelf tags 2026-12-16"
  },
  {
   "name": "Spirulina Powder",
@@ -61853,6 +61997,30 @@
   "upc": "89836310750",
   "pos": "TURMERIC ROOT POWDER 6.21 OZ",
   "source": "bulk herbs R-Y shelf photos 2026-10-16"
+ },
+ {
+  "name": "Turmeric Root Powder",
+  "variant": "Organic",
+  "form": "Bulk \u00b7 1 lb (454 g)",
+  "brand": "Monterey Bay Herb Co",
+  "dept": "Herbs & Tinctures",
+  "price": "19.70",
+  "shelf_price": "19.70",
+  "upc": "1866-1",
+  "pos": "TURMERIC ROOT ORGANIC POWDER",
+  "source": "shelf tags 2026-12-16"
+ },
+ {
+  "name": "Turmeric Root Powder",
+  "variant": "Organic",
+  "form": "Bulk \u00b7 4 oz (1/4 lb)",
+  "brand": "Monterey Bay Herb Co",
+  "dept": "Herbs & Tinctures",
+  "price": "8.86",
+  "shelf_price": "8.86",
+  "upc": "1866-25",
+  "pos": "TURMERIC ROOT ORGANIC POWDER",
+  "source": "shelf tags 2026-12-16"
  },
  {
   "name": "Turmeric Supreme Gummies",
@@ -67562,6 +67730,18 @@
   "upc": "76280016901",
   "pos": "YARROW",
   "source": "single herbs & Dr. Christopher shelf photos 2026-10-16"
+ },
+ {
+  "name": "Yarrow Flower",
+  "variant": "Organic, cut & sifted",
+  "form": "Bulk \u00b7 4 oz (1/4 lb)",
+  "brand": "Monterey Bay Herb Co",
+  "dept": "Herbs & Tinctures",
+  "price": "13.06",
+  "shelf_price": "13.06",
+  "upc": "3500-25",
+  "pos": "YARROW FLOWER ORGANIC C/S 4OZ",
+  "source": "shelf tags 2026-12-16"
  },
  {
   "name": "Yarrow Flower Powder",
