@@ -123413,5 +123413,75 @@
   "foot": "",
   "other": "",
   "notes": ""
+ },
+ "600000-25": {
+  "title": "Label Details",
+  "by": "Nature's Nook, Rexburg, ID",
+  "serving": "",
+  "servings": "",
+  "rows": [
+   [
+    "Organic Congestion Tea",
+    "",
+    "",
+    0
+   ],
+   [
+    "Contains: comfrey, mullein, nettle, blue vervain, peppermint, lobelia, fenugreek (from the shelf sign)",
+    "",
+    "",
+    0
+   ],
+   [
+    "Net weight: .25 lb",
+    "",
+    "",
+    0
+   ],
+   [
+    "Packed by Nature's Nook",
+    "",
+    "",
+    0
+   ]
+  ],
+  "foot": "",
+  "other": "",
+  "notes": ""
+ },
+ "600000-50": {
+  "title": "Label Details",
+  "by": "Nature's Nook, Rexburg, ID",
+  "serving": "",
+  "servings": "",
+  "rows": [
+   [
+    "Organic Congestion Tea",
+    "",
+    "",
+    0
+   ],
+   [
+    "Contains: comfrey, mullein, nettle, blue vervain, peppermint, lobelia, fenugreek (from the shelf sign)",
+    "",
+    "",
+    0
+   ],
+   [
+    "Net weight: .5 lb",
+    "",
+    "",
+    0
+   ],
+   [
+    "Packed by Nature's Nook",
+    "",
+    "",
+    0
+   ]
+  ],
+  "foot": "",
+  "other": "",
+  "notes": ""
  }
 }

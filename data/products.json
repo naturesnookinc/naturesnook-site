@@ -15009,6 +15009,30 @@
   "source": "bulk herbs C-H shelf photos 2026-10-16"
  },
  {
+  "name": "Congestion Tea",
+  "variant": "Organic: comfrey, mullein, nettle, blue vervain, peppermint, lobelia & fenugreek",
+  "form": "Bulk \u00b7 .5 lb",
+  "brand": "Nature's Nook",
+  "dept": "Teas",
+  "price": "18.00",
+  "shelf_price": "18.00",
+  "upc": "600000-50",
+  "pos": "CONGESTION TEA 1 LB",
+  "source": "sold by weight from 1 lb tag ($35.99/lb), 2026-12-17"
+ },
+ {
+  "name": "Congestion Tea",
+  "variant": "Organic: comfrey, mullein, nettle, blue vervain, peppermint, lobelia & fenugreek",
+  "form": "Bulk \u00b7 .25 lb",
+  "brand": "Nature's Nook",
+  "dept": "Teas",
+  "price": "9.00",
+  "shelf_price": "9.00",
+  "upc": "600000-25",
+  "pos": "CONGESTION TEA 1 LB",
+  "source": "sold by weight from 1 lb tag ($35.99/lb), 2026-12-17"
+ },
+ {
   "name": "Cool Cayenne",
   "variant": "40,000 heat units, digestion aid",
   "form": "90 veg capsules",
