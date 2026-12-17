@@ -36,10 +36,17 @@ def compose(bu, au):
     b = Image.open(ROOT + f'photo_lib/layers/{bu}.webp').convert('RGBA')
     a = Image.open(ROOT + f'photo_lib/layers/{au}.webp').convert('RGBA')
     neck, finish = bottle_geom(b); capw, skirt, cx, plain = att_geom(a)
+    if plain:  # lid renders are seen from above; flatten the top face so it looks eye-level like the bottle
+        cut = int(a.height * 0.36); top = a.crop((0, 0, a.width, cut)); top = top.resize((a.width, max(1, int(cut * 0.32))), Image.LANCZOS)
+        rest = a.crop((0, cut, a.width, a.height)); n = Image.new('RGBA', (a.width, top.height + rest.height), (0, 0, 0, 0))
+        n.alpha_composite(rest, (0, top.height)); n.alpha_composite(top, (0, 0)); skirt = skirt - cut + top.height; a = n
     s = neck * (0.97 if plain else 1.03) / capw
     a = a.resize((max(1, round(a.width * s)), max(1, round(a.height * s))), Image.LANCZOS); skirt = round(skirt * s); cx = cx * s
     if plain: skirt -= round(b.height * 0.012)  # plain lids: seat the skirt down on the bead, no gap
     a = a.crop((0, 0, a.width, min(a.height, skirt + (b.height - finish) - 2)))  # dip tubes stay inside the bottle
+    if plain:  # the flattened lid is shorter than the glass threads on some bottles: hide any glass above the lid
+        hide = finish - skirt + int(a.height * 0.15)
+        if hide > 0: b = b.copy(); b.paste((0, 0, 0, 0), (0, 0, b.width, hide))
     bx = max(0, (a.width - b.width) // 2); bal = np.asarray(b)[..., 3][finish] > 100; bxs = np.where(bal)[0]; bcx = (bxs.min() + bxs.max()) / 2
     bx = int(max(0, cx - bcx)) + 400; ax = int(round(bx + bcx - cx))
     top = max(0, skirt - finish)  # attachment top above bottle top
