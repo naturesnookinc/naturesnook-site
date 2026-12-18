@@ -47035,7 +47035,7 @@
  },
  {
   "name": "Peppermint Leaf",
-  "variant": "Organic, cut & sifted",
+  "variant": "Cut & sifted",
   "form": "Bulk \u00b7 4 oz",
   "brand": "Starwest Botanicals",
   "dept": "Teas",
@@ -48074,6 +48074,18 @@
   "upc": "P01518-C16",
   "pos": "POKE ROOT 16 OZ",
   "source": "bulk herbs M-R shelf photos 2026-10-16"
+ },
+ {
+  "name": "Poke Root",
+  "variant": "Powder",
+  "form": "Bulk \u00b7 16 oz",
+  "brand": "Best Botanicals",
+  "dept": "Herbs & Tinctures",
+  "price": "39.99",
+  "shelf_price": "39.99",
+  "upc": "P01518-P16",
+  "pos": "POKE ROOT ORGANIC POWDER",
+  "source": "shelf tag 2026-12-18 (P71824)"
  },
  {
   "name": "Pomegranate Oil",
