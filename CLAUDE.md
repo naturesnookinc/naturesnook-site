@@ -27,6 +27,7 @@ Live at **naturesnook.co** via GitHub Pages (this repo's `main` branch, root fol
 - When Tylan says "remove" a product, delete it from `data/products.json` entirely (no notice, no hiding); the `notice` line below is only for when he says it is being discontinued but still on the shelf.
 - Discontinued brands: set `notice` on the product in `data/products.json` (shown as a plain line under the price in the product view). Biochem has it (Nov 2026). Remove the product when it sells out.
 - Cold items: `cold` in `data/products.json` (`fridge` or `freezer`) shows "Kept cold: you'll find this in the refrigerator" (or freezer) in the product view. Set it on new refrigerated/frozen products.
+- Shelf tags that say "Western" / "Western Botanicals" are the same products as Best Botanicals bags (same company). Match them to the Best Botanicals listing and use the tag price.
 - Never add manufacturer/brand coupons. Yellow staff-pick tags go in `fav`.
 - The register (Catapult) inventory export is private and is **not** stored in this public repo.
 
