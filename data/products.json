@@ -42945,6 +42945,42 @@
   "source": "flour, grains, beans & rice shelf photos 2026-10-20"
  },
  {
+  "brand": "Honey Stinger",
+  "dept": "Grocery",
+  "price": "1.74",
+  "shelf_price": "1.74",
+  "source": "shelf tags 2026-12-18",
+  "name": "Organic Energy Gel",
+  "variant": "Fruit Smoothie",
+  "form": "1.1 oz",
+  "upc": "810815020434",
+  "pos": "FRUIT SMOOTHIE ENERGY GELS"
+ },
+ {
+  "brand": "Honey Stinger",
+  "dept": "Grocery",
+  "price": "1.74",
+  "shelf_price": "1.74",
+  "source": "shelf tags 2026-12-18",
+  "name": "Organic Energy Gel",
+  "variant": "Strawberry Kiwi, caffeinated (32 mg caffeine)",
+  "form": "1.1 oz",
+  "upc": "810815020151",
+  "pos": "STRAWBERRY KIWI GEL CAFFEINATED"
+ },
+ {
+  "brand": "Honey Stinger",
+  "dept": "Grocery",
+  "price": "1.74",
+  "shelf_price": "1.74",
+  "source": "shelf tags 2026-12-18",
+  "name": "Organic Energy Waffle",
+  "variant": "Chocolate",
+  "form": "1.06 oz",
+  "upc": "810815021127",
+  "pos": "HONEY WAFFLE CHOCOLATE"
+ },
+ {
   "name": "Organic Energy Waffle",
   "variant": "Honey",
   "form": "1.06 oz",
@@ -42956,6 +42992,18 @@
   "pos": "ORGANIC ENERGY WAFFLE HONEY",
   "source": "bars & sports nutrition shelf photos 2026-10-20",
   "msrp": "2.05"
+ },
+ {
+  "brand": "Honey Stinger",
+  "dept": "Grocery",
+  "price": "1.74",
+  "shelf_price": "1.74",
+  "source": "shelf tags 2026-12-18",
+  "name": "Organic Energy Waffle",
+  "variant": "Peanut Butter Strawberry (+ nut butter)",
+  "form": "1.06 oz",
+  "upc": "810815027983",
+  "pos": "HONEY WAFFLE STRAWBERRY"
  },
  {
   "name": "Organic Extra Virgin Olive Oil",
