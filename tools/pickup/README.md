@@ -12,7 +12,7 @@ Payment happens in the store. The feature is **dormant** (nothing shows on the s
 ## Go-live checklist (owner steps 1-4, then Claude)
 1. Use the existing "NN Mailing List" sheet (the script adds its own "Orders" tab). Do NOT paste into that sheet's own Apps Script project: it runs the iPad drawing form.
 2. Go to script.google.com > New project, name it "Pickup Orders", paste all of `Code.gs`, set `SPREADSHEET_ID` to the sheet's ID, save.
-3. Project Settings > Script Properties > add `STORE_EMAIL` = the address that should get each order.
+3. Project Settings > Script Properties > add `STORE_EMAIL` = the address that should get each order. For more than one inbox, put the addresses in one value separated by commas (e.g. `owner@x.com,employees@x.com`).
 4. Deploy > New deployment > type "Web app": Execute as **Me**, Who has access **Anyone**. Authorize when asked.
    Copy the Web app URL (ends in `/exec`) and send it to Claude. Optional: Triggers > add `purgeOld`, time-driven, daily (deletes orders after 90 days, which the privacy page promises).
 5. Claude runs `python3 tools/pickup/golive.py <URL>`, tests with a real order, then commits and pushes.
