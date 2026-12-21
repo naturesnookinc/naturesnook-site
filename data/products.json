@@ -6389,6 +6389,18 @@
  },
  {
   "name": "Big Stick",
+  "variant": "Hawaiian BBQ (sweet), 20 g protein, beef & pork",
+  "form": "2.3 oz",
+  "brand": "MTN OPS",
+  "dept": "Grocery",
+  "price": "3.49",
+  "shelf_price": "3.49",
+  "upc": "840359432615",
+  "pos": "HAWAIIAN BBQ BIG STICK",
+  "source": "shelf tags 2026-12-21"
+ },
+ {
+  "name": "Big Stick",
   "variant": "Jalape\u00f1o Pepper Jack, 20 g protein, beef & pork",
   "form": "2.2 oz",
   "brand": "MTN OPS",
@@ -11655,6 +11667,18 @@
   "upc": "89836310743",
   "pos": "CEYLON CINNAMON 5.57 OZ",
   "source": "bulk herbs C shelf photos 2026-10-16"
+ },
+ {
+  "name": "Ceylon Cinnamon",
+  "variant": "Organic, ground, Regenerative Organic Certified",
+  "form": "Spice \u00b7 1.41 oz (40 g)",
+  "brand": "Frontier Co-op",
+  "dept": "Grocery",
+  "price": "8.09",
+  "shelf_price": "8.09",
+  "upc": "89836221469",
+  "pos": "ORGANIC CEYLON CINNAMON",
+  "source": "shelf tags 2026-12-21"
  },
  {
   "name": "Ceylon Cinnamon",
@@ -27028,6 +27052,18 @@
   "upc": "306960372134",
   "pos": "BOIRON HYDRASTIS CANADENSIS 30C",
   "source": "homeopathic aisle photos 2026-10-14"
+ },
+ {
+  "name": "Hydrate",
+  "variant": "Lemonade, trail packs, 20 \u00d7 0.31 oz (9 g)",
+  "form": "Dietary supplement \u00b7 6.3 oz (180 g)",
+  "brand": "MTN OPS",
+  "dept": "Vitamins & Supplements",
+  "price": "34.99",
+  "shelf_price": "34.99",
+  "upc": "840359401024",
+  "pos": "LEMONADE - HYDRATE TRAIL PACKS",
+  "source": "shelf tags 2026-12-21"
  },
  {
   "name": "Hydro Magnesium Powder",
