@@ -171,3 +171,4 @@ Dec 16 2026: container pictures (owner's renders) added as fronts for 17 Bottles
 - Dec 18 (3): added Best Botanicals Poke Root Powder 16 oz (P01518-P16, $39.99 from tag P71824 'Western Poke Root Organic Powder') with picture; Starwest Peppermint 4 oz no longer says Organic. Poke Root Cut 16 oz updated to $39.00 from tag P71822 (Western = Best Botanicals).
 - Dec 18 (4): Mill Creek Herbal Deodorant pictures replaced with the 3.2 oz label (old picture said 2.5 oz). Rest of that batch were repeats already on the site.
 - Dec 19: pickup emails only reach the owner; STORE_EMAIL (Apps Script property) holds one address. Told Tylan to set it to both addresses, comma-separated. README updated.
+- Dec 21: Solaray Spermidine 76280788020 front picture + Supplement Facts (typed from shelf photo of the back; no back picture added).
