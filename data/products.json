@@ -3782,7 +3782,7 @@
  {
   "name": "Argan Oil",
   "variant": "Organic, virgin",
-  "form": "Carrier oil \u00b7 2 fl oz (60 ml)",
+  "form": "Carrier oil \u00b7 2 fl oz (59 ml)",
   "brand": "Nature's Nook",
   "dept": "Beauty & Personal Care",
   "price": "18.39",
@@ -35392,6 +35392,19 @@
   "source": "melatonin & 5-HTP shelf photo 2026-10-15"
  },
  {
+  "name": "Memory Support Omega Blend",
+  "variant": "With curcumin, 1000 mg omega-3s",
+  "form": "Dietary supplement \u00b7 60 softgels",
+  "brand": "Nordic Naturals",
+  "dept": "Vitamins & Supplements",
+  "price": "49.26",
+  "shelf_price": "49.26",
+  "upc": "768990018787",
+  "pos": "OMEGA MEMORY \u2013 UNFLAVORED",
+  "source": "Omega & oils aisle photos 2026-10-15",
+  "msrp": "57.95"
+ },
+ {
   "name": "Men's Active Sports Multi",
   "variant": "",
   "form": "Dietary supplement \u00b7 90 softgels",
@@ -40721,19 +40734,6 @@
   "msrp": "33.99",
   "member_off": "3.00",
   "member_until": "2026-12-29"
- },
- {
-  "name": "Omega Memory",
-  "variant": "With curcumin, unflavored",
-  "form": "Dietary supplement \u00b7 60 softgels",
-  "brand": "Nordic Naturals",
-  "dept": "Vitamins & Supplements",
-  "price": "49.26",
-  "shelf_price": "49.26",
-  "upc": "768990018787",
-  "pos": "OMEGA MEMORY \u2013 UNFLAVORED",
-  "source": "Omega & oils aisle photos 2026-10-15",
-  "msrp": "57.95"
  },
  {
   "name": "Omega Vision",
@@ -62227,19 +62227,6 @@
   "msrp": "97.95"
  },
  {
-  "name": "Ultimate Omega 2X Mini",
-  "variant": "Strawberry",
-  "form": "Dietary supplement \u00b7 60 mini softgels",
-  "brand": "Nordic Naturals",
-  "dept": "Vitamins & Supplements",
-  "price": "31.41",
-  "shelf_price": "31.41",
-  "upc": "768990061004",
-  "pos": "ULTIMATE OMEGA 2X MINI \u2013 STRAW",
-  "source": "Omega & oils aisle photos 2026-10-15",
-  "msrp": "36.95"
- },
- {
   "name": "Ultimate Omega Gummy Chews",
   "variant": "Zero sugar, tropical",
   "form": "Dietary supplement \u00b7 54 gummy chews",
@@ -62251,6 +62238,19 @@
   "pos": "",
   "source": "Omega & oils aisle photos 2026-10-15",
   "msrp": "44.95"
+ },
+ {
+  "name": "Ultimate Omega Minis",
+  "variant": "Strawberry, 1120 mg",
+  "form": "Dietary supplement \u00b7 60 mini softgels",
+  "brand": "Nordic Naturals",
+  "dept": "Vitamins & Supplements",
+  "price": "31.41",
+  "shelf_price": "31.41",
+  "upc": "768990061004",
+  "pos": "ULTIMATE OMEGA 2X MINI \u2013 STRAW",
+  "source": "Omega & oils aisle photos 2026-10-15",
+  "msrp": "36.95"
  },
  {
   "name": "Ultimate Omega One Daily",
