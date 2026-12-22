@@ -3234,11 +3234,11 @@
   "form": "Dietary supplement \u00b7 30 fl oz (887 ml)",
   "brand": "Nature's Plus",
   "dept": "Vitamins & Supplements",
-  "price": "29.95",
-  "shelf_price": "29.95",
+  "price": "30.95",
+  "shelf_price": "30.95",
   "upc": "97467299511",
   "pos": "AP LIQUID 30 OZ",
-  "source": "Kids' health aisle photos 2026-10-15"
+  "source": "price change tags 2026-12-22"
  },
  {
   "name": "Animal Parade Mag Kidz",
@@ -25837,11 +25837,11 @@
   "form": "Dietary supplement \u00b7 60 veggie caps",
   "brand": "Nature's Plus",
   "dept": "Vitamins & Supplements",
-  "price": "17.95",
-  "shelf_price": "17.95",
+  "price": "18.95",
+  "shelf_price": "18.95",
   "upc": "97467037724",
   "pos": "HEMAPLEX VCAP 60",
-  "source": "Mineral & iron aisle photos 2026-10-15"
+  "source": "price change tags 2026-12-22"
  },
  {
   "name": "Hema-Plex Liquid Iron",
@@ -26003,11 +26003,13 @@
   "form": "Dietary supplement \u00b7 30 tablets",
   "brand": "Nature's Plus",
   "dept": "Vitamins & Supplements",
-  "price": "17.45",
-  "shelf_price": "17.45",
+  "price": "18.45",
+  "shelf_price": "18.45",
   "upc": "97467073128",
   "pos": "BLACK CHERRY E/R 750 MG TAB 30",
-  "source": "Eye, antioxidant & CoQ10 aisle photos 2026-10-15"
+  "source": "price change tags 2026-12-22",
+  "member_off": "2.00",
+  "member_until": "2026-12-29"
  },
  {
   "name": "Herbal Actives Grape Seed",
