@@ -176,3 +176,4 @@ Dec 16 2026: container pictures (owner's renders) added as fronts for 17 Bottles
 - Dec 21: 7 price increases from tags (YumEarth lemon drops 5.06, Solely mango-strawberry 5.65, ECOS dishwasher gel 7.99, NN carob almonds 13.39, Source Naturals Wellness Formula 60 11.88, Bubble-B-Gone 10.99, Hyland's #9 Nat Mur 16.99); Everyday Savings removed on Solely and Wellness Formula.
 - Dec 21: added from tags, no pictures yet: MTN OPS Big Stick Hawaiian BBQ 2.3 oz 840359432615 $3.49; MTN OPS Hydrate Lemonade trail packs 6.3 oz 840359401024 $34.99; Frontier Organic Ceylon Cinnamon 1.41 oz 89836221469 $8.09.
 - Dec 21: removed discontinued Frontier Organic Ceylon Cinnamon 1.76 oz 89836194565 (replaced by 1.41 oz 89836221469).
+- Dec 21: added MaryRuth's Infant Liquid Probiotic 1 oz 856645008587 $19.99 from shelf photo (no picture yet).
