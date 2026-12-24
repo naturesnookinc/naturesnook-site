@@ -1722,6 +1722,7 @@ header.scrolled{box-shadow:0 10px 24px -20px rgba(27,31,28,.5)}
     var holiday=null;
     if(mo===11&&dm===thanks) holiday='Thanksgiving';
     if(mo===12&&dm===25) holiday='Christmas';
+    if(yy===2026&&mo===12&&dm===24) holiday='Christmas Eve'; // closed early Dec 24 2026 (owner, 3 PM)
     var today=holiday?null:hours[day];
     if(today && now>=today[0] && now<today[1]){
       el.classList.add('open');

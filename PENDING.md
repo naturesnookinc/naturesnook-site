@@ -182,3 +182,4 @@ Dec 16 2026: container pictures (owner's renders) added as fronts for 17 Bottles
 - Dec 21 (2): pictures + facts for Nordic Complete Omega, Arctic Cod Liver Oil orange 8 & 16 oz, Arctic-D Cod Liver Oil lemon 8 oz; Sunwarrior Active Creatine unflavored 300 g; MaryRuth's Infant Liquid Probiotic. Algae Omega and DHA Xtra were repeats.
 - Dec 22: price increases from tags: NaturesPlus Animal Parade Liquid 30.95, Hema-Plex veg caps 18.95, Herbal Actives Black Cherry E/R 18.45 (+ $2 SaveNaturally member deal to 12/29).
 - Dec 22: removed discontinued Good Culture Whole Milk Cottage Cheese 16 oz and Biokleen Bac-Out Stain & Odor 16 oz.
+- Dec 24: site status shows 'Closed today for Christmas Eve' for 2026-12-24 (owner closed early). One-day override in the status script in index.html; remove after.
