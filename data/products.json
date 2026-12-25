@@ -26,6 +26,45 @@
   "msrp": "18.99"
  },
  {
+  "name": "\"Drizzle\" Extra Virgin Olive Oil",
+  "variant": "Finishing oil, Hojiblanca olives from Spain",
+  "form": "Squeeze bottle \u00b7 16.9 fl oz (500 ml)",
+  "brand": "Graza",
+  "dept": "Grocery",
+  "price": "19.79",
+  "shelf_price": "19.79",
+  "upc": "195893693672",
+  "pos": "\"DRIZZLE\" EXTRA VIRGIN OLIVE OIL FINISHING OIL, HOJIBLANCA OLIVES FROM SPAIN",
+  "source": "shelf tag photos 2026-12-25",
+  "msrp": "23.29"
+ },
+ {
+  "name": "\"Frizzle\" High Heat Cooking Oil",
+  "variant": "Olive pomace oil & extra virgin olive oil blend, 460\u00b0F smoke point",
+  "form": "Squeeze bottle \u00b7 25.3 fl oz (750 ml)",
+  "brand": "Graza",
+  "dept": "Grocery",
+  "price": "14.61",
+  "shelf_price": "14.61",
+  "upc": "850062393066",
+  "pos": "\"FRIZZLE\" HIGH HEAT COOKING OIL OLIVE POMACE OIL & EXTRA VIRGIN OLIVE OIL BLEND, 460\u00b0F SMOKE POINT",
+  "source": "shelf tag photos 2026-12-25",
+  "msrp": "17.19"
+ },
+ {
+  "name": "\"Sizzle\" Extra Virgin Olive Oil",
+  "variant": "Cooking oil, Picual olives from Spain",
+  "form": "Squeeze bottle \u00b7 25.3 fl oz (750 ml)",
+  "brand": "Graza",
+  "dept": "Grocery",
+  "price": "17.64",
+  "shelf_price": "17.64",
+  "upc": "195893194391",
+  "pos": "\"SIZZLE\" EXTRA VIRGIN OLIVE OIL COOKING OIL, PICUAL OLIVES FROM SPAIN",
+  "source": "shelf tag photos 2026-12-25",
+  "msrp": "20.75"
+ },
+ {
   "name": "100% California Extra Virgin Olive Oil",
   "variant": "Classic Flavor",
   "form": "12.7 fl oz",
@@ -17139,6 +17178,19 @@
   "msrp": "7.55"
  },
  {
+  "name": "Dark Chocolate Peanut Gems",
+  "variant": "Vegan, gluten free",
+  "form": "5 oz (142 g)",
+  "brand": "Unreal",
+  "dept": "Grocery",
+  "price": "6.93",
+  "shelf_price": "6.93",
+  "upc": "857484006291",
+  "pos": "DARK CHOCOLATE PEANUT GEMS VEGAN, GLUTEN FREE",
+  "source": "shelf tag photos 2026-12-25",
+  "msrp": "8.15"
+ },
+ {
   "name": "Dark Chocolate Style Baking Chips",
   "variant": "No sugar added",
   "form": "9 oz",
@@ -24218,6 +24270,32 @@
   "source": "bulk herbs C-H shelf photos 2026-10-16"
  },
  {
+  "name": "Grain Free Cookies",
+  "variant": "Fresas con Crema (Strawberries & Cream), dairy free",
+  "form": "4.5 oz",
+  "brand": "Siete",
+  "dept": "Grocery",
+  "price": "4.80",
+  "shelf_price": "4.80",
+  "upc": "810091780916",
+  "pos": "GRAIN FREE COOKIES FRESAS CON CREMA (STRAWBERRIES & CREAM), DAIRY FREE",
+  "source": "shelf tag photos 2026-12-25",
+  "msrp": "5.65"
+ },
+ {
+  "name": "Grain Free Cookies",
+  "variant": "Mexican Wedding",
+  "form": "4.5 oz (128 g)",
+  "brand": "Siete",
+  "dept": "Grocery",
+  "price": "4.80",
+  "shelf_price": "4.80",
+  "upc": "851769007966",
+  "pos": "GRAIN FREE COOKIES MEXICAN WEDDING",
+  "source": "shelf tag photos 2026-12-25",
+  "msrp": "5.65"
+ },
+ {
   "name": "Grape Seed",
   "variant": "100 mg, standardized extract",
   "form": "Dietary supplement \u00b7 100 veggie caps",
@@ -28891,6 +28969,45 @@
   "pos": "SEA SALT VINEGAR POTATO CHIPS",
   "source": "shelf tags 2026-12-09",
   "msrp": "5.55"
+ },
+ {
+  "name": "Kettle Cooked Potato Chips",
+  "variant": "Dairy Free Fuego, made with avocado oil",
+  "form": "5.5 oz",
+  "brand": "Siete",
+  "dept": "Grocery",
+  "price": "4.29",
+  "shelf_price": "4.29",
+  "upc": "853986008061",
+  "pos": "KETTLE COOKED POTATO CHIPS DAIRY FREE FUEGO, MADE WITH AVOCADO OIL",
+  "source": "shelf tag photos 2026-12-25",
+  "msrp": "5.05"
+ },
+ {
+  "name": "Kettle Cooked Potato Chips",
+  "variant": "Dairy Free Queso, made with avocado oil",
+  "form": "5.5 oz",
+  "brand": "Siete",
+  "dept": "Grocery",
+  "price": "4.29",
+  "shelf_price": "4.29",
+  "upc": "853986008092",
+  "pos": "KETTLE COOKED POTATO CHIPS DAIRY FREE QUESO, MADE WITH AVOCADO OIL",
+  "source": "shelf tag photos 2026-12-25",
+  "msrp": "5.05"
+ },
+ {
+  "name": "Kettle Cooked Potato Chips",
+  "variant": "Sea Salt, made with avocado oil",
+  "form": "5.5 oz",
+  "brand": "Siete",
+  "dept": "Grocery",
+  "price": "4.29",
+  "shelf_price": "4.29",
+  "upc": "853986008078",
+  "pos": "KETTLE COOKED POTATO CHIPS SEA SALT, MADE WITH AVOCADO OIL",
+  "source": "shelf tag photos 2026-12-25",
+  "msrp": "5.05"
  },
  {
   "name": "Kettle Cooked Potato Chips",
@@ -34900,6 +35017,45 @@
   "upc": "15794050605",
   "pos": "MAXI-SKIN COLLAGEN + C&A TRI-LAYER, WITH VERISOL",
   "source": "collagen & bone broth shelf photos 2026-10-20"
+ },
+ {
+  "name": "Ma\u00edz Corn Tortilla Chips",
+  "variant": "Blue Corn, made with avocado oil",
+  "form": "7.5 oz (212 g)",
+  "brand": "Siete",
+  "dept": "Grocery",
+  "price": "5.82",
+  "shelf_price": "5.82",
+  "upc": "810091780589",
+  "pos": "MA\u00cdZ CORN TORTILLA CHIPS BLUE CORN, MADE WITH AVOCADO OIL",
+  "source": "shelf tag photos 2026-12-25",
+  "msrp": "6.85"
+ },
+ {
+  "name": "Ma\u00edz Corn Tortilla Chips",
+  "variant": "Dairy Free Mexican Street Corn, made with avocado oil",
+  "form": "7.5 oz (212 g)",
+  "brand": "Siete",
+  "dept": "Grocery",
+  "price": "6.08",
+  "shelf_price": "6.08",
+  "upc": "810091781418",
+  "pos": "MA\u00cdZ CORN TORTILLA CHIPS DAIRY FREE MEXICAN STREET CORN, MADE WITH AVOCADO OIL",
+  "source": "shelf tag photos 2026-12-25",
+  "msrp": "7.15"
+ },
+ {
+  "name": "Ma\u00edz Corn Tortilla Chips",
+  "variant": "Sea Salt, made with avocado oil",
+  "form": "7.5 oz (212 g)",
+  "brand": "Siete",
+  "dept": "Grocery",
+  "price": "5.82",
+  "shelf_price": "5.82",
+  "upc": "810091780596",
+  "pos": "MA\u00cdZ CORN TORTILLA CHIPS SEA SALT, MADE WITH AVOCADO OIL",
+  "source": "shelf tag photos 2026-12-25",
+  "msrp": "6.85"
  },
  {
   "name": "MCT Coconut Swirl",
@@ -46491,6 +46647,19 @@
   "msrp": "34.99"
  },
  {
+  "name": "PB&J Berry Filled Pretzel Nuggets",
+  "variant": "Gluten free",
+  "form": "6 oz",
+  "brand": "Quinn",
+  "dept": "Grocery",
+  "price": "5.82",
+  "shelf_price": "5.82",
+  "upc": "854946007773",
+  "pos": "PB&J BERRY FILLED PRETZEL NUGGETS GLUTEN FREE",
+  "source": "shelf tag photos 2026-12-25",
+  "msrp": "6.85"
+ },
+ {
   "name": "PB8 Probiotic",
   "variant": "14 billion, 8 strains, vegetarian",
   "form": "120 capsules",
@@ -46628,6 +46797,19 @@
   "member_until": "2026-12-29"
  },
  {
+  "name": "Peanut Butter & Honey Filled Pretzel Sticks",
+  "variant": "Gluten free",
+  "form": "6 oz",
+  "brand": "Quinn",
+  "dept": "Grocery",
+  "price": "5.82",
+  "shelf_price": "5.82",
+  "upc": "854946007155",
+  "pos": "PEANUT BUTTER & HONEY FILLED PRETZEL STICKS GLUTEN FREE",
+  "source": "shelf tag photos 2026-12-25",
+  "msrp": "6.85"
+ },
+ {
   "name": "Peanut Butter Cups",
   "variant": "Milk chocolate style, no sugar added",
   "form": "1.25 oz",
@@ -46639,6 +46821,19 @@
   "pos": "PEANUT BUTTER CUPS MILK CHOCOLATE STYLE, NO SUGAR ADDED",
   "source": "chocolate & candy shelf photos 2026-10-20",
   "msrp": "3.35"
+ },
+ {
+  "name": "Peanut Butter Filled Pretzel Sticks",
+  "variant": "Gluten free",
+  "form": "6.5 oz",
+  "brand": "Quinn",
+  "dept": "Grocery",
+  "price": "5.82",
+  "shelf_price": "5.82",
+  "upc": "854946007124",
+  "pos": "PEANUT BUTTER FILLED PRETZEL STICKS GLUTEN FREE",
+  "source": "shelf tag photos 2026-12-25",
+  "msrp": "6.85"
  },
  {
   "name": "Peanut Butter Pretzels",
@@ -48663,6 +48858,20 @@
  },
  {
   "name": "Prebiotic Soda",
+  "variant": "Orange Cream, 5g sugar",
+  "form": "Refrigerated \u00b7 12 fl oz can",
+  "brand": "Poppi",
+  "dept": "Grocery",
+  "price": "2.49",
+  "shelf_price": "2.49",
+  "upc": "810063710880",
+  "pos": "PREBIOTIC SODA ORANGE CREAM, 5G SUGAR",
+  "source": "shelf tag photos 2026-12-25",
+  "msrp": "2.95",
+  "cold": "fridge"
+ },
+ {
+  "name": "Prebiotic Soda",
   "variant": "Orange, 5g sugar",
   "form": "Refrigerated \u00b7 12 fl oz can",
   "brand": "Poppi",
@@ -48715,6 +48924,20 @@
   "pos": "PREBIOTIC SODA SHIRLEY TEMPLE, 5G SUGAR",
   "source": "drink cooler photos 2026-10-21",
   "msrp": "2.99",
+  "cold": "fridge"
+ },
+ {
+  "name": "Prebiotic Soda",
+  "variant": "Sour Apple, 5g sugar",
+  "form": "Refrigerated \u00b7 12 fl oz can",
+  "brand": "Poppi",
+  "dept": "Grocery",
+  "price": "2.49",
+  "shelf_price": "2.49",
+  "upc": "810063712808",
+  "pos": "PREBIOTIC SODA SOUR APPLE, 5G SUGAR",
+  "source": "shelf tag photos 2026-12-25",
+  "msrp": "2.95",
   "cold": "fridge"
  },
  {
@@ -62613,6 +62836,19 @@
   "upc": "68958023564",
   "pos": "ULTRA PRIM EVENING PRIMROSE",
   "source": "Natural Factors shelf tag photos 2026-11-24"
+ },
+ {
+  "name": "Ultra Protein High Protein Milk Shake",
+  "variant": "Chocolate, 42 g protein, lactose free",
+  "form": "15 fl oz can",
+  "brand": "Slate",
+  "dept": "Grocery",
+  "price": "6.19",
+  "shelf_price": "6.19",
+  "upc": "850029742692",
+  "pos": "ULTRA PROTEIN HIGH PROTEIN MILK SHAKE CHOCOLATE, 42 G PROTEIN, LACTOSE FREE",
+  "source": "shelf tag photos 2026-12-25",
+  "msrp": "7.29"
  },
  {
   "name": "Ultra Skinny Mini",
