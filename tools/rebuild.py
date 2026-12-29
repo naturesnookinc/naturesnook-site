@@ -64,12 +64,18 @@ except Exception as e: print('together skipped',e)
 h=h[:m.start(2)]+json.dumps(ph,separators=(',',':'))+h[m.end(2):]
 open(ROOT+'index.html','w').write(h)
 print('photo library attached to',n,'products')
-# --- clean facts tables (data/facts.json) ---
+# --- clean facts tables (data/facts.json) -> data/facts-site.json, loaded by the page after it opens (keeps index.html light) ---
 if os.path.exists(ROOT+'data/facts.json'):
+    import hashlib
     h=open(ROOT+'index.html').read()
     m=re.search(r'(<script id="photo-data" type="application/json">)(.*?)(</script>)',h,re.S)
-    ph=json.loads(m.group(2)); fd=ph['_factsData']={}
-    fx=json.load(open(ROOT+'data/facts.json')); fd.update({u:v for u,v in fx.items() if u in onsite})
+    ph=json.loads(m.group(2)); ph.pop('_factsData',None)
+    fx=json.load(open(ROOT+'data/facts.json')); fd={u:v for u,v in fx.items() if u in onsite}
+    body=json.dumps(fd,separators=(',',':'),ensure_ascii=False)
+    open(ROOT+'data/facts-site.json','w',encoding='utf-8').write(body)
+    ver=hashlib.md5(body.encode()).hexdigest()[:10]
     h=h[:m.start(2)]+json.dumps(ph,separators=(',',':'),ensure_ascii=False).replace('</','<\\/')+h[m.end(2):]
+    h,k=re.subn(r'(<script id="facts-src" type="text/plain">)[^<]*(</script>)',lambda mm:mm.group(1)+'data/facts-site.json?v='+ver+mm.group(2),h)
+    assert k==1, 'facts-src tag missing from index.html'
     open(ROOT+'index.html','w').write(h)
-    print('clean facts tables:',len(fd))
+    print('clean facts tables:',len(fd),'(data/facts-site.json, v='+ver+')')
