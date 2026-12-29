@@ -84,4 +84,5 @@ page = head + f"""<title>{e(title)}</title>
 """
 os.makedirs(f'{R}/stocking-stuffers', exist_ok=True)
 open(f'{R}/stocking-stuffers/index.html', 'w').write(page)
+import sys as _s, os as _o; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); import beacon; beacon.add(f'{R}/stocking-stuffers/index.html')
 print(len(items), 'items')

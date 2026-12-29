@@ -18,6 +18,10 @@ QA = [
          "Coming from Driggs, Victor, Jackson or Idaho Falls? See <a href=\"/visiting-rexburg/\">visiting from out of town</a>."),
         ("What are your hours?",
          "Monday to Friday 9:00 AM to 6:00 PM, and Saturday 9:00 AM to 5:00 PM. We're closed Sundays, Thanksgiving Day and Christmas Day."),
+        ("Is there parking?",
+         "Yes. There's parking right out front, including an accessible (handicap) parking spot."),
+        ("What payment do you accept?",
+         "Cash, checks, credit and debit cards, and EBT/SNAP for eligible food items."),
         ("How do I reach you?",
          "Call <a href=\"tel:+12083565284\">(208) 356-5284</a> during open hours. We're glad to answer questions, check stock or take a special order over the phone."),
     ]),
@@ -54,6 +58,8 @@ QA = [
         ("Do you have a monthly coupon?",
          "Yes. Each month we pick a few products and take money off each one. Bring in <a href=\"/coupon/\">this month's coupon</a> or show it on your phone at the register. "
          "It's for everyone, no membership needed."),
+        ("Do you price match?",
+         "We can look at matching a price from another local brick-and-mortar store. Bring in the ad or tell us the store and price. We don't match online prices."),
         ("Do you sell gift cards?",
          "Yes. Ask for a Nature's Nook gift card at the register, or call us."),
     ]),
@@ -102,6 +108,8 @@ def build():
             m.append(f'<h3>{html.escape(q)}</h3>\n<p>{a}</p>')
     os.makedirs(ROOT + 'faq', exist_ok=True)
     open(ROOT + 'faq/index.html', 'w', encoding='utf-8').write(head + body + '\n'.join(m) + '\n' + foot)
+    import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import beacon; beacon.add(ROOT + 'faq/index.html')
     return sum(len(i) for _, i in QA)
 
 

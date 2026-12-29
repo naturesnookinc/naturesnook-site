@@ -438,4 +438,6 @@ robots += f'Sitemap: {SITE}/sitemap.xml\nSitemap: {SITE}/sitemap-products.xml\n'
 open(ROOT + 'robots.txt', 'w').write(robots)
 import llms_txt
 llms_txt.build(ROOT)
+import beacon
+beacon.inject_all(ROOT)
 print('pages:', len(PAGES), '| sitemap urls:', len(urls), '| product pages:', len(PROD))

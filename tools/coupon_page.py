@@ -107,6 +107,7 @@ p.note{{text-align:center;color:#56635a;font-size:.92rem;margin-top:16px;line-he
 </html>
 '''
 open(ROOT + 'coupon/index.html', 'w').write(page)
+import sys as _s, os as _o; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); import beacon; beacon.add(ROOT + 'coupon/index.html')
 # social images
 def img_page(w, h, cols):
     return f'''<!doctype html><meta charset="utf-8"><style>{FONTS('file://'+ROOT)}
