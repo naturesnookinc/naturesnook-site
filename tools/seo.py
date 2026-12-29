@@ -311,7 +311,7 @@ footer a{display:inline-block;padding:.3rem 0}
 @media print{header,footer ul,.skip{display:none}body{background:#fff}}"""
 
 FOOT = """<footer><div class="in"><ul>
-<li><a href="/returns/">Returns &amp; refunds</a></li><li><a href="/privacy/">Privacy policy</a></li><li><a href="/cookies/">Cookie policy</a></li><li><a href="/terms/">Terms of use</a></li><li><a href="/accessibility/">Accessibility</a></li></ul>
+<li><a href="/faq/">FAQ</a></li><li><a href="/returns/">Returns &amp; refunds</a></li><li><a href="/privacy/">Privacy policy</a></li><li><a href="/cookies/">Cookie policy</a></li><li><a href="/terms/">Terms of use</a></li><li><a href="/accessibility/">Accessibility</a></li></ul>
 <p>&copy; Nature's Nook &middot; 160 E Valley River Rd #2, Rexburg, ID 83440 &middot; <a href="tel:+12083565284">(208) 356-5284</a></p>
 </div></footer>"""
 
@@ -423,6 +423,7 @@ import product_pages
 PROD = product_pages.build_all(ROOT, SITE, P, CSS, FOOT, FDA, SKIP)
 
 urls = [('/', '1.0', 'weekly')] + [(f"/{p['slug']}/", '0.8', 'weekly') for p in PAGES] + \
+       [('/faq/', '0.6', 'monthly'), ('/coupon/', '0.5', 'monthly')] + \
        [(f'/{s}/', '0.3', 'yearly') for s in ('returns', 'privacy', 'cookies', 'terms', 'accessibility')]
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
 for u, pr, fr in urls:

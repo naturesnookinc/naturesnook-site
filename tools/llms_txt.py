@@ -49,7 +49,8 @@ def build(root):
     a('- Hours: Monday to Friday 9:00 AM to 6:00 PM, Saturday 9:00 AM to 5:00 PM, closed Sunday. Closed Thanksgiving Day and Christmas Day.')
     a('- Serves Rexburg, Sugar City, Rigby, Idaho Falls and BYU-Idaho students.')
     a(f'- Directions and visiting tips: {SITE}/visiting-rexburg/')
-    a('- Products are bought in the store. Prices on the site are the shelf prices; stock changes, so call to check that an item is in stock.')
+    a('- Prices on the site are the shelf prices; stock changes, so call to check that an item is in stock. Shoppers can send a pickup order from any product page (Add to pickup order); the store confirms stock by text or phone and payment is made in the store at pickup. Special orders: call the store.')
+    a(f'- Frequently asked questions: {SITE}/faq/')
     a(f"- Free membership: members get a lower price on {members} products marked with a blue SaveNaturally shelf tag, and earn "
       "loyalty points on purchases of $10 or more. Sign up at the register.")
     a(f'- Monthly specials coupon (for everyone, no membership needed): {SITE}/coupon/')
