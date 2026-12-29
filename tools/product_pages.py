@@ -40,7 +40,7 @@ def build_all(root, site, P, CSS, FOOT, FDA, SKIP):
         title_core = ' '.join(t for t in (x['brand'], x['name'], x['variant']) if t)
         title = f"{title_core}{' ' + size if size else ''} in Rexburg, Idaho | Nature's Nook"
         price = x.get('shelf_price') or x.get('price')
-        desc = f"{title_core}{', ' + size if size else ''}. Carried at Nature's Nook, 160 E Valley River Rd #2, Rexburg, Idaho."
+        desc = f"{title_core}{', ' + size if size else ''}. Carried at Nature's Nook, 160 E Valley River Dr #2, Rexburg, Idaho."
         if price:
             desc += f" Shelf price ${price}."
         ph = ''.join(f'<img src="/photo_lib/w/{u}-{k}.webp{v}" alt="{e(title_core)} {"front" if k=="front" else ("label" if k in ("facts","back") and u!="50045" else "color view")} picture" loading="{"eager" if k=="front" else "lazy"}">' for k in imgs[:6])
@@ -125,7 +125,7 @@ def build_all(root, site, P, CSS, FOOT, FDA, SKIP):
 {ft}
 <div class="box visit">
 <h2 style="margin-top:0">Visit Nature's Nook</h2>
-<p><strong>160 E Valley River Rd #2, Rexburg, ID 83440</strong><br>Monday&ndash;Friday 9:00 AM&ndash;6:00 PM &middot; Saturday 9:00 AM&ndash;5:00 PM &middot; Sunday closed<br><a href="tel:+12083565284">(208) 356-5284</a></p>
+<p><strong>160 E Valley River Dr #2, Rexburg, ID 83440</strong><br>Monday&ndash;Friday 9:00 AM&ndash;6:00 PM &middot; Saturday 9:00 AM&ndash;5:00 PM &middot; Sunday closed<br><a href="tel:+12083565284">(208) 356-5284</a></p>
 </div>
 {FDA}
 </main>

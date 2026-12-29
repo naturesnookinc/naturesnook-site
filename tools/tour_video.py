@@ -26,7 +26,7 @@ def card(lines, big=None):
         w = d.textlength(t, font=f); d.text(((W - w) / 2, y), t, font=f, fill=c); y += f.size + 22
     return im
 intro = card([("Rexburg, Idaho", font("Medium", 54), INK)], big=True)
-outro = card([("Come see us", font("Bold", 74), PINE), ("160 E Valley River Rd #2, Rexburg", font("Medium", 46), INK),
+outro = card([("Come see us", font("Bold", 74), PINE), ("160 E Valley River Dr #2, Rexburg", font("Medium", 46), INK),
               ("Mon–Fri 9–6  ·  Sat 9–5  ·  Closed Sunday", font("Regular", 42), INK),
               ("(208) 356-5284   ·   naturesnook.co", font("Bold", 46), PINE)])
 def shot(img, cam, cap, a):

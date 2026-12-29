@@ -67,7 +67,7 @@ page = head + f"""<title>{e(title)}</title>
     <h2 class="sec">Small gifts, most under $7</h2>
     <ul class="grid">
 {cards}    </ul>
-    <p class="foot">Prices are shelf prices at Nature's Nook, 160 E Valley River Rd #2, Rexburg. Stock changes, so call to check a favorite.</p>
+    <p class="foot">Prices are shelf prices at Nature's Nook, 160 E Valley River Dr #2, Rexburg. Stock changes, so call to check a favorite.</p>
   </div>
   <div class="btns">
     <a class="btn main" id="dir" href="https://www.google.com/maps/dir/?api=1&destination=Nature%27s+Nook+160+E+Valley+River+Rd+%232+Rexburg+ID">Get directions</a>

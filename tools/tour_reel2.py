@@ -61,7 +61,7 @@ def main(out, mode="full"):
     per, xf_s = (2.9, 0.9) if mode == "full" else (2.3, 0.7)
     XF = int(xf_s * FPS)
     intro = card([("Health & Nutrition", font("Medium", 56), INK), ("Rexburg, Idaho", font("Medium", 56), PINE)], 820, 520)
-    outro = card([("Come see us", font("Bold", 84), PINE), ("160 E Valley River Rd #2", font("Medium", 52), INK), ("Rexburg, Idaho", font("Medium", 52), INK),
+    outro = card([("Come see us", font("Bold", 84), PINE), ("160 E Valley River Dr #2", font("Medium", 52), INK), ("Rexburg, Idaho", font("Medium", 52), INK),
                   ("Mon–Fri 9–6  ·  Sat 9–5", font("Regular", 46), INK), ("Closed Sunday", font("Regular", 46), INK),
                   ("(208) 356-5284", font("Bold", 58), PINE), ("naturesnook.co", font("Bold", 58), PINE)], 820, 330)
     segs = [("card", intro, 1.8)] + [("photo", load(f), per, frame_base(lab)) for f, lab in scenes] + [("card", outro, 3.6)]

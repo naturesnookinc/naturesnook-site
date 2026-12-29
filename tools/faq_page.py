@@ -13,11 +13,11 @@ UPDATED = 'December 29, 2026'
 QA = [
     ('Visiting the store', [
         ("Where is Nature's Nook?",
-         "We're at <strong>160 E Valley River Rd #2, Rexburg, ID 83440</strong>. "
+         "We're at <strong>160 E Valley River Dr #2, Rexburg, ID 83440</strong>. "
          "<a href=\"https://www.google.com/maps/place/Nature's+Nook/@43.8328504,-111.7814928,17z\">Get directions on Google Maps</a>. "
          "Coming from Driggs, Victor, Jackson or Idaho Falls? See <a href=\"/visiting-rexburg/\">visiting from out of town</a>."),
         ("What are your hours?",
-         "Monday to Friday 9:00 AM to 6:00 PM, and Saturday 9:00 AM to 5:00 PM. We're closed Sundays, Thanksgiving Day and Christmas Day."),
+         "Monday to Friday 9:00 AM to 6:00 PM, and Saturday 9:00 AM to 5:00 PM. We're closed Sundays, New Year's Day, Thanksgiving Day and Christmas Day."),
         ("Is there parking?",
          "Yes. There's parking right out front, including an accessible (handicap) parking spot."),
         ("What payment do you accept?",

@@ -16,7 +16,7 @@ PAGES = [
       title="Vitamins & Supplements in Rexburg, Idaho | Nature's Nook",
       desc="Shop vitamins and supplements in Rexburg, Idaho at Nature's Nook: Solaray, NOW Foods, Natural Factors, Garden of Life, Nature's Way, Terry Naturally and our own line.",
       h1='Vitamins & supplements in Rexburg',
-      intro="Nature's Nook is a local health food store at 160 E Valley River Rd #2 in Rexburg, Idaho. We carry a wide selection of vitamins, minerals, herbs, probiotics, protein and specialty supplements from well-known brands, plus our own Nature's Nook line made in glass bottles.",
+      intro="Nature's Nook is a local health food store at 160 E Valley River Dr #2 in Rexburg, Idaho. We carry a wide selection of vitamins, minerals, herbs, probiotics, protein and specialty supplements from well-known brands, plus our own Nature's Nook line made in glass bottles.",
       more="Stop in and our staff can point you to what we carry, or search the full online list to see if we have a brand or product on the shelf. Stock changes, so call ahead if you are making a special trip.",
       fda=True),
  dict(slug='herbs-tinctures-rexburg', dept='Herbs & Tinctures', q='', short='Herbs & Tinctures',
@@ -164,7 +164,7 @@ PAGES = [
       desc="Planning a trip to Nature's Nook in Rexburg, Idaho? Hours, directions from Driggs, Victor, Jackson and Idaho Falls, and what to ask about before you drive.",
       h1='Visiting from out of town', intro='', more='', fda=False,
       body="""<h1>Visiting from out of town</h1>
-<p>Nature's Nook is a local health food store at 160 E Valley River Rd #2 in Rexburg, Idaho. If you are coming from Teton Valley, Jackson or the Idaho Falls area, here is what to know before you make the trip.</p>
+<p>Nature's Nook is a local health food store at 160 E Valley River Dr #2 in Rexburg, Idaho. If you are coming from Teton Valley, Jackson or the Idaho Falls area, here is what to know before you make the trip.</p>
 <h2>Directions</h2>
 <p>Drive times are approximate and winter roads can add time, so check conditions before you leave.</p>
 <ul class="cats">
@@ -186,7 +186,7 @@ PAGES = [
 <li><a href="/essential-oils-rexburg/">Essential oils</a>, <a href="/teas-rexburg/">teas</a> and <a href="/natural-beauty-personal-care-rexburg/">natural personal care</a></li>
 </ul>
 <h2>Before you go</h2>
-<p>We are closed Sundays, Thanksgiving Day and Christmas Day.</p>
+<p>We are closed Sundays, New Year's Day, Thanksgiving Day and Christmas Day.</p>
 <p>Stock changes day to day. If you are driving a long way for one product, call <a href="tel:+12083565284">(208) 356-5284</a> and ask whether it is on the shelf, or <a href="/">search our online list</a> first. Please read each package for ingredients and allergens before you buy.</p>
 <p><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=160+E+Valley+River+Rd+%232%2C+Rexburg%2C+ID+83440">Get directions</a><a class="btn ghost" href="tel:+12083565284">Call the store</a></p>
 """)
@@ -312,7 +312,7 @@ footer a{display:inline-block;padding:.3rem 0}
 
 FOOT = """<footer><div class="in"><ul>
 <li><a href="/faq/">FAQ</a></li><li><a href="/returns/">Returns &amp; refunds</a></li><li><a href="/privacy/">Privacy policy</a></li><li><a href="/cookies/">Cookie policy</a></li><li><a href="/terms/">Terms of use</a></li><li><a href="/accessibility/">Accessibility</a></li></ul>
-<p>&copy; Nature's Nook &middot; 160 E Valley River Rd #2, Rexburg, ID 83440 &middot; <a href="tel:+12083565284">(208) 356-5284</a></p>
+<p>&copy; Nature's Nook &middot; 160 E Valley River Dr #2, Rexburg, ID 83440 &middot; <a href="tel:+12083565284">(208) 356-5284</a></p>
 </div></footer>"""
 
 FDA = '<p class="fda">Statements about dietary supplements on this site have not been evaluated by the Food and Drug Administration. These products are not intended to diagnose, treat, cure, or prevent any disease. Talk with your health care provider about what is right for you.</p>'
@@ -339,7 +339,7 @@ def brand_copy(page):
     lead = ', '.join(items[:4])
     page['h1'] = f"{nm} in Rexburg"
     page['desc'] = f"Shop {nm} in Rexburg, Idaho at Nature's Nook, including {', '.join(items[:3])} and more. {n} {nm} products listed."
-    page['intro'] = f"Nature's Nook is a local health food store at 160 E Valley River Rd #2 in Rexburg, Idaho. We carry {n} {nm} products, including {lead} and more."
+    page['intro'] = f"Nature's Nook is a local health food store at 160 E Valley River Dr #2 in Rexburg, Idaho. We carry {n} {nm} products, including {lead} and more."
     page['more'] = "Flavors, sizes and stock change, so call or stop in, or search the online list to see what is on the shelf. Brand names belong to their owners; Nature's Nook is an independent retailer."
 
 
@@ -398,7 +398,7 @@ def build(page):
 <p>This is a small sample. Prices and stock change, so the price in store applies.</p>
 <div class="box visit">
 <h2 style="margin-top:0">Visit Nature's Nook</h2>
-<p><strong>160 E Valley River Rd #2, Rexburg, ID 83440</strong><br>Monday&ndash;Friday 9:00 AM&ndash;6:00 PM &middot; Saturday 9:00 AM&ndash;5:00 PM &middot; Sunday closed<br><a href="tel:+12083565284">(208) 356-5284</a> &middot; <a href="https://www.google.com/maps/place/Nature's+Nook/@43.8328504,-111.7814928,17z/data=!3m1!4b1!4m5!3m4!1s0x53540a4f81e4cd11:0x3eac0f64cb6f41e9!8m2!3d43.8328504!4d-111.7793041" rel="noopener">Directions</a></p>
+<p><strong>160 E Valley River Dr #2, Rexburg, ID 83440</strong><br>Monday&ndash;Friday 9:00 AM&ndash;6:00 PM &middot; Saturday 9:00 AM&ndash;5:00 PM &middot; Sunday closed<br><a href="tel:+12083565284">(208) 356-5284</a> &middot; <a href="https://www.google.com/maps/place/Nature's+Nook/@43.8328504,-111.7814928,17z/data=!3m1!4b1!4m5!3m4!1s0x53540a4f81e4cd11:0x3eac0f64cb6f41e9!8m2!3d43.8328504!4d-111.7793041" rel="noopener">Directions</a></p>
 </div>
 <h2>More from Nature's Nook</h2>
 <ul class="cats">{others}<li><a href="/">Home</a></li></ul>

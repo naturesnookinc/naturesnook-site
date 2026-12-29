@@ -29,7 +29,7 @@ def card(url, head, sub, foot, path):
     im.paste(qi, (x, y))
     center("Point your phone camera at the code", y+qs+110, font("Medium", 44), INK)
     center(foot, 1600, font("Bold", 52), PINE)
-    center("160 E Valley River Rd #2, Rexburg", 1675, font("Regular", 36), INK)
+    center("160 E Valley River Dr #2, Rexburg", 1675, font("Regular", 36), INK)
     im.save(path)
 out = sys.argv[1]
 card(REVIEW_URL, ("Enjoyed your visit?", "Leave us a review"), "It takes under a minute and helps a lot", "Nature's Nook", out + "/qr-google-review.png")

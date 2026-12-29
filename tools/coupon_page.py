@@ -43,7 +43,7 @@ page = f'''<!doctype html>
 <meta property="og:site_name" content="Nature's Nook">
 <meta property="og:url" content="https://naturesnook.co/coupon/">
 <meta property="og:title" content="Specials this month | Nature's Nook">
-<meta property="og:description" content="{line.capitalize()}. Bring this in or show it at the register. No membership needed. 160 E Valley River Rd #2, Rexburg.">
+<meta property="og:description" content="{line.capitalize()}. Bring this in or show it at the register. No membership needed. 160 E Valley River Dr #2, Rexburg.">
 <meta property="og:image" content="https://naturesnook.co/img/coupon-share.jpg?v={d.isoformat()}">
 <meta property="og:image:secure_url" content="https://naturesnook.co/img/coupon-share.jpg?v={d.isoformat()}">
 <meta property="og:image:type" content="image/jpeg">
@@ -90,7 +90,7 @@ p.note{{text-align:center;color:#56635a;font-size:.92rem;margin-top:16px;line-he
     <ul class="grid">
 {cards('/')}
     </ul>
-    <p class="foot">Valid at Nature's Nook, 160 E Valley River Rd #2, Rexburg. Through {until}.</p>
+    <p class="foot">Valid at Nature's Nook, 160 E Valley River Dr #2, Rexburg. Through {until}.</p>
   </div>
   <div class="btns">
     <button class="btn main" type="button" onclick="window.print()">Print coupon</button>
@@ -120,7 +120,7 @@ h1{{font:800 {54 if h<700 else 84}px/1 Archivo,sans-serif;text-transform:upperca
 .pic{{height:{130 if h<700 else 170}px}}.pic img{{max-height:{130 if h<700 else 170}px}}
 .nm{{font-size:{12 if h<700 else 22}px}}.mt{{display:{'none' if h<700 else 'block'};font-size:17px}}.off{{font-size:{14 if h<700 else 24}px}}.pr b{{font-size:{22 if h<700 else 40}px}}.pr s{{font-size:{13 if h<700 else 20}px}}
 .foot{{font-size:{15 if h<700 else 24}px;margin:{8 if h<700 else 20}px 0 0;color:#56635a}}</style>
-<div class="in"><h1>Specials this month</h1><p class="sub"><b>{line}.</b> Bring this in. No membership needed.</p><ul class="grid">{cards('file://'+ROOT, False)}</ul><p class="foot">Nature's Nook · 160 E Valley River Rd #2, Rexburg · Through {until}</p></div>'''
+<div class="in"><h1>Specials this month</h1><p class="sub"><b>{line}.</b> Bring this in. No membership needed.</p><ul class="grid">{cards('file://'+ROOT, False)}</ul><p class="foot">Nature's Nook · 160 E Valley River Dr #2, Rexburg · Through {until}</p></div>'''
 from playwright.sync_api import sync_playwright
 n = len(S)
 with sync_playwright() as pw:
