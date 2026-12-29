@@ -55,7 +55,7 @@ def build(root):
       "loyalty points on purchases of $10 or more. Sign up at the register.")
     a(f'- Monthly specials coupon (for everyone, no membership needed): {SITE}/coupon/')
     a("- Mary's Health & Wellness Center inside the store: foot baths (40 minutes, $25), red light therapy (40 minutes, $25), "
-      "or both at the same time ($35). Call to book.")
+      f"or both at the same time ($35). Call to book: {SITE}/marys-wellness-center-rexburg/")
     a('- Return policy: refund within 30 days with a receipt; store credit within 30 days without a receipt.')
     a('')
     a('## Finding products')

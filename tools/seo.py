@@ -78,6 +78,10 @@ PAGES = [
       title="Natural Factors Supplements in Rexburg, Idaho | Nature's Nook", fda=True),
  dict(slug='trace-minerals-rexburg', mode='brand', dept='brand:Trace Minerals', q='Trace Minerals', short='Trace Minerals', name='Trace Minerals',
       title="Trace Minerals Research Products in Rexburg, Idaho | Nature's Nook", fda=True),
+ dict(slug='nordic-naturals-rexburg', mode='brand', dept='brand:Nordic Naturals', q='Nordic Naturals', short='Nordic Naturals', name='Nordic Naturals',
+      title="Nordic Naturals Fish Oil & Omega-3s in Rexburg, Idaho | Nature's Nook", fda=True),
+ dict(slug='dr-bronners-rexburg', mode='brand', dept="brand:Dr. Bronner's", q="Dr. Bronner's", short="Dr. Bronner's", name="Dr. Bronner's",
+      title="Dr. Bronner's Soap in Rexburg, Idaho | Nature's Nook", fda=False),
  dict(slug='creatine-rexburg', dept=('creatine', ('Vitamins & Supplements',)), q='Creatine', short='Creatine',
       title="Creatine in Rexburg, Idaho | Nature's Nook",
       desc="Creatine monohydrate powders, capsules and stick packs in Rexburg, Idaho: Truspan, Zhou, FitAid, Sunwarrior, NOW Sports, Solaray and more at Nature's Nook.",
@@ -423,7 +427,7 @@ import product_pages
 PROD = product_pages.build_all(ROOT, SITE, P, CSS, FOOT, FDA, SKIP)
 
 urls = [('/', '1.0', 'weekly')] + [(f"/{p['slug']}/", '0.8', 'weekly') for p in PAGES] + \
-       [('/faq/', '0.6', 'monthly'), ('/coupon/', '0.5', 'monthly')] + \
+       [('/faq/', '0.6', 'monthly'), ('/marys-wellness-center-rexburg/', '0.7', 'monthly'), ('/coupon/', '0.5', 'monthly')] + \
        [(f'/{s}/', '0.3', 'yearly') for s in ('returns', 'privacy', 'cookies', 'terms', 'accessibility')]
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
 for u, pr, fr in urls:
