@@ -88,3 +88,10 @@ Searching a brand name (e.g. "solaray", "dr bronners", "garden of life") shows o
 
 ## Bottles with tops that fit (Dec 17 2026)
 `data/fits.json` `{bottleUPC: [attachmentUPC]}` lists the lids, droppers, pumps and sprayers to show on each bottle. `python3 tools/fit_views.py [UPC]` puts each attachment on the bottle (from the owner's transparent renders in `photo_lib/layers/UPC.webp`, nothing cut out) and writes `photo_lib/w|t|s/BOTTLE-fit-ATT.webp`; `rebuild.py` adds them to the picture row under the main picture with a "Shown with: <attachment> $price" line. New bottle or attachment: save its transparent render to `photo_lib/layers/`, add it to `fits.json`, run `fit_views.py`, rebuild, and check the pictures.
+
+
+## AI search visibility (Dec 28 2026)
+- `llms.txt` (site root) is a plain-English guide for AI assistants (store facts, how to find products, departments, brands). It is rebuilt by `tools/llms_txt.py`, which `tools/seo.py` runs at the end. Store facts in it must match the JSON-LD and hours table; no health claims.
+- `robots.txt` (written by `seo.py`) allows everyone and also names the AI search crawlers (OAI-SearchBot, ChatGPT-User, Claude-SearchBot, PerplexityBot, bingbot...) so it is explicit they are welcome.
+- IndexNow: `.github/workflows/indexnow.yml` runs on GitHub after every push to main, waits for Pages to publish, and sends the changed pages to Bing/IndexNow (ChatGPT search and Copilot use Bing's index). The key file `2e60fa2eede6bc871eed102b36e3459c.txt` at the root must stay. To resubmit every page: Actions tab > IndexNow > Run workflow > "Submit every page". IndexNow can't be reached from the Claude workspace, which is why it runs on GitHub.
+- Bing Webmaster Tools: the AI Performance report there shows citations in Copilot/Bing AI answers (not ChatGPT). Google Search Console has no ChatGPT data. The site has no analytics, so ChatGPT visits (utm_source=chatgpt.com) are not counted unless cookie-free analytics is added (update privacy/cookie pages first).

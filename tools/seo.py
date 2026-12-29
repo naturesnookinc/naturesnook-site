@@ -429,5 +429,12 @@ for u, pr, fr in urls:
     sm += f'  <url><loc>{SITE}{u}</loc><lastmod>{TODAY}</lastmod><changefreq>{fr}</changefreq><priority>{pr}</priority></url>\n'
 sm += '</urlset>\n'
 open(ROOT + 'sitemap.xml', 'w').write(sm)
-open(ROOT + 'robots.txt', 'w').write(f'User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\nSitemap: {SITE}/sitemap-products.xml\n')
+# AI search and assistant crawlers are named so it is clear they are welcome (each named group needs its own Allow).
+AI_BOTS = ['OAI-SearchBot', 'ChatGPT-User', 'GPTBot', 'Claude-SearchBot', 'Claude-User', 'ClaudeBot', 'PerplexityBot',
+           'Perplexity-User', 'Google-Extended', 'Applebot', 'Applebot-Extended', 'bingbot']
+robots = 'User-agent: *\nAllow: /\n\n' + ''.join(f'User-agent: {b}\nAllow: /\n\n' for b in AI_BOTS)
+robots += f'Sitemap: {SITE}/sitemap.xml\nSitemap: {SITE}/sitemap-products.xml\n'
+open(ROOT + 'robots.txt', 'w').write(robots)
+import llms_txt
+llms_txt.build(ROOT)
 print('pages:', len(PAGES), '| sitemap urls:', len(urls), '| product pages:', len(PROD))

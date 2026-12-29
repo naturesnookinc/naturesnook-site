@@ -1,0 +1,65 @@
+# Tells Bing (and the other IndexNow engines: Yandex, Seznam, Naver) which pages changed, after every push to main.
+# ChatGPT search and Copilot draw on Bing's index, so updated products show up there sooner.
+# The key file 2e60fa2eede6bc871eed102b36e3459c.txt at the site root proves we own naturesnook.co. Do not delete or rename it.
+name: IndexNow
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      all:
+        description: Submit every page in the sitemaps
+        type: boolean
+        default: false
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Wait for GitHub Pages to publish
+        run: sleep 120
+      - name: Submit changed pages
+        env:
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+          ALL: ${{ inputs.all }}
+        run: |
+          python3 - <<'PY'
+          import json, os, re, subprocess, urllib.request
+          SITE, KEY = 'https://naturesnook.co', '2e60fa2eede6bc871eed102b36e3459c'
+          before, after = os.environ.get('BEFORE', ''), os.environ.get('AFTER', '')
+          def sitemap_urls():
+              out = []
+              for f in ('sitemap.xml', 'sitemap-products.xml'):
+                  if os.path.exists(f):
+                      out += re.findall(r'<loc>([^<]+)</loc>', open(f).read())
+              return out
+          if os.environ.get('ALL') == 'true' or not before or set(before) == {'0'}:
+              urls = sitemap_urls() + [SITE + '/llms.txt']
+          else:
+              files = subprocess.run(['git', 'diff', '--name-only', before, after], capture_output=True, text=True).stdout.split()
+              urls = []
+              for f in files:
+                  if f == 'index.html':
+                      urls.append(SITE + '/')
+                  elif f.endswith('/index.html') and not f.startswith(('tools/', '.github/')):
+                      urls.append(f'{SITE}/{f[:-len("index.html")]}')
+                  elif f in ('llms.txt', 'robots.txt', 'sitemap.xml', 'sitemap-products.xml'):
+                      urls.append(f'{SITE}/{f}')
+          urls = list(dict.fromkeys(urls))[:10000]
+          print(len(urls), 'URLs')
+          if not urls:
+              raise SystemExit(0)
+          body = json.dumps({'host': 'naturesnook.co', 'key': KEY, 'keyLocation': f'{SITE}/{KEY}.txt', 'urlList': urls}).encode()
+          req = urllib.request.Request('https://api.indexnow.org/indexnow', data=body,
+                                       headers={'Content-Type': 'application/json; charset=utf-8'})
+          try:
+              r = urllib.request.urlopen(req, timeout=60)
+              print('IndexNow answered', r.status)
+          except urllib.error.HTTPError as e:
+              print('IndexNow answered', e.code, e.read()[:300])
+              if e.code not in (200, 202):
+                  raise
+          PY

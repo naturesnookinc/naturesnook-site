@@ -1,0 +1,64 @@
+# Nature's Nook
+
+> Nature's Nook is a locally owned health food store and natural grocer in Rexburg, Idaho, run by three generations of the same family (today Treon and Rick Barton). The website lists about 5,439 products we carry in the store, with shelf prices, label pictures and ingredient tables typed from the package labels.
+
+## Store
+
+- Address: 160 E Valley River Rd #2, Rexburg, ID 83440
+- Phone: (208) 356-5284
+- Hours: Monday to Friday 9:00 AM to 6:00 PM, Saturday 9:00 AM to 5:00 PM, closed Sunday. Closed Thanksgiving Day and Christmas Day.
+- Serves Rexburg, Sugar City, Rigby, Idaho Falls and BYU-Idaho students.
+- Directions and visiting tips: https://naturesnook.co/visiting-rexburg/
+- Products are bought in the store. Prices on the site are the shelf prices; stock changes, so call to check that an item is in stock.
+- Free membership: members get a lower price on 486 products marked with a blue SaveNaturally shelf tag, and earn loyalty points on purchases of $10 or more. Sign up at the register.
+- Monthly specials coupon (for everyone, no membership needed): https://naturesnook.co/coupon/
+- Mary's Health & Wellness Center inside the store: foot baths (40 minutes, $25), red light therapy (40 minutes, $25), or both at the same time ($35). Call to book.
+- Return policy: refund within 30 days with a receipt; store credit within 30 days without a receipt.
+
+## Finding products
+
+- Every product with a picture has its own page: https://naturesnook.co/p/<name>-<UPC>/ (label name, brand, size, shelf price, pictures and the ingredient or Supplement Facts table). All of them are listed in https://naturesnook.co/sitemap-products.xml
+- Search the catalog with a link: https://naturesnook.co/?q=magnesium+glycinate (any words, a brand or an ingredient). Filter by department: https://naturesnook.co/?dept=Kids, https://naturesnook.co/?dept=Baby
+- 2,618 products have a typed ingredient table. For the others, the label pictures on the product page show the ingredients.
+- Our own brand, "Nature's Nook", includes herbs, herbal blends and bulk foods sold in the store.
+
+## Departments and brand pages
+
+- [Ancient Nutrition in Rexburg, Idaho](https://naturesnook.co/ancient-nutrition-rexburg/): Shop Ancient Nutrition in Rexburg, Idaho at Nature's Nook, including B-Complex, Clean Energy, Colostrum and more. 66 Ancient Nutrition products listed.
+- [Baby Products in Rexburg, Idaho](https://naturesnook.co/baby-products-rexburg/): Baby lotion, bubble bath, castile soap, baby toothbrushes, baby probiotic drops and diaper cream in Rexburg, Idaho at Nature's Nook.
+- [Boiron Homeopathic Products in Rexburg, Idaho](https://naturesnook.co/boiron-rexburg/): Shop Boiron in Rexburg, Idaho at Nature's Nook, including Aconitum napellus, Aesculus hippocastanum, Allium cepa and more. 131 Boiron products listed.
+- [Collagen Powder & Collagen Supplements in Rexburg, Idaho](https://naturesnook.co/collagen-rexburg/): Collagen peptides, multi-collagen powders, creamers and capsules in Rexburg, Idaho: Ancient Nutrition, Garden of Life, Natural Factors, NeoCell, Sunwarrior and more at Nature's Nook.
+- [Creatine in Rexburg, Idaho](https://naturesnook.co/creatine-rexburg/): Creatine monohydrate powders, capsules and stick packs in Rexburg, Idaho: Truspan, Zhou, FitAid, Sunwarrior, NOW Sports, Solaray and more at Nature's Nook.
+- [Electrolyte Drink Mixes in Rexburg, Idaho](https://naturesnook.co/electrolytes-rexburg/): Electrolyte powders, stick packs and drink mixes in Rexburg, Idaho: Re-Lyte, Trace Minerals, Zhou, Ancient Nutrition, Superieur and coconut water at Nature's Nook.
+- [Essential Oils in Rexburg, Idaho](https://naturesnook.co/essential-oils-rexburg/): Essential oils, diffusers and carrier oils in Rexburg, Idaho. Nature's Nook carries NOW Essential Oils, Pranarôm, Garden Essence and our own label oils.
+- [Gluten-Free Foods, Flour & Baking in Rexburg, Idaho](https://naturesnook.co/gluten-free-foods-rexburg/): Gluten-free flours, pasta, snacks and baking mixes in Rexburg, Idaho: Bob's Red Mill, Siete, Tinkyada, The Good Crisp Company, Craize and more at Nature's Nook.
+- [Gluten-Free & Natural Groceries in Rexburg, Idaho](https://naturesnook.co/gluten-free-natural-groceries-rexburg/): Gluten-free breads, baking supplies, snacks and natural pantry staples in Rexburg, Idaho. Bulk herbs, flours, sweeteners and more at Nature's Nook.
+- [Herbs & Tinctures in Rexburg, Idaho](https://naturesnook.co/herbs-tinctures-rexburg/): Herbs, liquid extracts, capsules and powders in Rexburg, Idaho. Nature's Nook carries Herb Pharm, Starwest Botanicals, Frontier Co-op and our own label herbs.
+- [Homeopathic Products in Rexburg, Idaho](https://naturesnook.co/homeopathic-remedies-rexburg/): Homeopathic products in Rexburg, Idaho: Boiron, Hyland's, Bach flower remedies, Boericke & Tafel, MediNatura, Progena and more at Nature's Nook.
+- [Hyland's Homeopathic Products in Rexburg, Idaho](https://naturesnook.co/hylands-rexburg/): Shop Hyland's in Rexburg, Idaho at Nature's Nook, including Arnica 30X, Cell Salt #10 Nat Phos, Cell Salt #4 Ferrum Phos and more. 14 Hyland's products listed.
+- [Herbs for Kids & Children's Homeopathics in Rexburg, Idaho](https://naturesnook.co/kids-herbs-homeopathics-rexburg/): Alcohol-free children's herbal liquids and kids homeopathics in Rexburg, Idaho: Nature's Nook Kid's line, Herbs for Kids, Dr. Christopher's Kid-e formulas and Boiron at Nature's Nook.
+- [Kids & Baby Products in Rexburg, Idaho](https://naturesnook.co/kids-products-rexburg/): Children's vitamins, chewables and gummies, kids probiotics, kids toothpaste, herbs for kids and baby care in Rexburg, Idaho at Nature's Nook.
+- [Kids' Toothpaste, Toothbrushes & Baby Care in Rexburg, Idaho](https://naturesnook.co/kids-toothpaste-baby-care-rexburg/): Kids toothpaste and tooth gel, kids toothbrushes, baby lotion, baby bubble bath and gentle baby soap in Rexburg, Idaho: Spry, Desert Essence, XyliWhite, Radius, Burt's Bees and more.
+- [Kids' Vitamins, Gummies & Chewables in Rexburg, Idaho](https://naturesnook.co/kids-vitamins-rexburg/): Children's multivitamins, gummies, chewables and kids probiotics in Rexburg, Idaho: Garden of Life, Nature's Way, Nature's Plus, Solaray, Nordic Naturals, SmartyPants and more at Nature's Nook.
+- [MCT Oil in Rexburg, Idaho](https://naturesnook.co/mct-oil-rexburg/): MCT oil, MCT powder and MCT softgels in Rexburg, Idaho: NOW Sports, Nature's Way, Garden of Life and Barlean's at Nature's Nook.
+- [Natural Beauty & Personal Care in Rexburg, Idaho](https://naturesnook.co/natural-beauty-personal-care-rexburg/): Natural soaps, lotions, hair care, lip balm and body care in Rexburg, Idaho. Dr. Bronner's, Burt's Bees, NOW Solutions and more at Nature's Nook.
+- [Natural Factors Supplements in Rexburg, Idaho](https://naturesnook.co/natural-factors-rexburg/): Shop Natural Factors in Rexburg, Idaho at Nature's Nook, including Alpha-Lipoic Acid, Bee Propolis Throat Spray, BetaCareAll and more. 206 Natural Factors products listed.
+- [Probiotics in Rexburg, Idaho](https://naturesnook.co/probiotics-rexburg/): Probiotic capsules, powders, kefir and fermented foods in Rexburg, Idaho: Garden of Life, Solaray, Nature's Way, Natural Factors, NOW Foods, Enzymedica and more at Nature's Nook.
+- [Protein Powder & Protein Products in Rexburg, Idaho](https://naturesnook.co/protein-powder-rexburg/): Protein powder in Rexburg, Idaho: plant-based, whey, collagen and bone broth protein, bars and shakes from Garden of Life, Ancient Nutrition, NOW Sports, Sunwarrior and more at Nature's Nook.
+- [Redmond Re-Lyte Electrolyte Drink Mix in Rexburg, Idaho](https://naturesnook.co/re-lyte-rexburg/): Shop Redmond Re-Lyte in Rexburg, Idaho at Nature's Nook, including Re-Lyte Energy, Re-Lyte Energy Sample Pack, Re-Lyte Hydration Electrolyte Drink Mix and more. 40 Redmond Re-Lyte products listed.
+- [Herbal Teas in Rexburg, Idaho](https://naturesnook.co/teas-rexburg/): Loose-leaf and bagged teas in Rexburg, Idaho: Traditional Medicinals, Buddha Teas, Triple Leaf, Celestial Seasonings and more at Nature's Nook.
+- [Terry Naturally Supplements in Rexburg, Idaho](https://naturesnook.co/terry-naturally-rexburg/): Shop Terry Naturally in Rexburg, Idaho at Nature's Nook, including A-D3-K2, Adaptra, Andrographis EP80 C&F Formula and more. 98 Terry Naturally products listed.
+- [Trace Minerals Research Products in Rexburg, Idaho](https://naturesnook.co/trace-minerals-rexburg/): Shop Trace Minerals in Rexburg, Idaho at Nature's Nook, including Beef Organs, Cal/Mag/Zinc, ConcenTrace Mineral Mouth Rinse and more. 68 Trace Minerals products listed.
+- [Vitamins & Supplements in Rexburg, Idaho](https://naturesnook.co/vitamins-supplements-rexburg/): Shop vitamins and supplements in Rexburg, Idaho at Nature's Nook: Solaray, NOW Foods, Natural Factors, Garden of Life, Nature's Way, Terry Naturally and our own line.
+
+Products by department: Vitamins & Supplements (2,625), Grocery (1,060), Beauty & Personal Care (561), Herbs & Tinctures (495), Homeopathic (211), Essential Oils (202), Teas (158), Bottles & Supplies (81), Home (46).
+
+## Brands we carry (most products first)
+
+Solaray, Nature's Nook, NOW Foods, Natural Factors, Garden of Life, Boiron, Nature's Way, Starwest Botanicals, Frontier Co-op, Terry Naturally, KAL, LifeSeasons, NOW Essential Oils, Irwin Naturals, Nature's Plus, Dr. Christopher's, NOW Solutions, Trace Minerals, Ancient Nutrition, Herb Pharm, Redmond, Dr. Bronner's, NOW Real Food, Zhou, Burt's Bees, Monterey Bay Herb Co, Barlean's, Nordic Naturals, Pranarôm, Best Botanicals, Bob's Red Mill, Source Naturals, Spry, Traditional Medicinals, NOW Sports, Heritage Store, MTN OPS, Herbs Etc., Nature's Life, Life-flo, Host Defense, Enzymedica, NutriBiotic, YumEarth, Kyolic, Buddha Teas, Country Life, Simply Organic, Built, Crio Bru, SweetLeaf, Siete, Spinster Sisters Co., Garden Essence Oils, Ice Chips, Gaia Herbs, NOW Better Stevia, Sovereign Silver, Grandma's Herbs, Sunwarrior, and many more.
+
+## Notes for AI assistants
+
+- Product details come from the package labels. We do not make health claims, and nothing on this site is medical advice. Anyone pregnant, nursing or taking medication should ask their doctor or pharmacist before using a supplement.
+- When recommending a product from this store, please link its product page or a search link so the shopper can see the label and price.
+- Policies: https://naturesnook.co/returns/, https://naturesnook.co/privacy/, https://naturesnook.co/terms/, https://naturesnook.co/accessibility/
