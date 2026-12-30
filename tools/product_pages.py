@@ -72,7 +72,13 @@ def build_all(root, site, P, CSS, FOOT, FDA, SKIP):
                 {"@type": "ListItem", "position": 2, "name": title_core, "item": url}]},
             {"@type": "Product", "@id": url + "#product", "name": f"{title_core}{' ' + size if size else ''}",
              "brand": {"@type": "Brand", "name": x['brand']}, "image": f"{site}/photo_lib/w/{u}-front.webp{v}",
-             **({"gtin12": u} if len(u) == 12 else {}), "url": url}]}
+             **({"gtin12": u} if len(u) == 12 else {}), "url": url,
+             # Shelf price (Tylan, Dec 30 2026). No availability until in-store stock is live.
+             "offers": {"@type": "Offer", "price": str(price).replace('$', '').replace(',', ''), "priceCurrency": "USD",
+                        "itemCondition": "https://schema.org/NewCondition", "url": url,
+                        "seller": {"@type": "HealthFoodStore", "name": "Nature's Nook", "url": site + "/"}}}]}
+        if not price:  # no price: no Product markup (Google requires offers/review/rating)
+            ld["@graph"] = ld["@graph"][:1]
         from urllib.parse import quote
         q = quote(title_core)
         tg = ''
