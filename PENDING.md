@@ -13,6 +13,7 @@
 
 Start a new session with: "read PENDING.md and continue". Update this file every time you push.
 
+- Dec 30 2026: added photos + facts tables for Graza Drizzle, Sizzle, Frizzle and MTN OPS Hydrate Lemonade (second Hydrate picture skipped: its label text didn't match the real label).
 - Dec 30 2026: removed Field Day Organic Cut Green Beans 14.5 oz (042563601744), discontinued.
 
 ## Staged: picture and/or facts table saved, NOT on the site yet (need the shelf-tag price)
