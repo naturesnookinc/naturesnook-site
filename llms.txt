@@ -1,6 +1,6 @@
 # Nature's Nook
 
-> Nature's Nook is a locally owned health food store and natural grocer in Rexburg, Idaho, run by three generations of the same family (today Treon and Rick Barton). The website lists about 5,439 products we carry in the store, with shelf prices, label pictures and ingredient tables typed from the package labels.
+> Nature's Nook is a locally owned health food store and natural grocer in Rexburg, Idaho, run by three generations of the same family (today Treon and Rick Barton). The website lists about 5,438 products we carry in the store, with shelf prices, label pictures and ingredient tables typed from the package labels.
 
 ## Store
 
@@ -55,7 +55,7 @@
 - [Trace Minerals Research Products in Rexburg, Idaho](https://naturesnook.co/trace-minerals-rexburg/): Shop Trace Minerals in Rexburg, Idaho at Nature's Nook, including Beef Organs, Cal/Mag/Zinc, ConcenTrace Mineral Mouth Rinse and more. 68 Trace Minerals products listed.
 - [Vitamins & Supplements in Rexburg, Idaho](https://naturesnook.co/vitamins-supplements-rexburg/): Shop vitamins and supplements in Rexburg, Idaho at Nature's Nook: Solaray, NOW Foods, Natural Factors, Garden of Life, Nature's Way, Terry Naturally and our own line.
 
-Products by department: Vitamins & Supplements (2,625), Grocery (1,060), Beauty & Personal Care (561), Herbs & Tinctures (495), Homeopathic (211), Essential Oils (202), Teas (158), Bottles & Supplies (81), Home (46).
+Products by department: Vitamins & Supplements (2,625), Grocery (1,059), Beauty & Personal Care (561), Herbs & Tinctures (495), Homeopathic (211), Essential Oils (202), Teas (158), Bottles & Supplies (81), Home (46).
 
 ## Brands we carry (most products first)
 

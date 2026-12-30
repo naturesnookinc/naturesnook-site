@@ -13,6 +13,8 @@
 
 Start a new session with: "read PENDING.md and continue". Update this file every time you push.
 
+- Dec 30 2026: removed Field Day Organic Cut Green Beans 14.5 oz (042563601744), discontinued.
+
 ## Staged: picture and/or facts table saved, NOT on the site yet (need the shelf-tag price)
 Solaray, UPC (name):
 - 76280043211 Lipotropic 1000 Plus with Betaine HCl and B-6, 100 capsules (picture + table)
