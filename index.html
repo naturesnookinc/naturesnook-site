@@ -1794,7 +1794,9 @@ header.scrolled{box-shadow:0 10px 24px -20px rgba(27,31,28,.5)}
   /* Hand-set grouping fixes. ALIAS: older label name -> current name, so both group together. BYKIND: split a product by the first part of its variant (Classic vs Select). */
   var ALIAS={"Dr. Bronner's|18-in-1 Hemp Pure-Castile Soap":"Dr. Bronner's|18-in-1 Pure-Castile Magic Soap"};
   var BYKIND={"Cobram Estate|100% California Extra Virgin Olive Oil":1};
-  function base(i){var b=i[1]+'|'+i[2]; b=ALIAS[b]||b; if(BYKIND[b]) b+='|'+(parts(i[3])[0]||''); return b}
+  /* BYFORM: split by package type (the part of the form before " · "), e.g. packet boxes vs tubs */
+  var BYFORM={"Superieur|Electrolytes":1};
+  function base(i){var b=i[1]+'|'+i[2]; b=ALIAS[b]||b; if(BYKIND[b]) b+='|'+(parts(i[3])[0]||''); if(BYFORM[b]) b+='|'+String(i[4]).split(' · ')[0]; return b}
   items.forEach(function(i){(B[base(i)]=B[base(i)]||[]).push(i)});
   /* Soaps that come in several scents AND several sizes: one card per scent, sizes as options */
   Object.keys(B).forEach(function(k){var m=B[k]; if(m.length>1&&/soap/i.test(m[0][2])){var vs={},ss={}; m.forEach(function(x){vs[x[3]]=1;ss[size(x)]=1}); if(Object.keys(vs).length>1&&Object.keys(ss).length>1) SPLIT[k]=1}});
