@@ -13,6 +13,7 @@
 
 Start a new session with: "read PENDING.md and continue". Update this file every time you push.
 
+- Dec 30 2026: added photos + label tables for 19 bulk herbs and smudge sticks (Frontier rosehips, senna, shepherd's purse, thyme, turmeric x2, valerian x2; Starwest sage powder, sheep sorrel, slippery elm, spearmint, St. John's wort, thyme powder; Western sassafras; 4 Sage Spirit smudge wands, whose packages now say Sage Secrets). Skipped Frontier Rosemary Leaf: photo UPC 089836083719 (organic) doesn't match the site's 89836003799.
 - Dec 30 2026: Superieur Electrolytes now show as two search cards, boxes (14 packets) and tubs (6.9 oz), via BYFORM in the nnGroup helper.
 - Dec 30 2026: added photos + facts tables for Graza Drizzle, Sizzle, Frizzle and MTN OPS Hydrate Lemonade (second Hydrate picture skipped: its label text didn't match the real label).
 - Dec 30 2026: removed Field Day Organic Cut Green Beans 14.5 oz (042563601744), discontinued.

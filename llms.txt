@@ -20,7 +20,7 @@
 
 - Every product with a picture has its own page: https://naturesnook.co/p/<name>-<UPC>/ (label name, brand, size, shelf price, pictures and the ingredient or Supplement Facts table). All of them are listed in https://naturesnook.co/sitemap-products.xml
 - Search the catalog with a link: https://naturesnook.co/?q=magnesium+glycinate (any words, a brand or an ingredient). Filter by department: https://naturesnook.co/?dept=Kids, https://naturesnook.co/?dept=Baby
-- 2,622 products have a typed ingredient table. For the others, the label pictures on the product page show the ingredients.
+- 2,641 products have a typed ingredient table. For the others, the label pictures on the product page show the ingredients.
 - Our own brand, "Nature's Nook", includes herbs, herbal blends and bulk foods sold in the store.
 
 ## Departments and brand pages
