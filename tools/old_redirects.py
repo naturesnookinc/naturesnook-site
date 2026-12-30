@@ -22,6 +22,7 @@ MAP = {
     'menu/teas': '/teas-rexburg/',
     'featured-products': '/coupon/',
     'shop': '/#find',
+    'stocking-stuffers': '/#find',  # seasonal page removed Dec 29 2026
 }
 PAGE = '''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">

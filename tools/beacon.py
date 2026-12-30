@@ -1,7 +1,7 @@
 """Add the cookie-free visit counter (Cloudflare Web Analytics) to every page of the site.
 
 It sets no cookies and stores nothing in the browser; the privacy and cookie pages describe it.
-Run by seo.py, faq_page.py, coupon_page.py and stocking_stuffers.py after they write pages, and safe to run any time:
+Run by seo.py, faq_page.py and coupon_page.py after they write pages, and safe to run any time:
     python3 tools/beacon.py
 The counter's dashboard is in the Cloudflare account (Web Analytics > naturesnook.co).
 """
