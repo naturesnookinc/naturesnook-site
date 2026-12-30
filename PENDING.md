@@ -13,6 +13,7 @@
 
 Start a new session with: "read PENDING.md and continue". Update this file every time you push.
 
+- Dec 30 2026: added photos + label tables for 8 more bulk herbs (Frontier yellowdock, yarrow; Starwest vervain, white willow bark cut + powder, yarrow powder, wormwood powder 4 oz + 1 lb). 51 bulk bags still without pictures.
 - Dec 30 2026: product pages' Product JSON-LD now has offers (shelf price, USD, no availability) to fix the Search Console product snippets error. Ask Tylan whether to click Validate fix in Search Console.
 - Dec 30 2026: added photos + label tables for 19 bulk herbs and smudge sticks (Frontier rosehips, senna, shepherd's purse, thyme, turmeric x2, valerian x2; Starwest sage powder, sheep sorrel, slippery elm, spearmint, St. John's wort, thyme powder; Western sassafras; 4 Sage Spirit smudge wands, whose packages now say Sage Secrets). Skipped Frontier Rosemary Leaf: photo UPC 089836083719 (organic) doesn't match the site's 89836003799.
 - Dec 30 2026: Superieur Electrolytes now show as two search cards, boxes (14 packets) and tubs (6.9 oz), via BYFORM in the nnGroup helper.
