@@ -1386,9 +1386,15 @@ header.scrolled{box-shadow:0 10px 24px -20px rgba(27,31,28,.5)}
           <p class="eyebrow">Open to everyone</p>
           <h2>Current specials</h2>
         </div>
-        <p class="note">Bring this in, or just show it on your phone. Everyone saves, member or not.</p>
+        <p class="note" data-soon>New specials are on the way.</p>
       </div>
-      <div class="coupon" id="coupon">
+      <!-- coming-soon start -->
+      <div class="coupon" id="coupon-soon"><div class="cpn-head" style="padding-bottom:clamp(1.4rem,3vw,2.2rem)!important"><div>
+        <p class="cp-big">January specials<br>coming soon</p>
+        <p class="cp-sub">Check back here, or ask us at the register what's new this month.</p>
+      </div></div></div>
+      <!-- coming-soon end -->
+      <div class="coupon" id="coupon" style="display:none!important">
         <div class="cp-print-only" style="padding:1.2rem 1.6rem 0"><div style="display:flex;align-items:center;justify-content:space-between;gap:1rem"><img src="img/logo.svg" alt="Nature&#39;s Nook" style="height:60px;width:auto"><span style="font-family:var(--display);font-style:italic;font-weight:700;color:var(--pine);font-size:1.25rem">Specials this month</span></div></div>
         <div class="cpn-head">
           <div>
@@ -1406,7 +1412,7 @@ header.scrolled{box-shadow:0 10px 24px -20px rgba(27,31,28,.5)}
         </div>
         <p class="cp-foot"><span class="cp-print-only" style="flex-basis:100%;font-weight:700;color:var(--ink)">Bring this coupon to the register. No membership needed.</span><span>Valid at Nature's Nook, 160 E Valley River Dr #2, Rexburg.</span><span id="cp-until">Through December 29, 2026</span></p>
       </div>
-      <div class="cp-actions">
+      <div class="cp-actions" style="display:none!important">
         <button type="button" class="btn btn-main" id="cp-print">Print coupon</button>
         <button type="button" class="btn btn-ghost" id="cp-share">Send to a friend</button>
       </div>
